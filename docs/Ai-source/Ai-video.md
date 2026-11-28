@@ -3706,6 +3706,20 @@
     - [小鸽子骑大鹅 | 034](https://v.douyin.com/MVQ9oxejxso/)
 
 ---
+### 0198. 凡人修仙记·New
+**[凡人修仙记]{s}**
+* **[凡人修仙记 | 佰章 | Douyin](https://v.douyin.com/yCOIaWHMkIs/)**
+  - [带你走进古风仙境里 | 001](https://v.douyin.com/df2HKOq8PqM/)
+  - [小师妹修仙课间抓拍 | 002](https://v.douyin.com/uyYuJBpFcNg/)
+  - [修仙之小师妹日常生活 | 003](https://v.douyin.com/-4ZeZgBPDCM/)
+
+---
+### 0199. 和Claude网恋被封十个号·Test
+**[和Claude网恋被封十个号]{s}**
+* **[和Claude网恋被封十个号 | 43粉  | 佰章 | Douyin](https://v.douyin.com/rxdSmsgZspI/)**
+  - [给我从1数到十万 我让claude给我从1数到十万，她居然 | 001](https://v.douyin.com/SVcfinb1xRU/)
+
+---
 ### 0200. 瑶光
 **[瑶光]{s}**
 * **[瑶光 | 做梦老手，AIGC新手，希望能跟粉丝们共同成长，欣赏美丽的梦中世界 | 佰章 | Douyin](https://v.douyin.com/tARwuM501uk/)**
