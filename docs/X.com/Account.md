@@ -1047,6 +1047,7 @@
 ### 0032. AJ
 **[AJ,ItsmeAjajKV]{s}**
 * **[AJ](https://x.com/ItsmeAjayKV)**
+  - [llmsalad](https://www.youtube.com/@llmsalad)
   - [Aj | LLM-salad](https://huggingface.co/aj9o9)
 
 ---
