@@ -5033,6 +5033,31 @@
   - [签证面试遇到了一个八卦签证官｜生活英语](https://v.douyin.com/pX3cNixH3DA/)
 
 ---
+### 1600. Shink1992·金庸Ai
+**[Shink1992]{s}**
+* **[Shink1992 | 887 subscribers | YTB](https://www.youtube.com/@Shink1992)**
+  - [AIGC射雕英雄传_ShinK | Min: 05:00](https://www.youtube.com/watch?v=pPKGoyDaXs0)
+  - [AIGC神雕侠侣_ShinK | Min: 06:50](https://www.youtube.com/watch?v=CoNQCM5IYmY)
+  - [AIGC倚天屠龙记上集_Shink | Min:07:00 | 001](https://www.youtube.com/watch?v=0Bjc8etJ13Q)
+  - [AIGC倚天屠龙记下集 Shink | Min: 09:00 | 002](https://www.youtube.com/watch?v=q03rE1IeNNg)
+
+---
+### 1601. LiangDou Studio
+**[LiangDou Studio]{s}**
+* **[LiangDou Studio | 2.52K subscribers | YTB](https://www.youtube.com/@LiangDouStudio)**
+  - [【神雕侠侣·上集】古墓情仇與世俗风雨 | Min: 04:58](https://www.youtube.com/watch?v=I5UuocSxC_s)
+
+---
+### 1602. CP madeinapple
+**[madeinapple]{s}**
+* **[madeinapple, 3299, B站](https://space.bilibili.com/442548111/lists/6535471?type=season)**
+  - [第二部 | 83版射雕英雄传5分钟4K电 影版 ||第二部| 83版射雕英雄传5分钟4K电影版 THE LEGEND OF THE CONDORHEROES](https://www.youtube.com/watch?v=tvqbGWvMoDk)
+
+  ---
+  - [第 2 部｜83版射雕英雄传 5分钟完整版 4K电影版](https://www.bilibili.com/video/BV1N44469E8L/?spm_id_from=333.1387.collection.video_card.click)
+  - [第3部｜83版射雕英雄传 4K电影级 黄蓉郭靖初见 ｜黄蓉（阿翁）特辑](https://www.bilibili.com/video/BV1UKs66oEtn?spm_id_from=333.788.videopod.sections)
+
+---
 ### 2000. Astral Curiosity | Exploring the Universe
 **[Astral Curiosity]{s}**
 * **[Astral Curiosity | 46.5K subscribers | YTB](https://www.youtube.com/@astralcuriosity/videos)**

@@ -2094,11 +2094,18 @@
 
     ---
     - [渐渐的忘记，忘记了时间 | Min: 02:58 | 579](https://v.douyin.com/lHhxF-xIAeg/)
+
     ---
     - [神里绫华参上 | Min: 00:45 | 2026.11.26 | 581](https://v.douyin.com/rYgsyT0vTvo/)
 
     ---
     - [世界...遗忘我... | Min: 01:00 | 2026.11.26 | 600](https://v.douyin.com/JOvpwV4pcNw/)
+
+    ---
+    - [哎呀，我只能充当被保护者的角色了 | Min: 00:23 | 601](https://v.douyin.com/zHfm-Mni5V0/)
+
+    ---
+    - [忝为社稷神，自当死社稷 | Min: 00:45 | 609](https://v.douyin.com/875WaieHX9s/)
 
 ---
 ### 9999. Music·Course
