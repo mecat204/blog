@@ -458,7 +458,7 @@
   - [Shikhar](https://github.com/xikhar)
 
 ---
-### 0105. Techartist
+### 0105. Techartist·技术美术师
 **[Techartist]{s}**
 * **[Techartist | Experiments in code, form, light and motion. Building interactive 3D worlds, experiences and games.](https://x.com/techartist_)**
   - [Techartist: interactive 3D worlds, games and lessons](https://iamtechartist.com/)
@@ -470,8 +470,9 @@
     * [Morphing Particles with Three.js](https://codepen.io/VoXelo/pen/qEBBqza)
 
 ---
-**[Techartist·iamtechartist]{s}**
-* **[iamtechartist](https://github.com/iamtechartist)**
+**[Techartist]{s}**
+* **[Techartist·iamtechartist](https://github.com/iamtechartist)**
+  - [evolution, 进化、演变、发展](https://iamtechartist.com/evolution/)
 
 ---
 ### 0106. Lovis Odin
@@ -491,18 +492,38 @@
     - [elvarofficial, teardown](https://github.com/elvarofficial/teardown)
 
 ---
-### 0108. Dilum Sanjaya
+### 0108. Dilum Sanjaya·大神
 **[Dilum Sanjaya]{s}**
 * **[Dilum Sanjaya, Software Engineer | Robotics | Science | Game Development](https://x.com/DilumSanjaya)**
-  - [Dilum Sanjaya on CodePen](https://codepen.io/dilums)
-  - [dilums, Github](https://github.com/dilums)
-  - [Dilum Sanjaya, 1.26K subscribers | YTB](https://www.youtube.com/@DilumS/videos)
+
+  ---
+  - **[Dilum Sanjaya on CodePen](https://codepen.io/dilums)**
+
+  ---
+  - **[Dilum Sanjaya, Github](https://github.com/dilums)**
+
+  ---
+  - **[Dilum Sanjaya, 1.26K subscribers | YTB](https://www.youtube.com/@DilumS/videos)**
+
+  ---
   - [PROTOCOL EXPLORER, 了解互联网如何运作](https://protocol-explorer-alpha.vercel.app/)
+
+  ---
   - [电路](https://electronics-101-six.vercel.app)
+
+  ---
   - [微控制器开发板](https://learn-arduino-red.vercel.app/zh/)
+
+  ---
   - [户外生存](https://backcountry-101.vercel.app/)
+
+  ---
   - [Latency 延迟 &amp; 与 Throughput 吞吐量 · System Design](https://designed-to-scale.vercel.app/)
+
+  ---
   - [Algo Lab,算法实验室；算法研究室](https://byte-sized-algorithms.vercel.app/)
+
+  ---
   - [how-its-wired, 点亮一盏灯](https://how-its-wired.vercel.app/)
 
 ---
