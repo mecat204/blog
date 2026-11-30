@@ -3,6 +3,18 @@
 * **[mecat](https://mecat204.github.io/website)**
 
 ---
+**[词光]{s}**
+* **[词光](https://0xlei.tech/words/)**
+
+---
+**[Latent Space]{s}**
+* **[Latent Space](https://latent.space)**
+
+---
+**[HackerTube]{s}**
+* **[HackerTube](https://hackertube.org/)**
+
+---
 ### 0002. 免费生图
 **[免费生图]{s}**
 * **[LibTV | LibTV最新官网入口，LibTV在线免费AI图片生成、免费AI视频生成](https://www.libtv.org)**
