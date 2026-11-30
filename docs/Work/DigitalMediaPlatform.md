@@ -23,6 +23,7 @@
 * **[今日热榜](https://tophub.today)**
 * **[什么火了·全网热榜、热点与快讯](https://whatshot.top/)**
 * **[X榜单](https://xbangdan.com/)**
+* **[Latent Space](https://latent.space)**
 * **[Trending across the web — Weibo, Zhihu, Bilibili, Douyin &amp; more, refreshed live (2026) | UApiPro](https://uapis.cn/en/hotboard)**
 * **[Github中文社区](https://gitcn.org/)**
 * **[HelloGithub](https://hellogithub.com/)**

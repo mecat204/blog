@@ -607,7 +607,7 @@
     * [FluxDown — The Download Manager, Rebuilt in Rust](https://fluxdown.com/)
 
 ---
-### 0020. GK
+### 0020. 资源收集
 **[GK]{s}**
 * **[GK 资深玩家](https://x.com/0xGky)**
   - [zwc456baby, my-tv-webview](https://github.com/zwc456baby/my-tv-webview)
@@ -615,6 +615,21 @@
   - [WeduLab Teaching Toolkit](https://wedulab.com/)
   - [heartleo, zlib](https://github.com/heartleo/zlib)
     * [zlib: a Z-Library CLI for your terminal and AI agents](https://zlib.heartleo.dev/)
+  - [Ai](https://x.com/0xGky/status/2127342036508705183/photo/1)
+
+---
+**[余小财]{s}**
+* **[余小财, 专注AI、宝藏工具与资源 、开源工具](https://x.com/Huahuazo)**
+
+  ---
+  **[001.Ai资源搜集]{s}**
+     - [Artificial Intelligence](https://arxiv.org/list/cs.AI/recent)
+     - [Daily Papers - Hugging Face](https://huggingface.co/papers/date/2026-09-18)
+     - [Explore | alphaXiv](https://www.alphaxiv.org/)
+     - [The Batch | DeepLearning.AI | AI News &amp; Insights](https://www.deeplearning.ai/the-batch)
+     - [Latent Space](https://latent.space)
+     - [AI Model &amp; API Providers Analysis | Artificial Analysis](https://artificialanalysis.ai/)
+     - [Arena AI: The Official AI Ranking &amp; LLM Leaderboard](https://arena.ai/)
 
 ---
 ### 0021. 洛克船长
