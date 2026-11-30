@@ -881,6 +881,11 @@
 
 ---
 ### 0010. 2026
+**[黄琪惠]{e}**
+* **[黄琪惠 | 07年｜成长型博主｜TEDx speaker | 伍佰章 | Douyin](https://v.douyin.com/dFWAfzqzTZY/)**
+  - [老祖宗的智慧太绝了](https://v.douyin.com/g6EtUMNxujY/)
+
+---
 **[小小丸子]{e}**
 * **[小小丸子 | 记录4岁女儿可爱日常 | 伍佰章 | Douyin](https://v.douyin.com/ALH3cRS3gJ4/)**
   - [次吼完她又后悔又自责 明明我很爱她 却总是把最差脾气和情绪给了她](https://v.douyin.com/eXXKC-YsHr8/)

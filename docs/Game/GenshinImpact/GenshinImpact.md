@@ -1087,6 +1087,7 @@
 * **[寝子 | 寝子是只猫 | 仟章 | Douyin](https://v.douyin.com/f-VdEx0rIiE/)**
   - [白马仙人 | 兹白复刻](https://v.douyin.com/rdEI1iew6eQ/)
   - [原神至冬 | 芙宁娜复刻](https://v.douyin.com/X07gdAy6LUQ/)
+  - [忝为社稷神 自当死社稷](https://v.douyin.com/jSzSZNID6XM/)
 
 ---
 ### 9999. Download

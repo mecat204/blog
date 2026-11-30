@@ -1884,6 +1884,20 @@
   - [变成平静的人 需要多久 | 004](https://v.douyin.com/xbwO-ZuEZYo/)
 
 ---
+### 1500. 南梦
+**[南梦 | 我要 我们永远在一起✨ 喜欢的歌一起听 爱的人要拉紧✨ | 叁仟章 | Douyin](https://v.douyin.com/CE-WZarNqRw/)**
+
+  ---
+  **[001.EnglishSong]{s}**
+    - [歌曲starstealer # 偷星星的月亮 | 001](https://v.douyin.com/W8HuEUN86_E/)
+
+  ---
+  **[002.Cn.Song]{s}**
+    - [观音难渡痴情人 | 001](https://v.douyin.com/_e2816cPlio/)
+    - [歌曲我乃人间匆匆客 “红尘起落，岁月如歌，你我都是人间的过客” | 002](https://v.douyin.com/4_DQxcjK7Jg/)
+    - [人有生老三千疾 唯有相思不可医. | 003](https://v.douyin.com/WVtM_s9xvN0/)
+
+---
 ### 2000. 阳江稻草·二创凡人
 **[阳江稻草]{s}**
 * **[阳江稻草 | 新人博主，凡人二创原创AI音乐持续更新中…… 道友请了，好听](https://v.douyin.com/penYasl_Vx0/)**
