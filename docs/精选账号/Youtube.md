@@ -260,39 +260,6 @@
   - [China’s Crazy New Double-Decker Car BLEW my MIND | Xiaomi SkyNomad N70 Max and N90 Max Tour](https://www.youtube.com/watch?v=xkbRvEDepcU)
 
 ---
-**[English Fluency Journey]{e}**
-* **[English Fluency Journey | 2.24M subscribers | YTB](https://www.youtube.com/@EnglishFluencyJourney)**
-
-  - [I’m Anna and welcome to my channel.]{s}
-  - [我是安娜，欢迎来到我的频道。]{g}
-
-  ---
-  - [Here, I post some useful information for English learners.]{s}
-  - [在这里，我发布了一些对英语学习者有用的信息。]{g}
-
-  ---
-  - [I’m from Ukraine and I’ve worked on my English and accent, for the most part, on my own, but you can find out and trace my story by watching my videos.]{s}
-  - [我来自乌克兰，大部分时间都是自己努力练习英语和口音的，但你可以通过观看我的视频了解并追踪我的故事。]{g}
-
-  ---
-  - [I’ve been studying American pronunciation for a long time, and I still do, and I guess I always will.]{s}
-  - [我研究美式发音已经很久了，现在依然如此，我想我永远都会继续。]{g}
-
-  ---
-  - [Learning a language, it’s a lifetime journey.]{s}
-  - [学习一门语言，是一段终身的旅程。]{g}
-
-  ---
-  - [I know exactly what it takes to become fluent and acquire an accent in a non-English speaking country.]{s}
-  - [我完全清楚在非英语国家要流利说话并学会口音需要什么。]{g}
-
-  - [Learn English with The Super Mario Bros Movie](https://www.youtube.com/watch?v=6QRwxvEyhts)
-
-
-**[English Fluency Journey]{e}**
-* **[English Fluency Journey | Hanna Khoma](https://www.englishfluencyjourney.com/)**
-
----
 ### 0003. Jonna Jinton·瑞典·乡村
 **[Jonna Jinton·瑞典]{e}**
 * **[Jonna Jinton | 5.25M subscribers | 瑞典 | YTB](https://www.youtube.com/@jonnajinton)**
@@ -594,6 +561,47 @@
   - [The Most Charming Village on Lake Garda - Italy | Min: 52:29 | 003](https://www.youtube.com/watch?v=TFz7VTnJoeE)
 
 ---
+### 0006. QUICK GLANCE KYOTO
+**[QUICK GLANCE KYOTO]{s}**
+* **[QUICK GLANCE KYOTO | 4.99K subscribers | YTB](https://www.youtube.com/@QuickGlanceKyoto/videos)**
+  - [冬の京都 雪景色](https://www.youtube.com/playlist?list=PLNgrE2MtpejU2xtTwT2Ez0SUxLil-jjdV)
+
+  ---
+  - [冬の京都❄️ 天龍寺 〜世界遺産で国の特別名勝指定の天龍寺](https://www.youtube.com/watch?v=vYLozGIX4Dg&list=PLNgrE2MtpejU2xtTwT2Ez0SUxLil-jjdV&index=12)
+
+---
+### 0006. Japan Travel Walk
+**[Japan Travel Walk]{s}**
+* **[Japan Travel Walk | 42.8K subscribers | YTB](https://www.youtube.com/@JapanTravelWalk/videos)**
+  - [First snowfall on Mount Fuji! Filmed at Oishi Park](https://www.youtube.com/watch?v=wwCSG9OH45s)
+
+---
+### 0006. J Cosmos and Jason's Life
+**[J Cosmos and Jason's Life]{s}**
+  - [Stunning Winter in Nagano, Japan | Snow Monkeys, Sacred Shrines & Alps | 4K Cinematic Film](https://www.youtube.com/watch?v=lj1glk7I9fc)
+
+---
+### 0006. GEO Discoveries
+**[GEO Discoveries]{s}**
+* **[GEO Discoveries | 3.56K subscribers | TVB](https://www.youtube.com/@GEODiscoveries8)**
+  - [Hidden Russia: The Most Impossible Country on Earth, Places No Road Can Reach |4K Travel Documentary, 隐藏的俄罗斯：地球上最不可能的国度，无路可及 | 4K旅游纪录片](https://www.youtube.com/watch?v=IQxKEEV93yo)
+
+  ---
+  - [Hidden Egypt: The Most Ancient Country on Earth | 4K Travel Documentary, 隐藏的埃及：地球上最古老的国家| 4K旅游纪录片](https://www.youtube.com/watch?v=R3XpcbfV17w)
+
+  ---
+  - [Oman: The Country Too Mystical to Be Real Most Travelers Will Never Find | 4K Travel Documentary, 阿曼：一个大多数旅行者永远找不到的神秘国家4K旅游纪录片](https://www.youtube.com/watch?v=rSJAZkXQHf4)
+
+  ---
+  - [HIMALAYAS: The Hidden Side of Earth’s Deadliest Mountains | 4k Travel Documentary, 喜马拉雅山：地球上最致命山脉的隐藏面4k旅游纪录片](https://www.youtube.com/watch?v=7dTbGz0e8z0)
+
+  ---
+  - [Unseen Canada: The Emptiest Country on Earth | 4K Travel Documentary, 看不见的加拿大：地球上最空旷的国家4K旅游纪录片](https://www.youtube.com/watch?v=4ny-EUcuwxM)
+
+  ---
+  - [Yemen: The Country That Hides Another World | 4K Travel Documentary, 也门：隐藏另一个世界的国家4K旅游纪录片](https://www.youtube.com/watch?v=LZR_EhalBq0)
+
+---
 ### 0007. Ariannita la Gringa
 **[Ariannita la Gringa]{e}**
 * **[Ariannita la Gringa | 2.17M subscribers  | YTB](https://www.youtube.com/@ariannitalagringa)**
@@ -647,6 +655,40 @@
     - [地道英伦腔｜沉浸式20分钟听力：和母语者聊聊美食那些事儿 British English Listening Practice Podcast - Native Speakers Talk About Food for 20 Minutes | Min: 20:28 | 003](https://v.douyin.com/EVdeQWYGcQI/)
     - [真实英语听力练习：听母语者聊汽车 Real English Listening Practice - Native Speakers Conversation About Cars | Min: 20:59 | 004](https://v.douyin.com/Vze-_sU_iV4/)
     - [购物英语会话 English Conversations for Shopping | Min: 10:54 | 005](https://v.douyin.com/fT4ea5d6OTQ/)
+
+---
+### 0007. English Fluency Journey
+**[English Fluency Journey]{e}**
+* **[English Fluency Journey | 2.24M subscribers | YTB](https://www.youtube.com/@EnglishFluencyJourney)**
+
+  - [I’m Anna and welcome to my channel.]{s}
+  - [我是安娜，欢迎来到我的频道。]{g}
+
+  ---
+  - [Here, I post some useful information for English learners.]{s}
+  - [在这里，我发布了一些对英语学习者有用的信息。]{g}
+
+  ---
+  - [I’m from Ukraine and I’ve worked on my English and accent, for the most part, on my own, but you can find out and trace my story by watching my videos.]{s}
+  - [我来自乌克兰，大部分时间都是自己努力练习英语和口音的，但你可以通过观看我的视频了解并追踪我的故事。]{g}
+
+  ---
+  - [I’ve been studying American pronunciation for a long time, and I still do, and I guess I always will.]{s}
+  - [我研究美式发音已经很久了，现在依然如此，我想我永远都会继续。]{g}
+
+  ---
+  - [Learning a language, it’s a lifetime journey.]{s}
+  - [学习一门语言，是一段终身的旅程。]{g}
+
+  ---
+  - [I know exactly what it takes to become fluent and acquire an accent in a non-English speaking country.]{s}
+  - [我完全清楚在非英语国家要流利说话并学会口音需要什么。]{g}
+
+  - [Learn English with The Super Mario Bros Movie](https://www.youtube.com/watch?v=6QRwxvEyhts)
+
+
+**[English Fluency Journey]{e}**
+* **[English Fluency Journey | Hanna Khoma](https://www.englishfluencyjourney.com/)**
 
 ---
 ### 0008. Lana Blakely 书籍、独自旅行、复古发现和随声思考
@@ -4677,71 +4719,7 @@
   - [Forever and Always Audrey Hepburn](https://www.youtube.com/watch?v=1HznLo-DVrI)
 
 ---
-### 0201. QUICK GLANCE KYOTO
-**[QUICK GLANCE KYOTO]{s}**
-* **[QUICK GLANCE KYOTO | 4.99K subscribers | YTB](https://www.youtube.com/@QuickGlanceKyoto/videos)**
-  - [冬の京都 雪景色](https://www.youtube.com/playlist?list=PLNgrE2MtpejU2xtTwT2Ez0SUxLil-jjdV)
-
-  ---
-  - [冬の京都❄️ 天龍寺 〜世界遺産で国の特別名勝指定の天龍寺](https://www.youtube.com/watch?v=vYLozGIX4Dg&list=PLNgrE2MtpejU2xtTwT2Ez0SUxLil-jjdV&index=12)
-
----
-### 0202. Japan Travel Walk
-**[Japan Travel Walk]{s}**
-* **[Japan Travel Walk | 42.8K subscribers | YTB](https://www.youtube.com/@JapanTravelWalk/videos)**
-  - [First snowfall on Mount Fuji! Filmed at Oishi Park](https://www.youtube.com/watch?v=wwCSG9OH45s)
-
----
-### 0202. J Cosmos and Jason's Life
-**[J Cosmos and Jason's Life]{s}**
-  - [Stunning Winter in Nagano, Japan | Snow Monkeys, Sacred Shrines & Alps | 4K Cinematic Film](https://www.youtube.com/watch?v=lj1glk7I9fc)
-
----
-### 0203. GEO Discoveries
-**[GEO Discoveries]{s}**
-* **[GEO Discoveries | 3.56K subscribers | TVB](https://www.youtube.com/@GEODiscoveries8)**
-  - [Hidden Russia: The Most Impossible Country on Earth, Places No Road Can Reach |4K Travel Documentary, 隐藏的俄罗斯：地球上最不可能的国度，无路可及 | 4K旅游纪录片](https://www.youtube.com/watch?v=IQxKEEV93yo)
-
-  ---
-  - [Hidden Egypt: The Most Ancient Country on Earth | 4K Travel Documentary, 隐藏的埃及：地球上最古老的国家| 4K旅游纪录片](https://www.youtube.com/watch?v=R3XpcbfV17w)
-
-  ---
-  - [Oman: The Country Too Mystical to Be Real Most Travelers Will Never Find | 4K Travel Documentary, 阿曼：一个大多数旅行者永远找不到的神秘国家4K旅游纪录片](https://www.youtube.com/watch?v=rSJAZkXQHf4)
-
-  ---
-  - [HIMALAYAS: The Hidden Side of Earth’s Deadliest Mountains | 4k Travel Documentary, 喜马拉雅山：地球上最致命山脉的隐藏面4k旅游纪录片](https://www.youtube.com/watch?v=7dTbGz0e8z0)
-
-  ---
-  - [Unseen Canada: The Emptiest Country on Earth | 4K Travel Documentary, 看不见的加拿大：地球上最空旷的国家4K旅游纪录片](https://www.youtube.com/watch?v=4ny-EUcuwxM)
-
-  ---
-  - [Yemen: The Country That Hides Another World | 4K Travel Documentary, 也门：隐藏另一个世界的国家4K旅游纪录片](https://www.youtube.com/watch?v=LZR_EhalBq0)
-
----
-### 0204. SoulEase Space
-**[SoulEase Space·Music]{s}**
-* **[SoulEase Space | 25.9K subscribers | 音乐 | YTB](https://www.youtube.com/@SoulEase_Space)**
-
-  - [Welcome to SoulEase Space—a serene place to unwind, soothe your soul, and find harmony. 🎹🌿]{s}
-  - [欢迎来到SoulEase空间——一个宁静的地方，让你放松身心，抚慰心灵，找到和谐。🎹🌿]{g}
-
-  ---
-  - [Here, every piano note flows softly, like a whisper of serenity, guiding you to inner peace and clarity.]{s}
-  - [这里，每一个钢琴音符都轻柔流淌，如同宁静的低语，引导你走向内心的平静与清晰。]{g}
-
-  ---
-  - [Let the soothing melodies help you drift off to deep sleep, focus easily, or simply unwind after a long day.]{s}
-  - [让舒缓的旋律帮助你进入深度睡眠，轻松集中注意力，或在漫长一天后放松身心。]{g}
-
-  ---
-  - [Close your eyes, take a deep breath, and allow your soul to find peace in this tranquil space.]{s}
-  - [闭上眼睛，深呼吸，让你的灵魂在这宁静的空间中找到平静。]{g}
-
-  ---
-  - [音乐疗法🌿 修复神经系统，停止过度思考 | 舒缓压力的放松音乐](https://www.youtube.com/watch?v=ecrL5FHBmFA)
-
----
-### 0205. Taylor Swift
+### 0201. Taylor Swift
 **[Taylor Swift]{e}**
 * **[Taylor Swift |  1.91M subscribers | YTB](https://www.youtube.com/@TaylorSwift/videos)**
 
@@ -4767,13 +4745,36 @@
   - [Taylor Swift: The Stories Behind Her Biggest Songs (Exclusive Interview)](https://www.youtube.com/watch?v=5B8-TJ8vsKY)
 
 ---
-### 0206. Eliott Tordo Erhu Player 二胡
+### 0202. Eliott Tordo Erhu Player 二胡
 **[Eliott Tordo Erhu Player 二胡]{s}**
 * **[Eliott Tordo Erhu Player 二胡 | 480K subscribers | YTB](https://www.youtube.com/@EliottTordo_Erhu/videos)**
   - [World of Warcraft covers | total: 22](https://www.youtube.com/watch?v=fkV9ThVvfLA&list=PLRJMyiugYfVJWxVSleW4cX0-BzUdnKhMx)
   - [Avatar : The last Airbender | The Legend of Korra Erhu Covers by Eliott Tordo | total: 22](https://www.youtube.com/watch?v=v2A5aKW9lFg&list=PLRJMyiugYfVLOfWnKVMGid-VXEz7n6Uq0)
   - [Erhu covers | total: 153](https://www.youtube.com/watch?v=cXJ8976qrMM&list=PLRJMyiugYfVJ7vNIiMdez-3E-YkblaXLy)
   - [Naruto covers | total: 23](https://www.youtube.com/watch?v=cXJ8976qrMM&list=PLRJMyiugYfVK__D2gsAMg7auoErUqr0qH)
+
+---
+### 0203. SoulEase Space
+**[SoulEase Space·Music]{s}**
+* **[SoulEase Space | 25.9K subscribers | 音乐 | YTB](https://www.youtube.com/@SoulEase_Space)**
+
+  - [Welcome to SoulEase Space—a serene place to unwind, soothe your soul, and find harmony. 🎹🌿]{s}
+  - [欢迎来到SoulEase空间——一个宁静的地方，让你放松身心，抚慰心灵，找到和谐。🎹🌿]{g}
+
+  ---
+  - [Here, every piano note flows softly, like a whisper of serenity, guiding you to inner peace and clarity.]{s}
+  - [这里，每一个钢琴音符都轻柔流淌，如同宁静的低语，引导你走向内心的平静与清晰。]{g}
+
+  ---
+  - [Let the soothing melodies help you drift off to deep sleep, focus easily, or simply unwind after a long day.]{s}
+  - [让舒缓的旋律帮助你进入深度睡眠，轻松集中注意力，或在漫长一天后放松身心。]{g}
+
+  ---
+  - [Close your eyes, take a deep breath, and allow your soul to find peace in this tranquil space.]{s}
+  - [闭上眼睛，深呼吸，让你的灵魂在这宁静的空间中找到平静。]{g}
+
+  ---
+  - [音乐疗法🌿 修复神经系统，停止过度思考 | 舒缓压力的放松音乐](https://www.youtube.com/watch?v=ecrL5FHBmFA)
 
 ---
 ### 0300. The Drew Barrymore Show
