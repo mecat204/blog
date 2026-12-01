@@ -553,25 +553,25 @@
   - [OpenSelena, omniget](https://github.com/OpenSelena/omniget)
 
 ---
-### 0014. 数字生命卡兹克
+### 0114. 数字生命卡兹克
 **[数字生命卡兹克]{s}**
 * **[数字生命卡兹克 | 愿我们永远对世界保持好奇。公众号：数字生命卡兹克](https://x.com/Khazix0918)**
   - [KKKKhazix, AIHOT](https://github.com/KKKKhazix/AIHOT)
     * [AI 新闻资讯：今日 AI 热点与大模型动态精选 · AIHOT](https://aihot.news/)
 
 ---
-### 0015. deepseek-ai/deepseek-harness
+### 0115. deepseek-ai/deepseek-harness
 **[deepseek-ai/deepseek-harness]{s}**
 * **[Deepseek](https://www.deepseek.com/en/harness/)**
 
 ---
-### 0016. 夏木GROW
+### 0116. 夏木GROW
 **[夏木GROW]{s}**
 * **[夏木GROW](https://x.com/Tanghulu188)**
   - [konlu, story-studio](https://github.com/konlu/story-studio)
 
 ---
-### 0017. Chetaslua·艺术家
+### 0117. Chetaslua·艺术家
 **[Chetaslua]{s}**
 * **[Chetaslua](https://x.com/chetaslua)**
   - [ChetasLua](https://github.com/ChetasLua)
@@ -585,7 +585,7 @@
 * **[krypton anime](https://codepen.io/editor/ChetasLua/pen/01a1c049-b1a4-76e0-89b4-dd53579cf204)**
 
 ---
-### 0018. Alisen·MAI麦造
+### 0118. Alisen·MAI麦造
 **[Alisen·MAI麦造]{s}**
 * **[MAI麦造](https://x.com/alisenray)**
 * **[Alisen, alisen39](https://github.com/alisen39)**
@@ -593,7 +593,7 @@
     * [什么火了·全网热榜、热点与快讯](https://whatshot.top/)
 
 ---
-### 0019. lumxss
+### 0119. lumxss
 **[lumxss]{s}**
 * **[lumxss@bkdgiffug | web3撸毛，日常分享，Cryptox AI重度用户AI工具分享](https://x.com/bkdgiffug)**
   - [矩媒 MatrixMedia](https://hanliang97.github.io/MatrixMedia/)
@@ -607,7 +607,7 @@
     * [FluxDown — The Download Manager, Rebuilt in Rust](https://fluxdown.com/)
 
 ---
-### 0020. 资源收集
+### 0120. 资源收集
 **[GK]{s}**
 * **[GK 资深玩家](https://x.com/0xGky)**
   - [zwc456baby, my-tv-webview](https://github.com/zwc456baby/my-tv-webview)
@@ -632,38 +632,38 @@
      - [Arena AI: The Official AI Ranking &amp; LLM Leaderboard](https://arena.ai/)
 
 ---
-### 0021. 洛克船长
+### 0121. 洛克船长
 **[洛克船长]{s}**
-* **[洛克船长](https://x.com/slashui)**
+* **[洛克船长 | 雅思备考中，独立开发，$TSLA](https://x.com/slashui)**
 
 ---
-### 0022. Three.js
+### 0122. Three.js
 **[Three.js]{s}**
 * **[Three.js | Making 3D easier since 2010.](https://x.com/threejs)**
   - [Game](https://karimbeyrouti.github.io/rainforest/codevember.html#/flight)
   - [rainforest](https://karimbeyrouti.github.io/rainforest)
 
 ---
-### 0024. alexei
+### 0124. alexei
 **[alexei]{s}**
 * **[alexei | just a person interested in everything, 只是一个对一切都感兴趣的人](https://x.com/alexeixbt)**
   - [Neuroplasticity: How Repetition Quietly Decides Who You Become | 神经可塑性：重复如何悄然决定你成为怎样的人](https://x.com/alexeixbt/article/2086051211271196886)
   - [潜意识影响身体](https://x.com/alexeixbt/status/2122028077815325035)
 
 ---
-### 0025. Jil Theo
+### 0125. Jil Theo
 **[Jil Theo theo_jil]{s}**
 * **[Jil Theo | 55. Full-time job. Raising a 5-year-old. Built 40K followers and 100M views anyway. Teaching you to write & grow online—even if you're "too old" or "too busy ".](https://x.com/theo_jil)**
   - [人生格言](https://x.com/theo_jil/status/2015499659058221180)
 
 ---
-### 0026. zubububu
+### 0126. zubububu
 **[zubububu]{s}**
 * **[zubububu·Japan](https://x.com/zubububu)**
   * [pet-the-cat](https://pet-the-cat.pages.dev/)
 
 ---
-### 0027. Abakcus
+### 0127. Abakcus
 **[Abakcus]{s}**
 * **[Abakcus | Abakcus is the best curation site for math and science.  Please subscribe my weekly newsletter! It is FREE, Abakcus 是数学和科学的最佳管理网站。请订阅我的每周通讯](https://x.com/abakcus)**
   - [Articles — Science, Math &amp; History Long Reads · Abakcus](https://abakcus.com/articles)
@@ -671,14 +671,14 @@
   - [arquitecturadotcom](https://www.youtube.com/@arquitecturadotcom/videos)
 
 ---
-### 0028. Antonio Lupetti·Math
+### 0128. Antonio Lupetti·Math
 **[Antonio Lupetti]{s}**
 * **[Antonio Lupetti | Founder of Algebrica.Building a free and open mathematical knowledge base. Algebrica的创始人。构建一个自由开放的数学知识库。](https://x.com/antoniolupetti)**
   - [antoniolupetti, algebrica](https://github.com/antoniolupetti/algebrica)
     * [Algebrica | A Mathematical Knowledge Base](https://algebrica.org/)
 
 ---
-### 0029. Csaba Kissi
+### 0129. Csaba Kissi
 **[Csaba Kissi]{s}**
 * **[Csaba Kissi | Coding Dinosaur • Entrepreneur • 200 projects • DM for collabs 编程恐龙 • 创业者 • 200个项目, 想合作请私信我](https://x.com/csaba_kissi)**
   - [ckissi, kinetics](https://github.com/ckissi/kinetics)
@@ -694,12 +694,32 @@
       * [Vision Agents 视觉代理；视觉智能体](https://visionagents.ai/)
 
 ---
-### 0030. ClaudeDevs
+### 0130. ClaudeDevs
 **[ClaudeDevs]{s}**
 * **[ClaudeDevs | Official updates for developers building with @ClaudeAI, 为开发人员提供的官方更新](https://x.com/ClaudeDevs)**
 
 ---
-### 0031. Tech Logic
+### 0131. AJ
+**[AJ,ItsmeAjajKV]{s}**
+* **[AJ](https://x.com/ItsmeAjayKV)**
+  - [llmsalad](https://www.youtube.com/@llmsalad)
+  - [Aj | LLM-salad](https://huggingface.co/aj9o9)
+
+---
+### 0132. SUOHA_AI
+**[SUOHA_AI]{s}**
+* **[SUOHA_AI](https://x.com/SUOHA_AI)**
+  - [human-3-quiz, life-reset](https://suoha888.github.io/human-3-quiz/life-reset/)
+
+---
+### 0133. Addy Osmani·大神
+**[Addy Osmani]{s}**
+* **[Addy Osmani](https://x.com/addyosmani)**
+  - [Addy Osmani](https://github.com/addyosmani)
+  - [Addy Osmani — Engineering, AI and Web Performance](https://addyosmani.com)
+
+---
+### 9998. Tech Logic
 **[Tech Logic]{s}**
 * **[Tech Logic | AI & Tech | Automation | Content Creator | Sharing AI Tools, Tech Tips & Industry Insights | Open for Paid Collabs | DM or Email: tech.logic568@gmail.com](https://x.com/The_techAI)**
 
@@ -1078,27 +1098,6 @@
 48. https://sciencedaily.com — Live stream of science news
 49. https://arxiv.org — Free preprints of scientific papers
 50. https://observablehq.com — Visualize data with live code
-
----
-### 0032. AJ
-**[AJ,ItsmeAjajKV]{s}**
-* **[AJ](https://x.com/ItsmeAjayKV)**
-  - [llmsalad](https://www.youtube.com/@llmsalad)
-  - [Aj | LLM-salad](https://huggingface.co/aj9o9)
-
----
-### 0033. SUOHA_AI
-**[SUOHA_AI]{s}**
-* **[SUOHA_AI](https://x.com/SUOHA_AI)**
-  - [human-3-quiz, life-reset](https://suoha888.github.io/human-3-quiz/life-reset/)
-
----
-### 0034. Addy Osmani·大神
-**[Addy Osmani]{s}**
-* **[Addy Osmani](https://x.com/addyosmani)**
-  - [Addy Osmani](https://github.com/addyosmani)
-  - [Addy Osmani — Engineering, AI and Web Performance](https://addyosmani.com)
-
 
 ---
 ### 9999. Software | Books | Download
