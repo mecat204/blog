@@ -1087,15 +1087,18 @@
   - [Aj | LLM-salad](https://huggingface.co/aj9o9)
 
 ---
-### 3000. 熟韻美
-**[熟韻美]{s}**
-* **[熟韻美 | 素材收集于生活及熟友投稿，若侵权不妥，请您私信联系删除！“熟”泛指的是30岁-60岁的成熟女性，“熟”最让人迷醉的9种风情①知性②高贵③体贴④养内⑤女人味⑥气质优雅⑦独立的美⑧最懂风情⑨红颜知己。](https://x.com/xdd1458)**
+### 0033. SUOHA_AI
+**[SUOHA_AI]{s}**
+* **[SUOHA_AI](https://x.com/SUOHA_AI)**
+  - [human-3-quiz, life-reset](https://suoha888.github.io/human-3-quiz/life-reset/)
 
 ---
-### 4000. Adult
-**[藍芽みずき🐑🌱サブ🎮]{e}**
-* **[藍芽みずき🐑🌱サブ🎮](https://x.com/aiga_mizuki_sub)**
-  - [mide-708](uncenx)
+### 0034. Addy Osmani·大神
+**[Addy Osmani]{s}**
+* **[Addy Osmani](https://x.com/addyosmani)**
+  - [Addy Osmani](https://github.com/addyosmani)
+  - [Addy Osmani — Engineering, AI and Web Performance](https://addyosmani.com)
+
 
 ---
 ### 9999. Software | Books | Download
