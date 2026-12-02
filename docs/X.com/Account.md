@@ -287,20 +287,7 @@
   - [RushiWoWen](https://rushiwowen.co/en/zen)
 
 ---
-### 0014. lumxss
-**[lumxss]{s}**
-* **[lumxss, web3撸毛，日常分享，Cryptox AI重度用户AI工具分享](https://x.com/bkdgiffug)**
-  - [awesome-math](https://github.com/rossant/awesome-math)
-  - [在线影视搜索与播放](https://zip0.com)
-  - [Exercism Code](https://exercism.org/)
-  - [awesome-llm-books](https://github.com/Jason2Brownlee/awesome-llm-books)
-  - [Codex-orange-book](https://github.com/bozhouDev/codex-orange-book)
-  - [WhisperSubTranslate](https://github.com/Blue-B/WhisperSubTranslate)
-  - [tubi](https://gdpr.tubi.tv/)
-  - [oil-oil, oil-motion](https://github.com/oil-oil/oil-motion)
-
----
-### 0015. 向阳乔木·Book
+### 0015. 向阳乔木·声渡 SubCast
 **[向阳乔木]{s}**
 * **[向阳乔木](https://x.com/vista8)**
   - [qiaomu-reader](https://github.com/joeseesun/qiaomu-reader)
@@ -388,14 +375,14 @@
   - [BlackNico 柴郡｜AI 工具、开源项目与创作记录](https://blacknico.com/)
 
 ---
-### 0027. 知识分享官
+### 0027. 知识分享官·knowledgefxg
 **[知识分享官]{s}**
 * **[知识分享官](https://x.com/knowledgefxg)**
   - [英语学习资源导航 | 全网最全](https://en.knowledgefxg.com/)
   - [knowledgefxg, learning-english](https://github.com/knowledgefxg/learning-english)
 
 ---
-### 0100. 10倍生产力 · Douyin
+### 0100. 10倍生产力·Douyin
 **[10倍生产力]{s}**
 * **[10倍生产力 | 我是小鱼 | 伍佰章 | Douyin](https://v.douyin.com/Hjzxem9OFl4/)**
 
@@ -431,7 +418,7 @@
     - [老黄历 · 纸上光阴](https://github.com/feiyuaq/OldAlmanac-Win)
 
 ---
-### 0101. 耶莱加德 · Douyin
+### 0101. 耶莱加德·Douyin
 **[耶莱加德]{s}**
 * **[耶莱加德 | 本事不大，创造神话，想学习更多赶紧关注 错过了就得等下次刷到了 | 叁佰章 | Douyin](https://v.douyin.com/YPjU-_kM9p0/)**
   - [开源跨平台屏幕控制项目](https://v.douyin.com/qvJJaDwk1ds/)
@@ -447,12 +434,12 @@
 * **[Elon Musk](https://x.com/elonmusk)**
 
 ---
-### 0103. lauren
+### 0103. lauren·poteto土豆姐
 **[lauren]{e}**
 * **[lauren](https://x.com/poteto)**
 
 ---
-### 0104. Shikhar
+### 0104. Shikhar·顶峰
 **[Shikhar]{s}**
 * **[Shikhar, making cool stuff with AI 3D / games](https://x.com/xikhar)**
   - [Shikhar](https://github.com/xikhar)
@@ -717,6 +704,23 @@
 * **[Addy Osmani](https://x.com/addyosmani)**
   - [Addy Osmani](https://github.com/addyosmani)
   - [Addy Osmani — Engineering, AI and Web Performance](https://addyosmani.com)
+
+---
+### 8000. lumxss
+**[lumxss]{s}**
+* **[lumxss, web3撸毛，日常分享，Cryptox AI重度用户AI工具分享](https://x.com/bkdgiffug)**
+  - [awesome-math](https://github.com/rossant/awesome-math)
+  - [在线影视搜索与播放](https://zip0.com)
+  - [Exercism Code](https://exercism.org/)
+  - [awesome-llm-books](https://github.com/Jason2Brownlee/awesome-llm-books)
+  - [Codex-orange-book](https://github.com/bozhouDev/codex-orange-book)
+  - [WhisperSubTranslate](https://github.com/Blue-B/WhisperSubTranslate)
+  - [tubi](https://gdpr.tubi.tv/)
+  - [oil-oil, oil-motion](https://github.com/oil-oil/oil-motion)
+
+  ---
+  **[list]{s}**
+    - [i8K影视导航](https://i8k.tv/)
 
 ---
 ### 9995. Geek
