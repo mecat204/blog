@@ -59,6 +59,12 @@
   - [盘活不动的东西，用投影映射整活 | 0001](https://v.douyin.com/8Oct22iLwqA/)
 
 ---
+### 0008. 回忆
+**[回忆]{s}**
+* **[回忆 | 我喜欢搭多米诺骨牌 | 佰章 | Douyin](https://v.douyin.com/7u2iXtsm1nw/)**
+  - [乒乓球塔的毁灭 多米诺骨牌](https://v.douyin.com/8ZH_yXcxD9E/)
+
+---
 ### 9999. Download
 **[dlpanda]{s}**
 * **[dlpanda](https://www.dlpanda.com)**

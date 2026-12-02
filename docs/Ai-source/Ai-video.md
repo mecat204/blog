@@ -699,10 +699,15 @@ f
 ---
 ### 0019. 不等AI离子
 **[不等AI离子]{s}**
-* **[不等AI离子 | 探索东方美学新视觉 原创视频](https://v.douyin.com/fLSaPOWTtmM/)**
+* **[不等AI离子 | 探索东方美学新视觉 原创视频 | 伍佰章 | Douyin](https://v.douyin.com/fLSaPOWTtmM/)**
   - [少年，你的剑胎动了](https://v.douyin.com/Zpk1QnLFPzc/)
   - [清明节，先饮茶啦，开始架设我的个人世界观啦，九霄茶馆](https://v.douyin.com/Uy660R86v1M/)
   - [初登仙路，心浮气躁，最易为儿女情长所惑。 情乱则神散，神散则道消。 唯有凝心静气，斩断情丝，方能守得道心，求得长生。](https://v.douyin.com/1O4bVAS68Vk/)
+
+  ---
+  **[001.离子小片场]{g}**
+    - [这样的工作太令人窒息了 | 001](https://v.douyin.com/97rwcowYfcc/)
+    - [师尊修行三百年，竟然修成了执事弟子 | 025](https://v.douyin.com/xn7SvLOqfD8/)
 
 ---
 ### 0020. 阿丸焖居
@@ -2751,6 +2756,9 @@ f
     - [巢深林不过一枝，饮大河不过满腹 | 029](https://v.douyin.com/ango7uTeMCY/)
 
     ---
+    - [逢人且说三分话，未可全抛一片心 | 039](https://v.douyin.com/aTLRXXf1LuI/)
+
+    ---
     - [低谷不能比较、成长不等于感谢苦难 | Min: 03:27 | 042](https://v.douyin.com/8G--UKuvv08/)
     - [《西游记》里有一根“捆仙索”，越是挣脱捆的越紧，火烧刀砍都没用。真正的解法就是别动。你不动，不挣脱，捆仙索自动就松下来，解开了。 | 好了散人]{lb}
 
@@ -3024,6 +3032,7 @@ f
     - [AI短片《跳楼机》| Min: 00:36 | 021](https://v.douyin.com/9yjY327OE74/)
     - [伪似之辨 | Min: 01:19 | 022](https://v.douyin.com/BoEcjRlnDCU/)
     - [自制AI短片《做账大师》| Min: 00:21 | 039](https://v.douyin.com/yjJAUxfssEA/)
+    - [自制AI短片《投资困境》| Min: 00:31 | 046](https://v.douyin.com/ru7USTWhlFQ/)
 
 ---
 ### 0134. 艾米漫剧·MaxMindAI wan3.0
@@ -3321,6 +3330,7 @@ f
   - [这个问题应该早就有了答案](https://v.douyin.com/U7GiYlQQkKA/)
   - [「言出法随」只是许了一个小小的愿望，真灵“凝”啊](https://v.douyin.com/qhmqm3FKt7U/)
   - [在“凡人”的世界里，各个都是“传奇”](https://v.douyin.com/qFSn6h2-G3c/)
+  - [「程天坤」虽老夫不善杀伐，但伤我师弟者老夫定要摇人［Kan］他](https://v.douyin.com/vUSP5W6dIcY/)
 
 ---
 ### 0158. DoroPP
@@ -3535,6 +3545,7 @@ f
 ### 0180. 花原宝宝·GenshinImpact
 **[花原宝宝]{s}**
 * **[花原宝宝 | 自从看了花原宝宝之后抽卡再也没歪过了 | 叁佰章 | Douyin](https://v.douyin.com/i9E4IrgYODQ/)**
+  - [想找个年薪百万还得是体制内的](https://v.douyin.com/SESYYwtpDO4/)
 
   ---
   **[001. GenshinImpact]{g}**
@@ -3628,7 +3639,15 @@ f
 ### 0188. 光遇AIGC
 **[光遇AIGC]{s}**
 * **[光遇AIGC | 喜好AIGC视频，做一些搞笑视频与半写实。| 佰章 | Douyin](https://v.douyin.com/UsDJ1T0jQgY/)**
-  - [风吹起她们的美---AIGC视频 同样吹进你的脑海中](https://v.douyin.com/p-AZdcCBz2g/)
+
+  ---
+  **[001.AIGC幻想下的女孩们]{g}**
+    - [风吹起她们的美---AIGC视频 同样吹进你的脑海中 | 004](https://v.douyin.com/p-AZdcCBz2g/)
+
+  ---
+  **[002.搞笑--大肥鱼在此]{g}**
+    - [高级感--搞笑AIGC短视频 “我要氛围感拉满，还有高级感”“收到” | 011](https://v.douyin.com/y1z2wsBT2Fo/)
+
 
 ---
 ### 0189. 赵小小嘿
@@ -3680,12 +3699,15 @@ f
 ---
 ### 0195. 历史喵
 **[历史喵]{s}**
-* **[历史喵 | 佰章 | Douyin](https://v.douyin.com/WWHVhMBv4i0/)**
+* **[历史喵 📖大明小状师 |  📖咸鱼郎君 | 佰章 | Douyin](https://v.douyin.com/WWHVhMBv4i0/)**
 
   ---
   **[001. 咸鱼郎君]{g}**
     - [开局直接被绣球砸晕 | Min: 02:56 | 001](https://v.douyin.com/Smh5G4WBm8g/)
     - [穿越的第一天，被绣球砸晕，意外多了一个娘子 | Min: 03:53 | 002](https://v.douyin.com/UNi1ZuUwec0/)
+    - [唐宁拆穿老道士 | Min: 03:19 | 008](https://v.douyin.com/ajDcgQtDxc0/)
+    - [唐夭夭踢飞小贼，钟意唐宁月下谈心 | Min: 06:17 | 009](https://v.douyin.com/7yrmRSDQlVg/)
+    - [钟意邀请唐宁 | Min: 02:56 | 011](https://v.douyin.com/Y20KFvt5GJY/)
 
 ---
 ### 0196. AiGC 梧眠
@@ -3835,6 +3857,31 @@ f
     - [幸好有你 | 009](https://v.douyin.com/7kBwnAaC5fY/)
     - [假如咕咕嘎嘎是富二代老板 | 011](https://v.douyin.com/Ru0zqNruxn8/)
     - [咕咕嘎嘎：吃了不烧心的“尖叫面包” | 029](https://v.douyin.com/eHXPponcl60/)
+
+---
+### 0207. 万物剥壳
+**[万物剥壳]{s}**
+* **[万物剥壳 | 把事物坚硬晦涩的外壳剥开，露出内个的理论。| 佰章 | Douyin](https://v.douyin.com/x-a3tbxlmAk/)**
+
+  ---
+  **[001.10亿人看过的冷知识]**
+    - [别再觉得头上的白头发碍眼了，它帮你挡了很多劫 | 083](https://v.douyin.com/FmrUeDUyhXo/)
+
+---
+### 0208. 沐子桃
+**[沐子桃]{s}**
+* **[沐子桃 | 第一人称沉浸式仙侠短剧✨ 被青云仙宗叛逆师姐撩爆的日常 | 叁佰章 | Douyin](https://v.douyin.com/fGOUdjRK3yQ/)**
+  - [从“千万别吃啊”到“道侣契”——男主的生日惊喜变成了惊吓](https://v.douyin.com/cTdMW9WMArY/)
+
+---
+### 0209. 金汐Doro
+**[金汐Doro]{s}**
+* **[金汐Doro | Flova.ai新锐作者/TapNow优创  历史世界的dora | 冰河时代的长毛dora | 伍佰章 | Douyin](https://v.douyin.com/jk2OgAM-OeE/)**
+
+  ---
+  **[001. doro生态]{g}**
+    - [远古doro:高空大战 | 038](https://v.douyin.com/N3nOKUA9Ouc/)
+
 
 ---
 ### 0300. YTB-Ai漫剧
@@ -4288,6 +4335,9 @@ f
     - [董萱儿再见韩老魔 | 183](https://v.douyin.com/nG9PDOCKoI8/)
     - [钟吾的结局会是怎样的呢 | 192](https://v.douyin.com/LMs_jVbd_7w/)
     - [钟吾报仇十年不晚 | 194](https://v.douyin.com/vAXTVGjj7Go/)
+    - [假如庚精需要手动淬炼 | 209](https://v.douyin.com/ByIw8raBpr0/)
+    - [至阳上人一上来就和白凝夫人加密通话 | 207](https://v.douyin.com/aawKmA2vlT8/)
+    - [没办法他给的实在太多了 魏无涯 韩老魔 至阳上人 | 211](https://v.douyin.com/-u47Y6Kq6EM/)
 
 ---
 ### 4001. 灵凌玲
