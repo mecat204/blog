@@ -5150,10 +5150,14 @@
 **[yfantasy]{s}**
 * **[yfantasy](https://yfantasy.me/)**
 
+---
 **[藍芽みずき🐑🌱サブ🎮]{e}**
 * **[藍芽みずき🐑🌱サブ🎮](https://x.com/aiga_mizuki_sub)**
   - [mide-708](uncenx)
 
+---
+**[duanju]{s}**
+* **[duanju](one.duanju)**
 ---
 ### 4001. Jinnytty 企鵝妹 지니티
 **[Jinnytty 企鵝妹 지니티]{e}**
@@ -5204,7 +5208,7 @@
 ### 9998. Github
 **[Github]{s}**
 * **[Github | 703K subscribers | YTB](https://www.youtube.com/@GitHub/videos)**
-  - []()
+  - [Building domain-specific AI agents for hardware reliability at NVIDIA](https://www.youtube.com/watch?v=M_tzUBAfRP0)
 
 ---
 ### 9999. Download
