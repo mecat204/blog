@@ -723,6 +723,46 @@
   **[list]{s}**
     - [i8K影视导航](https://i8k.tv/)
 
+
+---
+### 9990. Xiao Lu
+**[Xiao Lu]{s}**
+* **[Xiao Lu | 谢谢您关注小露，主要分享一些网络资源以及技巧，欢迎大家互相学习和讨论。 👉小露的油管 https://youtube.com/@xlu 👉小露的博客 https://kejixiaolu.com](https://x.com/loriestaie)**
+  - [科技小露](https://kejixiaolu.com)
+
+---
+### 9991. 邦比快跑
+**[邦比快跑]{s}**
+* **[邦比快跑](https://x.com/binbinmath)**
+  - [个人主页](https://bbseed.com/?from=buffett)
+  - [巴菲特致股东信知识库](https://learnbuffett.com)
+  - [查理·芒格的思维模型](https://mungermodels.com)
+  - [AI产业链地图](https://aichainmap.com)
+  - [阿段笔记](https://learnduan.com)
+  - [binbinmath](https://github.com/binbinmath)
+
+---
+### 9992. jyfcjing
+**[jyfcjing]{s}**
+* **[jyfcjing](https://x.com/jyfcjing)**
+  - [Chinese Explained: Culture, Language, Festivals &amp; Life](https://chineseexplained.com/)
+
+---
+### 9993. 学爸加加油
+**[学爸加加油]{s}**
+* **[学爸加加油 | 二年级家长  | 教育资源分享 |  对孩子有一些期待，所以先努力鸡自己。学爸加加油！](https://x.com/xuebajiajiayou)**
+  - [学爸加加油](https://xuebajiajiayou.com/1491/)
+
+---
+### 9994. ahhhhfs
+**[ahhhhfs]{s}**
+* **[ahhhhfs | 分享好用的 AI 工具、开源项目和互联网实用工具。发现值得分享的软件，也记录实用技巧和折腾经验。](https://x.com/abskoop)**
+  - [地址发布页](https://dizhi.abskoop.com)
+  - [主站](https://ahhhhfs.com)
+  - [英文站](https://ahhhhfs.com/en/)
+  - [学霸云搜](https://xbwpys.com)
+  - [巴菲特知识库](https://learnbuffett.com/)
+
 ---
 ### 9995. Geek
 **[Geek]{s}**
