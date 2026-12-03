@@ -116,7 +116,7 @@
   - [Soothing Cello Classic 🎻 [No Ads] | Gentle & Relaxing BGM for Reading & Rest | Elise Piano | 舒缓的大提琴经典 | 适合阅读与休息的舒缓背景音乐 | Elise钢琴](https://www.youtube.com/watch?v=6_XbbORDB2c&list=RD6_XbbORDB2c&start_radio=1)
 
 ---
-### 0016. Oushin · zen
+### 0016. Oushin·Zen
 **[Oushin]{s}**
 * **[Oushin | Japanese zen music for focus, study, sleep and rest. | 68 subscribers | YTB](https://www.youtube.com/@OushinMusic/videos)**
 
@@ -212,7 +212,7 @@
     - [Deep Work Music – Discipline | Consistent Effort, Mental Control & Steady Work Progress, 深度工作音乐 – 纪律 | 一致的努力、心智控制与稳定的工作进展](https://www.youtube.com/watch?v=Uhmq6gmLpGQ&list=RDUhmq6gmLpGQ&start_radio=1)
 
 ---
-### 0024. Komorebi Zenata · Zen
+### 0024. Komorebi Zenata·Zen
 **[Komorebi Zenata]{s}**
 * **[Komorebi Zenata | 8.11K subscribers | YTB](https://www.youtube.com/@Komorebi-Zenata/videos)**
   - [Música Zen Japonesa | Música De Flauta Shakuhachi E Jardim Zen Para Meditação E Paz Interior, 禅乐音乐 | 竹笛音乐与禅意旋律, 禅园：冥想与内心平静的音乐](https://www.youtube.com/watch?v=fQ3UpzqfN3c)
