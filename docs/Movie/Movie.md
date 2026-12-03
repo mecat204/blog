@@ -259,7 +259,8 @@
 
 ---
 **[爱壹帆]{s}**
-  - **[爱壹帆](https://www.iyf.tv/)**
+  - [爱壹帆](https://www.iyf.tv/)
+  - [酷播](https://www.kubb.tv/)
 
 ---
 **[other]{s}**
