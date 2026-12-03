@@ -3720,6 +3720,7 @@ f
 **[柚叶知夏]{s}**
 * **[柚叶知夏 | 更新甜甜的二创，感谢您的驻足呀 视频禁止搬运 | 佰章 | Douyin](https://v.douyin.com/bnuyCfPHrm8/)**
   - [小鸽子减肥记](https://v.douyin.com/ZcB-KRJxyfo/)
+  - [沃雅妮莎:鱼跃龙门](https://v.douyin.com/KXAicb7MvpQ/)
 
   ---
   **[001. 贴贴日常]{g}**
@@ -3882,6 +3883,35 @@ f
   **[001. doro生态]{g}**
     - [远古doro:高空大战 | 038](https://v.douyin.com/N3nOKUA9Ouc/)
 
+---
+### 0210. 羽山若木·GenshinImpact
+**[羽山若木]{s}**
+* **[羽山若木 | 佰章 | Douyin](https://v.douyin.com/uxBXLbQvST0/)**
+  - [原神动画序章——捕风的异乡人 | Min: 16:12 | 001](https://v.douyin.com/-a27k9d3clM/)
+
+---
+### 0211. 林夕cz·GenshinImpact
+**[林夕cz]{s}**
+* **[林夕cz | 贰佰章 | Douyin](https://v.douyin.com/knpGq_AhbeM/)**
+  - [【原神】总有一天我会回到老故乡 | 00:51](https://v.douyin.com/fThhMBpaQiY/)
+
+---
+### 0212. Aether Visions
+**[Aether Visions]{e}**
+* **[Aether Visions | 每日更新 为您带来乐趣的AI视频 | 伍佰章 | Douyin](https://v.douyin.com/kwkIceGtB9o/)**
+
+  ---
+  **[001.末世列车/庇护所合集]{e}**
+    - [海啸来袭！十二星座决定你的“庇护所” | Min: 01:35 | 001](https://v.douyin.com/BY2iE5t9aCw/)
+
+    ---
+    - [暴雪将至！十二星座决定你的专属“车厢” | Min: 01:57 | 003](https://v.douyin.com/6SfbsrPTJ5w/)
+
+    ---
+    - [《末世列车17》本次列车，开往堕落的太阳神殿，日光早已不再圣洁 | 043](https://v.douyin.com/Yorchrq2RZU/)
+
+    ---
+    - [怪物来袭！快躲进你的隐藏庇护所 | 048](https://v.douyin.com/EKGH4UCdymc/)
 
 ---
 ### 0300. YTB-Ai漫剧
