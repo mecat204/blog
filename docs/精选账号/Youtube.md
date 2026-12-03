@@ -5111,8 +5111,12 @@
 ---
 ### 2002. Techartist Science
 **[Techartist Science]{s}**
-* **[Techartist Science | 14 subscribers | YTB](https://www.youtube.com/@tech-artist)**
+* **[Techartist Science | 151 subscribers | YTB](https://www.youtube.com/@tech-artist)**
   - [How Do We Know What's Inside the Earth? (We've Only Dug 12 km), 我们如何知道地球内部是什么样子的？（我们只挖掘了12公里）](https://www.youtube.com/watch?v=vmPKYdS_1gs)
+
+---
+**[Techartist]{s}**
+* **[Techartist](https://iamtechartist.com/education/)**
 
 ---
 ### 2500. Katie Clarke

@@ -460,6 +460,7 @@
 **[Techartist]{s}**
 * **[Techartist·iamtechartist](https://github.com/iamtechartist)**
   - [evolution, 进化、演变、发展](https://iamtechartist.com/evolution/)
+  - [trigonometric-functions](https://iamtechartist.com/trigonometric-functions/)
 
 ---
 ### 0106. Lovis Odin
