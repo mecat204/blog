@@ -429,14 +429,18 @@
   - [BilldDesk远程桌面软件-免费流畅的远程连接电脑手机](https://desk.hsslive.cn/#/)
 
 ---
-### 0102. Elon Musk
-**[Elon Musk]{s}**
-* **[Elon Musk](https://x.com/elonmusk)**
+### 0102. Dima Nurm ·I videos · AI music
+**[Dima Nurm]{s}**
+* **[Dima Nurm | AI videos · AI music · building DIMUL (agent team)Open to collabs & work → DM or nurymanau@obscyra.app](https://x.com/NURM_Dima)**
+  - [bscyra | Private messaging, designed for quiet conversations](https://nurymanau@obscyra.app)
+  - [001](https://x.com/NURM_Dima/status/2121698821495566832/video/1)
+  - [002](https://x.com/NURM_Dima/status/2128152115520671946/video/1)
 
 ---
 ### 0103. lauren·poteto土豆姐
 **[lauren]{e}**
 * **[lauren](https://x.com/poteto)**
+  - [@poteto's GitHub Wrapped 2026: 29,272 commits, 256-day streak](https://git-wrapped.com/profiles/poteto?theme=3)
 
 ---
 ### 0104. Shikhar·顶峰
@@ -707,6 +711,21 @@
   - [Addy Osmani — Engineering, AI and Web Performance](https://addyosmani.com)
 
 ---
+### 0134. ollama
+**[ollama]{s}**
+* **[ollama](https://x.com/ollama)**
+ - **[ollama](https://github.com/ollama/ollama)**
+
+---
+### 1000. Elon Musk
+**[Elon Musk]{s}**
+* **[Elon Musk](https://x.com/elonmusk)**
+  - [Dima Nurm](https://x.com/NURM_Dima)
+    * [DON'T PANIC SHIP FORTY-TWO](https://x.com/NURM_Dima/status/2121698821495566832/video/1)
+    * [AI SLOP](https://x.com/NURM_Dima/status/2128152115520671946/video/1)
+    * [osirisai.live](https://osirisai.live/)
+
+---
 ### 8000. lumxss
 **[lumxss]{s}**
 * **[lumxss, web3撸毛，日常分享，Cryptox AI重度用户AI工具分享](https://x.com/bkdgiffug)**
@@ -722,6 +741,11 @@
   ---
   **[list]{s}**
     - [i8K影视导航](https://i8k.tv/)
+
+---
+### 9989. 查特猫
+**[查特猫]{s}**
+* **[查特猫 | 润学情报｜海外招聘｜最新资讯](https://x.com/hugme517)**
 
 ---
 ### 9990. Xiao Lu

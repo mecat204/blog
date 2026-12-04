@@ -5130,6 +5130,12 @@
 * **[WorldCom EDU | 248K subscribers | YTB](https://www.youtube.com/@WorldcomEdu/courses)**
 
 ---
+### 3500. MS NOW
+**[MS NOW]{s}**
+* **[MS NOW | 10.1M subscribers | YTB](https://www.youtube.com/@msnow/videos)**
+  - [PANIC: Trump throws TANTRUM as GOP and Dems unite against him in surprise move, 恐慌：共和党和民主党出人意料地联合起来反对特朗普，特朗普大发脾气](https://www.youtube.com/watch?v=4ZDAFJsLGzc)
+
+---
 ### 4000. shuriperoch Shuri Atomi
 **[shuriperoch]{s}**
 * **[shuriperoch | 72.2K subscribers | YTB](https://www.youtube.com/@shuriperoch/videos)**
@@ -5158,6 +5164,7 @@
 ---
 **[duanju]{s}**
 * **[duanju](one.duanju)**
+
 ---
 ### 4001. Jinnytty 企鵝妹 지니티
 **[Jinnytty 企鵝妹 지니티]{e}**
