@@ -2122,6 +2122,12 @@
     - [忝为社稷神，自当死社稷 | Min: 00:45 | 609](https://v.douyin.com/875WaieHX9s/)
 
 ---
+### 3005. 南浔
+**[南浔]{s}**
+* **[南浔 | 简单的喜欢最长久 平凡的陪伴更安心 | 伍仟章 | Douyin](https://v.douyin.com/kq-LeV70JO4/)**
+  - [在人海之中找到了你 一切都变得有了意义 | 001](https://v.douyin.com/smv55wLLd0o/)
+
+---
 ### 9999. Music·Course
 **[AlgerMusicPlayer]{s}**
 * **[AlgerMusicPlayer | music | software](https://github.com/algerkong/AlgerMusicPlayer)**

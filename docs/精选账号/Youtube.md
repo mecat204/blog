@@ -1206,7 +1206,7 @@
 
   ---
   - [Stream now: https://bit.ly/2AYGd0x]{s}
-  - [立即观看：https://bit.ly/2AYGd0x]]{g}
+  - [立即观看：https://bit.ly/2AYGd0x]{g}
 
   ---
   - **[Alysa Liu Reacts to Historic U.S. Figure Skating Win, Quizzes Jimmy on His Figure Skating Knowledge | 刘艾丽莎对美国花样滑冰历史性胜利的回应，向吉米提问他的花样滑冰知识](https://www.youtube.com/watch?v=qYTYDm1IOQw)**
@@ -2392,10 +2392,11 @@
   - [加入我们，踏上这段激动人心且重要的旅程。]{g}
 
   ---
-  - **[Step Inside the International Space Station (POV Tour) | 走进国际空间站（视角导览）](https://www.youtube.com/watch?v=nmBbcNTUkOg)**
+  - [Step Inside the International Space Station (POV Tour) | 走进国际空间站（视角导览）](https://www.youtube.com/watch?v=nmBbcNTUkOg)
   - [Moonbound Episode 2 | For All Humanity](https://www.youtube.com/watch?v=ttiLcMUQq80)
   - [Moonbound 第二集 For All Humanity 为了全人类 | Bilibili](https://www.bilibili.com/video/BV1yH6eBqEMh/?spm_id_from=333.337.search-card.all.click)
   - [Agencywide Town Hall with NASA Administrator Jared Isaacman, Friday, Dec. 19, 2025](https://www.youtube.com/watch?v=WdQiPJ6KmRc)
+  - [The Europa Concept (Full Documentary),欧罗巴概念（完整纪录片）| Min: 01:02:46 | 2026.12.05](https://www.youtube.com/watch?v=Lbnb_HZP9io)
 
 ---
 ### 0019. Books | YTB
@@ -4613,6 +4614,15 @@
 
     ---
     - [I spent Christmas in Victorian London (not what I thought!), 我在维多利亚时代的伦敦度过了圣诞节（不是我想象的那样！）](https://www.youtube.com/watch?v=N2u-wd7OKek)
+
+---
+**[anabology·Claudia克劳迪娅·创作]{s}**
+* **[anabology](https://www.youtube.com/@anabology)**
+  - [i made a cookie ad with claude](https://www.youtube.com/watch?v=lXrujSvVuzY)
+  - [claude fable 5.2's first fable,克劳德寓言5.2的第一个寓言](https://www.youtube.com/watch?v=JLEUSKq4cX4)
+  - [Touch Glass (Windows Vista)](https://www.youtube.com/watch?v=mk7-yqaD5ek)
+  - [The Cake Is Not a Lie,蛋糕不是谎言](https://www.youtube.com/watch?v=fOD9kssbk5g)
+  - [WHITEPILL](https://www.youtube.com/watch?v=G7megUHUqFo)
 
 ---
 **[God's Love Unending]{s}**

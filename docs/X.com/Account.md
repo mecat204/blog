@@ -724,6 +724,26 @@
     * [DON'T PANIC SHIP FORTY-TWO](https://x.com/NURM_Dima/status/2121698821495566832/video/1)
     * [AI SLOP](https://x.com/NURM_Dima/status/2128152115520671946/video/1)
     * [osirisai.live](https://osirisai.live/)
+    * [Claudia's Warning: Why "Working as Intended" Is a Lyrical Masterpiece,克劳迪娅的警告：为什么“按预期工作”是抒情杰作](https://www.youtube.com/watch?app=desktop&v=N5FYfFk5KtM&ra=m)
+    * [Working as Intended (Official Original)](https://www.youtube.com/watch?v=Z6_ENp_fO_Y)
+
+---
+### 1200. Hailey
+**[Hailey]{e}**
+* **[Hailey | AI Video Creator · 3D Builder · Founder@BranvoOffici 专注 AI 视频、3D 动画专业创作，3D作品曾获大厂收购](https://x.com/HaileyAILabs)**
+
+---
+### 1400. anabology·Claudia克劳迪娅
+**[anabology]{s}**
+* **[anabology](https://x.com/anabology)**
+  - [语言分析学](https://anabology.com/)
+  - [Claudia 是一个以 Claude 为创作主题的 AI 人格化角色。]{lb}
+  - [anabology](https://www.youtube.com/@anabology)
+    * [i made a cookie ad with claude](https://www.youtube.com/watch?v=lXrujSvVuzY)
+    * [claude fable 5.2's first fable,克劳德寓言5.2的第一个寓言](https://www.youtube.com/watch?v=JLEUSKq4cX4)
+    * [Touch Glass (Windows Vista)](https://www.youtube.com/watch?v=mk7-yqaD5ek)
+    * [The Cake Is Not a Lie,蛋糕不是谎言](https://www.youtube.com/watch?v=fOD9kssbk5g)
+    * [WHITEPILL](https://www.youtube.com/watch?v=G7megUHUqFo)
 
 ---
 ### 8000. lumxss
@@ -796,7 +816,7 @@
 ### 9996. 沐阳
 **[沐阳]{s}**
 * **[沐阳 | 10年资深自媒体｜多平台｜AI变现玩家｜终身学习｜赚钱是第一要义｜效率控｜副业拉满](https://x.com/yyyole)**
-  - [Jellykit: 540+ Free Online Tools, No Upload](https://jellykit.site/)
+  - **[Jellykit: 540+ Free Online Tools, No Upload](https://jellykit.site/)**
 
   - **[list]{g}**
     - [AI越来越强！我觉得必须建立一个反常识的思维模式！即：非对称收益思维！！金融数学里，有个词叫正凸性，也很类似允许自己在低成本的事情上反复犯错，去捕捉低概率、高回报的机会。一旦成功，就能覆盖此前所有失败的成本，并获得超额收益。我们从小受到的教育，都在训练我们把每一件事都做对！所以，我们倾向于去做“正确率高”的事情！因为害怕犯错，会本能地放弃那些成功概率很低、但足以改变命运的机会，最终用无数个正确的小决定，换来一个平庸的大结果。只有学校的考试，会奖励你的正确率。真实的人生，个人成长或者创业，只奖励结果。很多人正确99次，往往不如极少数人正确1次。我们需要的是一个看起来不对等的人生：失败一百次也无伤根基，成功一次就能改写命运。AI时代最大的红利之一，就是试错成本正在急剧下降，个人能够探索的机会却在成倍增加。过去需要倾尽所有才能验证的想法，现在可能只需要一个周末。如果试错成本已经发生了数量级的下降，你却依然沿用过去那套追求万无一失的决策逻辑，那么你的谨慎，反而可能成为你最大的障碍和风险。所以，尽可能廉价地试错，大胆探索，一旦获得正向反馈，就集中资源放大收益。永远不要为了提高正确率，而牺牲成功的想象力。人生真正需要控制的是失败的代价，真正需要放大的是成功的上限。 | 001]{lb}
