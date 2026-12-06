@@ -35,14 +35,16 @@
 ---
 ### 0004. 热门榜单
 **[热门榜单]{s}**
-* **[百度指数](https://index.baidu.com)**
 * **[今日热榜](https://tophub.today)**
+* **[NewsNow](https://newsnow.busiyi.world/)**
+* **[XiaoHu.Ai](https://xiaohu.ai/x/)**
 * **[什么火了·全网热榜、热点与快讯](https://whatshot.top/)**
-* **[X榜单](https://xbangdan.com/)**
 * **[Latent Space](https://latent.space)**
 * **[Trending across the web — Weibo, Zhihu, Bilibili, Douyin &amp; more, refreshed live (2026) | UApiPro](https://uapis.cn/en/hotboard)**
 * **[Github中文社区](https://gitcn.org/)**
 * **[HelloGithub](https://hellogithub.com/)**
+* **[X榜单](https://xbangdan.com/)**
+* **[百度指数](https://index.baidu.com)**
 
 ---
 ### 0005. 视频素材
@@ -272,8 +274,16 @@
 * **[ihavenotv](https://ihavenotv.com/)**
 
 ---
-**[搜剧Ai]{s}**
+**[SubCast]{s}**
+* **[声渡 SubCast](https://subcast.qiaomu.ai/)**
+
+---
+**[搜剧AI]{s}**
 * **[搜剧Ai](https://souju.ai/)**
+
+---
+**[懂片AI]{s}**
+* **[懂片AI](https://dongpian17.com/)**
 
 ---
 ### 0029. 青禾导航

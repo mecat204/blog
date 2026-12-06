@@ -292,8 +292,12 @@
 * **[向阳乔木](https://x.com/vista8)**
   - [qiaomu-reader](https://github.com/joeseesun/qiaomu-reader)
   - [Qiaomu Reader](https://community.obsidian.md/plugins/qiaomu-reader)
-  - [声渡 SubCast：YouTube 和播客的双语字幕与 AI 精读](https://subcast.qiaomu.ai/)
   - [joeseesun, subcast](https://github.com/joeseesun/subcast)
+
+  ---
+  **[声渡 SubCast：YouTube 和播客的双语字幕与 AI 精读]{s}**
+    - [声渡 SubCast：YouTube 和播客的双语字幕与 AI 精读](https://subcast.qiaomu.ai/)
+    - [C:\Users\username\AppData\Roaming\ai.qiaomu.subcast]{lb}
 
 ---
 ### 0016. Romain Simon
@@ -622,6 +626,8 @@
      - [Latent Space](https://latent.space)
      - [AI Model &amp; API Providers Analysis | Artificial Analysis](https://artificialanalysis.ai/)
      - [Arena AI: The Official AI Ranking &amp; LLM Leaderboard](https://arena.ai/)
+     - [peach-mitao](https://github.com/peach-mitao/peach)
+     - [LIBVIO](https://www.libvio.lat/)
 
 ---
 ### 0121. 洛克船长
@@ -763,6 +769,16 @@
     - [i8K影视导航](https://i8k.tv/)
 
 ---
+### 9988. Albert Zhang
+**[Albert Zhang]{s}**
+* **[Engineer@Alipay](https://x.com/Az1992Albert)**
+
+  **[Design | Tech | AI]{g}**
+    - [Travel app](https://ohmycity.7mlstudio.com)
+    - [Map tool](https://everycitymap.com)
+    - [Invest](https://closingpost.7mlstudio.com/en)
+
+---
 ### 9989. 查特猫
 **[查特猫]{s}**
 * **[查特猫 | 润学情报｜海外招聘｜最新资讯](https://x.com/hugme517)**
@@ -773,6 +789,7 @@
 * **[Xiao Lu | 谢谢您关注小露，主要分享一些网络资源以及技巧，欢迎大家互相学习和讨论。 👉小露的油管 https://youtube.com/@xlu 👉小露的博客 https://kejixiaolu.com](https://x.com/loriestaie)**
   - [小露的油管](https://youtube.com/@xlu)
   - [科技小露](https://kejixiaolu.com)
+  - [华润赢](https://huarun.win/)
 
 ---
 ### 9991. 邦比快跑
