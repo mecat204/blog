@@ -35,6 +35,7 @@
 ---
 ### 0004. 热门榜单
 **[热门榜单]{s}**
+* **[向阳乔木](https://www.qiaomu.ai/)**
 * **[今日热榜](https://tophub.today)**
 * **[NewsNow](https://newsnow.busiyi.world/)**
 * **[XiaoHu.Ai](https://xiaohu.ai/x/)**

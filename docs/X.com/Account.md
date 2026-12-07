@@ -299,6 +299,10 @@
     - [声渡 SubCast：YouTube 和播客的双语字幕与 AI 精读](https://subcast.qiaomu.ai/)
     - [C:\Users\username\AppData\Roaming\ai.qiaomu.subcast]{lb}
 
+  ---
+  **[向阳乔木]{g}**
+    - [向阳乔木·做更多事，让更多人知道](https://www.qiaomu.ai/)
+
 ---
 ### 0016. Romain Simon
 **[Romain Simon]{s}**
@@ -759,8 +763,11 @@
 **[Fini.Yang]{s}**
 * **[Fini.Yang | 🛠️ 开源作者｜OpenPencil (7k+⭐ AI设计) ](https://x.com/FiniYang)**
   - [Fini,finiking](https://github.com/finiking?tab=repositories)
+
+  ---
   - [Fini Yang — 保持好奇，把想法做出来](https://finiyang.com/)
     * [山河造物志](https://atlas.finiyang.com/)
+    * [掌心萌物馆](https://cute.finiyang.com/)
 
 ---
 ### 1000. Elon Musk
