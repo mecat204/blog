@@ -535,6 +535,9 @@
   ---
   - [how-its-wired, 点亮一盏灯](https://how-its-wired.vercel.app/)
 
+  ---
+  - [依赖密码学的一切 · Well-Kept Secrets](https://well-kept-secrets.vercel.app/)
+
 ---
 ### 0109. Fei-Fei Li
 **[Fei-Fei Li]{e}**
@@ -804,6 +807,11 @@
   ---
   **[list]{s}**
     - [i8K影视导航](https://i8k.tv/)
+
+---
+### 9987. 暖暖爱AI
+**[暖暖爱AI]{s}**
+* **[暖暖爱AI,🙈 10年运营负责人,❤️ 真实体验 AI 工具,⭕️ 慢慢变好，也慢慢发光](https://x.com/nuannuan_share)**
 
 ---
 ### 9988. Albert Zhang

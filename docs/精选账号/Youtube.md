@@ -605,6 +605,27 @@
   - [Yemen: The Country That Hides Another World | 4K Travel Documentary, 也门：隐藏另一个世界的国家4K旅游纪录片](https://www.youtube.com/watch?v=LZR_EhalBq0)
 
 ---
+### 0006. Tourister
+**[Tourister]{s}**
+* **[Tourister, 447K subscribers, YTB](https://www.youtube.com/@Touristep/videos)**
+  - [Walking in Norway 🇳🇴 & Europe – I Almost Froze to Death, 走在挪威🇳🇴和欧洲——我差点被冻死](https://www.youtube.com/watch?v=SGmYxrme7hg)
+
+---
+### 0006. Mei Time
+**[Mei Time]{e}**
+* **[Mei Time, 447K subscribers, YTB](https://www.youtube.com/@Meitimeyt/videos)**
+  - [KYOTO in Heavy Snow ❄️ Winter Train Trip to Rural Kyoto (Kurama, Yase & Ohara) | Japan Travel Vlog](https://www.youtube.com/watch?v=dd-Fy3LHJF8)
+
+---
+### 0006. Alpine Village Walks
+**[Alpine Village Walks]{s}**
+* **[Alpine Village Walks, 14.5K subscribers, YTB](https://www.youtube.com/@AlpineVillageWalks/videos)**
+  - [Rainy Day in Ticino’s Historic Stone Villages 🇨🇭 | 4K Walking Tour](https://www.youtube.com/watch?v=8-18JIsq-x0)
+
+  ---
+  - [Rainy Day in Swiss Stone Villages 🇨🇭 | Old Lanes & Mountain Mist in 4K](https://www.youtube.com/watch?v=IqTU8B7HFNQ)
+
+---
 ### 0007. Ariannita la Gringa
 **[Ariannita la Gringa]{e}**
 * **[Ariannita la Gringa | 2.17M subscribers  | YTB](https://www.youtube.com/@ariannitalagringa)**
@@ -692,6 +713,12 @@
 
 **[English Fluency Journey]{e}**
 * **[English Fluency Journey | Hanna Khoma](https://www.englishfluencyjourney.com/)**
+
+---
+### 0007. English with Evie
+**[English with Evie]{e}**
+* **[English with Evie | 444K | YTB](https://www.youtube.com/@EnglishWithEvie)**
+  - [45 minutes of British English practice](https://www.youtube.com/watch?v=wOHrMYlkk10)
 
 ---
 ### 0008. Lana Blakely 书籍、独自旅行、复古发现和随声思考
@@ -4461,7 +4488,7 @@
 
 ---
 **[English with Evie]{e}**
-* **[English with Evie | 270K | YTB](https://www.youtube.com/@EnglishWithEvie)**
+* **[English with Evie | 444K | YTB](https://www.youtube.com/@EnglishWithEvie)**
 
 ---
 ### 0051. University English Hub
