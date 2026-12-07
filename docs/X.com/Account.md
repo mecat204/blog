@@ -736,6 +736,30 @@
  - **[ollama](https://github.com/ollama/ollama)**
 
 ---
+### 0135. abhinav (e/acc)·大神
+**[abhinav (e/acc)]{s}**
+* **[abhinav (e/acc)](https://x.com/AbhinavXJ)**
+  - **[JELLYKIT](https://jellykit.site/)**
+
+---
+### 0136. 词光·阿磊·大神
+**[阿磊]{s}**
+* **[阿磊 | 🌟 15 年独立开发者经验 ｜开源「词光」作者 · GitHub 6K+](https://x.com/yangleiocx3)**
+  - [Word Atlas 词光](https://github.com/designfuchen/word-atlas)
+  - [词光·阿磊](https://0xlei.tech/)
+  - [词光](https://0xlei.tech/words/)
+  - [小店](https://0xlei.tech/shop/)
+  - [视频之王](https://video.alei.dev/)
+
+---
+### 0137. Fini.Yang·大神
+**[Fini.Yang]{s}**
+* **[Fini.Yang | 🛠️ 开源作者｜OpenPencil (7k+⭐ AI设计) ](https://x.com/FiniYang)**
+  - [Fini,finiking](https://github.com/finiking?tab=repositories)
+  - [Fini Yang — 保持好奇，把想法做出来](https://finiyang.com/)
+    * [山河造物志](https://atlas.finiyang.com/)
+
+---
 ### 1000. Elon Musk
 **[Elon Musk]{s}**
 * **[Elon Musk](https://x.com/elonmusk)**
@@ -847,6 +871,8 @@
 **[沐阳]{s}**
 * **[沐阳 | 10年资深自媒体｜多平台｜AI变现玩家｜终身学习｜赚钱是第一要义｜效率控｜副业拉满](https://x.com/yyyole)**
   - **[Jellykit: 540+ Free Online Tools, No Upload](https://jellykit.site/)**
+  - [cathrynlavery, diagram-design](https://github.com/cathrynlavery/diagram-design)
+    * [Diagram Design](https://diagramdesign.dev/)
 
   - **[list]{g}**
     - [AI越来越强！我觉得必须建立一个反常识的思维模式！即：非对称收益思维！！金融数学里，有个词叫正凸性，也很类似允许自己在低成本的事情上反复犯错，去捕捉低概率、高回报的机会。一旦成功，就能覆盖此前所有失败的成本，并获得超额收益。我们从小受到的教育，都在训练我们把每一件事都做对！所以，我们倾向于去做“正确率高”的事情！因为害怕犯错，会本能地放弃那些成功概率很低、但足以改变命运的机会，最终用无数个正确的小决定，换来一个平庸的大结果。只有学校的考试，会奖励你的正确率。真实的人生，个人成长或者创业，只奖励结果。很多人正确99次，往往不如极少数人正确1次。我们需要的是一个看起来不对等的人生：失败一百次也无伤根基，成功一次就能改写命运。AI时代最大的红利之一，就是试错成本正在急剧下降，个人能够探索的机会却在成倍增加。过去需要倾尽所有才能验证的想法，现在可能只需要一个周末。如果试错成本已经发生了数量级的下降，你却依然沿用过去那套追求万无一失的决策逻辑，那么你的谨慎，反而可能成为你最大的障碍和风险。所以，尽可能廉价地试错，大胆探索，一旦获得正向反馈，就集中资源放大收益。永远不要为了提高正确率，而牺牲成功的想象力。人生真正需要控制的是失败的代价，真正需要放大的是成功的上限。 | 001]{lb}
