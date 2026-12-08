@@ -39,6 +39,7 @@
   - [Work](Work/Work)
   - [DigitalMediaPlatform](Work/DigitalMediaPlatform)
   - [ChatGPT](Work/ChatGPT)
+  - [SubCast](Work/SubCast)
 
 ---
 * **理想生活**
