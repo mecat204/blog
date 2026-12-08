@@ -770,16 +770,26 @@
     * [掌心萌物馆](https://cute.finiyang.com/)
 
 ---
-### 0138. ihavenotv.com - Documentaries
+### 0138. Rez·大神
+**[Rez]{s}**
+* **[Rez | Just getting started on X, I do model generations, speculations, and yap.](https://x.com/RezAIT00)**
+  - [ONE SHOT](https://x.com/RezAIT00/status/2129582921811918914/video/1)
+
+---
+### 0139. ihavenotv.com - Documentaries
 **[ihavenotv.com - Documentaries]{s}**
 * **[ihavenotv.com - Documentaries](https://x.com/ihavenotv_com)**
   - [Documentaries - watch free online documentaries - ihavenotv.com](https://ihavenotv.com/)
 
 ---
-### 0138. Rez·大神
-**[Rez]{s}**
-* **[Rez | Just getting started on X, I do model generations, speculations, and yap.](https://x.com/RezAIT00)**
-  - [ONE SHOT](https://x.com/RezAIT00/status/2129582921811918914/video/1)
+### 0140. Vidu AI
+**[Vidu AI]{s}**
+* **[Vidu AI | Vidu, our world generation model. @motubrain , our world action model.](https://x.com/ViduAI_official)**
+  - [GitHub](https://github.com/shengshu-ai/Vidu-S3)
+  - [Hugging Face](https://huggingface.co/GensPI/Vidu-S3)
+  - [ModelScope](https://modelscope.cn/models/GensPI/Vidu-S3)
+  - [Paper](https://arxiv.org/pdf/2612.05429)
+  - [Join us now](https://discord.gg/JaW3SXgCdZ)
 
 ---
 ### 1000. Elon Musk
