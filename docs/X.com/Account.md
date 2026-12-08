@@ -770,6 +770,12 @@
     * [掌心萌物馆](https://cute.finiyang.com/)
 
 ---
+### 0138. Rez·大神
+**[Rez]{s}**
+* **[Rez | Just getting started on X, I do model generations, speculations, and yap.](https://x.com/RezAIT00)**
+  - [ONE SHOT](https://x.com/RezAIT00/status/2129582921811918914/video/1)
+
+---
 ### 1000. Elon Musk
 **[Elon Musk]{s}**
 * **[Elon Musk](https://x.com/elonmusk)**
@@ -814,6 +820,12 @@
   ---
   **[list]{s}**
     - [i8K影视导航](https://i8k.tv/)
+
+---
+### 9986. 小众软件
+**[小众软件]{s}**
+* **[小众软件 | 小众软件官方账户。自动发布小众软件、电脑玩物的最新文章或常用软件的升级信息](https://x.com/appinn)**
+  - [小众软件-分享免费、小巧、实用、有趣、绿色的软件](https://www.appinn.com/)
 
 ---
 ### 9987. 暖暖爱AI
@@ -875,6 +887,15 @@
   - [英文站](https://ahhhhfs.com/en/)
   - [学霸云搜](https://xbwpys.com)
   - [巴菲特知识库](https://learnbuffett.com/)
+
+---
+### 9994. ahhhhfs | AI & Open Source
+**[ahhhhfs | AI & Open Source]{s}**
+* **[ahhhhfs | AI & Open Source](https://x.com/ahhhhfs)**
+  - [Main site](https://ahhhhfs.com)
+  - [English site](https://ahhhhfs.com/en/)
+  - [Xueba Search](https://xbwpys.com)
+  - [Link page](https://dizhi.abskoop.com)
 
 ---
 ### 9995. Geek
