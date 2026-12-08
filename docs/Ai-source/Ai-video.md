@@ -2786,6 +2786,21 @@ f
     ---
     - [不要修复任何伤害过你的关系:善待自己 | Min: 01:06 | 058](https://v.douyin.com/80p7Gknnx_s/)
 
+    ---
+    - [只有身处低谷，才能看清一些人 | Min: 01:00 | 059](https://v.douyin.com/4vRJ5BG1uEo/)
+
+    ---
+    - [命运的漏洞就是你越装作不在意，一切反而越顺利 | Min: 02:35 | 060](https://v.douyin.com/PImonEdJBXw/)
+
+    ---
+    - [人生复利最高的30个习惯 | Min: 02:32 | 061](https://v.douyin.com/E9vTq75WZ54/)
+
+    ---
+    - [笨、傻、愚、蠢，有啥区别 | Min: 02:31 | 062](https://v.douyin.com/20-EabPCKBs/)
+
+    ---
+    - [普通人真的能做到吗 | Min: 02:03 | 063](https://v.douyin.com/uFOTfynI8_A/)
+
 ---
 ### 0114. AI创可贴
 **[AI创可贴]{s}**
@@ -3915,6 +3930,21 @@ f
 
     ---
     - [怪物来袭！快躲进你的隐藏庇护所 | 048](https://v.douyin.com/EKGH4UCdymc/)
+
+---
+### 0213. 莫甘娜
+**[莫甘娜]{e}**
+* **[莫甘娜 | 欢迎来到我的世界！ 我会好好更新的 | 佰章 | Douyin](https://v.douyin.com/20hyP6_JETk/)**
+  - [骑马与砍杀之标枪继承制，你们真是害苦了朕](https://v.douyin.com/SOMjcuFVxRw/)
+
+---
+### 0214. 一个人的历史
+**[一个人的历史]{e}**
+* **[一个人的历史 | 伍佰章 | Douyin](https://v.douyin.com/zYGE-fbe-rI/)**
+
+  ---
+  **[001.Ai历史合集]{g}**
+    - [一眼千年，算尽天机，千古第一神算袁天罡 | Min: 02:25 | 064](https://v.douyin.com/QT9WeqHvm_I/)
 
 ---
 ### 0300. YTB-Ai漫剧
