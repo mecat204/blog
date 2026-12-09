@@ -26,7 +26,7 @@
 ---
 ### 0001. UC Berkeley·伯克利大学
 **[UC Berkeley]{s}**
-* **[UC Berkeley·伯克利大学](https://www.youtube.com/ucberkeley)**
+* **[UC Berkeley·伯克利大学 | 268K subscribers | YTB](https://www.youtube.com/ucberkeley)**
 
   ---
   **[伯克利大学]{g}**
@@ -38,14 +38,15 @@
   - [教美国大学生实录 | 留学](https://v.douyin.com/X1VS37UckpQ/)
 
 ---
-### 0002. MIT· 麻省理工学院
-**[Massachusetts Institute of Technology (MIT) · 麻省理工学院]{s}**
-* **[MIT | 976K | YTB](https://www.youtube.com/@mit/videos)**
+### 0002. MIT·麻省理工学院
+**[Massachusetts Institute of Technology (MIT)·麻省理工学院]{s}**
+* **[MIT | 976K subscribers | YTB](https://www.youtube.com/@mit/videos)**
 
   ---
   **[麻省理工学院]{g}**
     - [web.mit.edu](https://web.mit.edu/)
 
+---
 * **[麻省理工长毛兔 | mitbunny.ai | 分享普通人业余真实学习过程 | 非开发背景学vibe coding 和 研究产品 | 叁佰章 | Douyin](https://v.douyin.com/4llPHG_El8c/)**
 
   ---
@@ -61,7 +62,7 @@
 ---
 ### 0003. New York University
 **[New York University]{s}**
-* **[New York University | 119K | YTB](https://www.youtube.com/@newyorkuniversity/videos)**
+* **[New York University | 119K subscribers | YTB](https://www.youtube.com/@newyorkuniversity/videos)**
   - [NYU's 2022 Commencement Speaker Taylor Swift](https://www.youtube.com/watch?v=OBG50aoUwlI)
 
   ---
@@ -71,7 +72,7 @@
 ---
 ### 0004. Harvard Unviersity
 **[Harvard Unviersity]{s}**
-* **[Harvard University | 2.86M | YTB](https://www.youtube.com/@harvard/videos)**
+* **[Harvard University | 2.86M subscribers | YTB](https://www.youtube.com/@harvard/videos)**
 
   ---
   **[list]{g}**
