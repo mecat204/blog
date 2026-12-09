@@ -242,7 +242,7 @@
 ---
 ### 9999. Download
 **[dlpanda]{s}**
-* **[dlpanda](https://www.dlpanda.com)**
+* **[dlpanda | TikTok Video & Photo Downloader](https://www.dlpanda.com)**
 
 ---
 * **[English Rource]{s}**

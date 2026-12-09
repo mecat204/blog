@@ -180,6 +180,12 @@
   - [古代几万人打仗，靠什么知道该进还是该退 | 011](https://v.douyin.com/Oj8AfL-uqVY/)
 
 ---
+### 0100. Royal History 王室历史,皇室历史
+**[Royal History]{s}**
+* **[Royal History | 8.34K subscribers | YTB](https://www.youtube.com/@RoyalHistory-icdi)**
+  - [The Han Dynasty | The Golden Age of Ancient China Documentary | Chinese History, 汉朝|中国古代纪录片的黄金时代 |中国历史](https://www.youtube.com/watch?v=dN6Qap-W90Q)
+
+---
 ### 9999. 开源项目
 **[必应]{s}**
 * **[必应 | bing.com](https://cn.bing.com/)**
