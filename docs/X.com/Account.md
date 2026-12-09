@@ -828,6 +828,17 @@
     * [WHITEPILL](https://www.youtube.com/watch?v=G7megUHUqFo)
 
 ---
+### 6000. Jenny Why
+**[Jenny Why]{e}**
+* **[Jenny Why | 👩🏻‍💻Building agent-first context 🎓MIT Engineer + MBA / 150k audience](https://x.com/Jenny_the_Bunny)**
+
+  ---
+  **[list]{g}**
+     - [MIT Bunny | 麻省理工长毛兔](https://mitbunny.ai/)
+     - [Acorn — Practical AI news. No hype. No jargon.](https://readacorn.com)
+     - [学AI,不焦虑](https://readacorn.com/zh)
+
+---
 ### 8000. lumxss
 **[lumxss]{s}**
 * **[lumxss, web3撸毛，日常分享，Cryptox AI重度用户AI工具分享](https://x.com/bkdgiffug)**
