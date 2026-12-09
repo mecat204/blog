@@ -174,7 +174,7 @@
   **[剑桥大学]{g}**
     - [cam.ac.uk](https://www.cam.ac.uk/)
 
-* **[Prof.Alan Macfarlane | 二十章 | Douyin](https://v.douyin.com/7DXMG4_o2pk/)**
+* **[Prof.Alan Macfarlane | 佰章 | Douyin](https://v.douyin.com/7DXMG4_o2pk/)**
 
   ---
   **[001. 剑桥来信]{g}**
@@ -217,6 +217,27 @@
 **[是小冰心啊]{e}**
 * **[是小冰心啊 | 📖前律师｜现港大研究生 💡健康漂亮，财富自由，天天开心 | 叁佰章 | Douyin](https://v.douyin.com/gIxhbjnD8Lw/)**
   - [港大学生卡](https://v.douyin.com/hLHEELfS2Yw/)
+
+---
+### 0100. Prof. Jared Diamond
+**[Prof. Jared Diamond]{s}**
+* **[Prof. Jared Diamond  | 贾雷德·戴蒙德(Jarea Diamond), "人类大历史" 作家, 加利福尼亚州洛杉矶分校地理学荣退教授, 美国国家科学院院士。著有《枪炮、病菌与钢铁: 人类社会的命运》《财阀、先知、主帅与君王》《剧变: 人类社会与国家危机的转折点等 | 佰章 | Douyin](https://v.douyin.com/k7IfCGos6tQ/)**
+  - [在如今的互联网短视频高度发展的当下，我们好像有机会听到更多的声音了 | 001](https://v.douyin.com/_uyrFiVHGGQ/)
+
+---
+### 0101. Prof.Alan Macfarlane
+* **[Prof.Alan Macfarlane | 佰章 | Douyin](https://v.douyin.com/7DXMG4_o2pk/)**
+
+  ---
+  **[001. 剑桥来信]{g}**
+    - [如何度过20岁出头的迷茫时光 | 001](https://v.douyin.com/7uw_yBvgiF0/)
+
+  ---
+  **[002. 和艾伦教授一起散步]{g}**
+    - [剑桥大学国王学院的起源 | 001](https://v.douyin.com/msf0YmTYzTQ/)
+
+    ---
+    - [剑桥大学国王学院的草坪 | 与艾伦教授一起散步 | 002](https://v.douyin.com/f1FOLS9wD1o/)
 
 ---
 ### 9999. Download

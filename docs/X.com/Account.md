@@ -792,6 +792,13 @@
   - [Join us now](https://discord.gg/JaW3SXgCdZ)
 
 ---
+### 0141. ✨Data Intelligence Lab@HKU✨
+**[✨Data Intelligence Lab@HKU✨]{s}**
+* **[✨Data Intelligence Lab@HKU✨](https://github.com/HKUDS)**
+  - [HKUDS, CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+    * [CLI-Anything Hub - Agent-Friendly CLI Registry](https://clianything.cc/)
+
+---
 ### 1000. Elon Musk
 **[Elon Musk]{s}**
 * **[Elon Musk](https://x.com/elonmusk)**

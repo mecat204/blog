@@ -3979,6 +3979,23 @@ f
   - [遇上蓝梦,胡桃…直接破防了](https://v.douyin.com/PlIgcfwpEHw/)
 
 ---
+### 0216. 凡qier·凡人二创
+**[凡qier]{s}**
+**[凡qier | 这里做一些有趣的视频，主打《凡人修仙传》二创～ | 佰章 | Douyin](https://v.douyin.com/42N12Rh4DCo/)**
+  - [凡人军队围猎修仙者会发生什么呢](https://v.douyin.com/bzdeBqVaDKg/)
+  - [梅天尊这这场有点复刻刀剑神域里面女主在摇光里开大的场景]{lb}
+
+  - [银月：沛灵小姐，赶时间啊？要坐我的车嘛](https://v.douyin.com/70uryD7SgO0/)
+
+---
+### 0217. 季哥哥哥哥·凡人二创
+**[季哥哥哥哥]{s}**
+* **[季哥哥哥哥 | 平庸的生活藏着有趣的灵魂。| 佰章 | Douyin](https://v.douyin.com/5glxwH--kkg/)**
+  - [董萱儿回忆韩立](https://v.douyin.com/1CqvyOLO3cg/)
+  - [陈巧倩, 回忆韩师弟](https://v.douyin.com/ckslqddYx8E/)
+  - [红拂, 云露：我不信你心里没我](https://v.douyin.com/PVv-7KCRMbc/)
+
+---
 ### 0300. YTB-Ai漫剧
 **[ShengshiDrama]{s}**
 * **[ShengshiDrama | 2.8M subscribers | YTB](https://www.youtube.com/@ShengshiDrama)**
