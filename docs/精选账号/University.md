@@ -49,7 +49,7 @@
 * **[麻省理工长毛兔 | mitbunny.ai | 分享普通人业余真实学习过程 | 非开发背景学vibe coding 和 研究产品 | 叁佰章 | Douyin](https://v.douyin.com/4llPHG_El8c/)**
 
   ---
-  **[mitbunny]{g}**
+  **[MIT Bunny | 麻省理工长毛兔]{g}**
      - [mitbunny](https://mitbunny.ai)
 
   ---
@@ -238,6 +238,12 @@
 
     ---
     - [剑桥大学国王学院的草坪 | 与艾伦教授一起散步 | 002](https://v.douyin.com/f1FOLS9wD1o/)
+
+---
+### 0102. Megan Teng PhD·博士
+**[Megan Teng]{s}**
+* **[Megan Teng | 2.11K | YTB](https://www.youtube.com/@MeganTeng_berkeley)**
+  - [2026 Berkeley Engineering PhD Commencement Speech, 2026柏克萊工學院博士畢業典禮致詞](https://www.youtube.com/watch?v=3g5LK02wCGA)
 
 ---
 ### 9999. Download
