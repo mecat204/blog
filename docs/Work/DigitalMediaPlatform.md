@@ -242,6 +242,12 @@
 * **[ahhhhfs - A姐分享](https://www.ahhhhfs.com/)**
 
 ---
+* **[AI Engineering from Scratch | Free AI Engineering Course](https://aiengineeringfromscratch.com/)**
+
+---
+* **[AI-Xue](https://aporiafox.github.io/AI-Xue/)**
+
+---
 ### 0025. 天气 地质活动
 **[Ventusky]{s}**
 * **[Ventusky | Ventusky - Weather Forecast, Radar and Wind Maps](https://www.ventusky.com/)**
@@ -287,6 +293,10 @@
 ---
 **[懂片AI]{s}**
 * **[懂片AI](https://dongpian17.com/)**
+
+---
+**[GoFilm]{s}**
+* **[GoFilm](https://m.mubai.link/index)**
 
 ---
 ### 0029. 青禾导航

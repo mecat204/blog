@@ -634,12 +634,16 @@
 ### 0120. 资源收集
 **[GK]{s}**
 * **[GK 资深玩家](https://x.com/0xGky)**
-  - [zwc456baby, my-tv-webview](https://github.com/zwc456baby/my-tv-webview)
-  - [视觉AID - AI漫剧工作流引导者](https://www.aidstudio.com.cn/)
-  - [WeduLab Teaching Toolkit](https://wedulab.com/)
-  - [heartleo, zlib](https://github.com/heartleo/zlib)
-    * [zlib: a Z-Library CLI for your terminal and AI agents](https://zlib.heartleo.dev/)
-  - [Ai](https://x.com/0xGky/status/2127342036508705183/photo/1)
+
+  ---
+  **[list]{g}**
+    - [zwc456baby, my-tv-webview](https://github.com/zwc456baby/my-tv-webview)
+    - [视觉AID - AI漫剧工作流引导者](https://www.aidstudio.com.cn/)
+    - [WeduLab Teaching Toolkit](https://wedulab.com/)
+    - [heartleo, zlib](https://github.com/heartleo/zlib)
+      * [zlib: a Z-Library CLI for your terminal and AI agents](https://zlib.heartleo.dev/)
+    - [Ai](https://x.com/0xGky/status/2127342036508705183/photo/1)
+    - [AI Engineering from Scratch | Free AI Engineering Course](https://aiengineeringfromscratch.com/)
 
 ---
 **[余小财]{s}**
@@ -754,7 +758,7 @@
 ### 0135. abhinav (e/acc)·大神
 **[abhinav (e/acc)]{s}**
 * **[abhinav (e/acc)](https://x.com/AbhinavXJ)**
-  - **[JELLYKIT](https://jellykit.site/)**
+  - **[Jellykit: 540+ Free Online Tools, No Upload](https://jellykit.site/)**
 
 ---
 ### 0136. 词光·阿磊·大神
@@ -765,6 +769,11 @@
   - [词光](https://0xlei.tech/words/)
   - [小店](https://0xlei.tech/shop/)
   - [视频之王](https://video.alei.dev/)
+
+  ---
+  **[list]{g}**
+    - [视频之王·全球全谱系 AI 视频、开源动效库与工程工作台](https://video.alei.dev/)
+    - [词光](https://0xlei.tech/words/)
 
 ---
 ### 0137. Fini.Yang·大神
@@ -863,6 +872,8 @@
   ---
   **[list]{s}**
     - [i8K影视导航](https://i8k.tv/)
+    - [GoFilm](https://github.com/ProudMuBai/GoFilm)
+      * [m.mubai.link](https://m.mubai.link/index)
 
 ---
 ### 9986. 小众软件
