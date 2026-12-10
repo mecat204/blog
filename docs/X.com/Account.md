@@ -550,6 +550,9 @@
   ---
   - [依赖密码学的一切 · Well-Kept Secrets](https://well-kept-secrets.vercel.app/)
 
+  ---
+  - [一个请求的旅程·System Design](https://designed-to-scale.vercel.app/)
+
 ---
 ### 0109. Fei-Fei Li
 **[Fei-Fei Li]{e}**
@@ -672,6 +675,12 @@
 * **[Three.js | Making 3D easier since 2010.](https://x.com/threejs)**
   - [Game](https://karimbeyrouti.github.io/rainforest/codevember.html#/flight)
   - [rainforest](https://karimbeyrouti.github.io/rainforest)
+
+---
+### 0123. Jack
+**[Jack]{s}**
+* **[Jack | 分享 AI同频交流，真诚交友](https://x.com/Jackmudr)**
+  - [NEPLANET](https://x.com/tokufxug/status/2130115876565533012/video/1)
 
 ---
 ### 0124. alexei
