@@ -23,6 +23,7 @@
 **[免费生图]{s}**
 * **[LibTV | LibTV最新官网入口，LibTV在线免费AI图片生成、免费AI视频生成](https://www.libtv.org)**
 
+---
 ### 0003. 数据分析
 **[数据分析]{s}**
 * **[蝉妈妈](https://www.chanmama.com/)**
@@ -36,6 +37,7 @@
 ### 0004. 热门榜单
 **[热门榜单]{s}**
 * **[向阳乔木](https://www.qiaomu.ai/)**
+* **[Acorn—讲人话的实用AI资讯](https://readacorn.com/zh)**
 * **[今日热榜](https://tophub.today)**
 * **[NewsNow](https://newsnow.busiyi.world/)**
 * **[XiaoHu.Ai](https://xiaohu.ai/x/)**
