@@ -290,9 +290,17 @@
 ### 0015. 向阳乔木·声渡 SubCast
 **[向阳乔木]{s}**
 * **[向阳乔木](https://x.com/vista8)**
-  - [qiaomu-reader](https://github.com/joeseesun/qiaomu-reader)
-  - [Qiaomu Reader](https://community.obsidian.md/plugins/qiaomu-reader)
-  - [joeseesun, subcast](https://github.com/joeseesun/subcast)
+
+  ---
+  **[list]{s}**
+    - [qiaomu-reader](https://github.com/joeseesun/qiaomu-reader)
+    - [Qiaomu Reader](https://community.obsidian.md/plugins/qiaomu-reader)
+    - [joeseesun, subcast](https://github.com/joeseesun/subcast)
+      * [声渡 SubCast：YouTube 和播客的双语字幕与 AI 精读](https://subcast.qiaomu.ai/)
+
+    ---
+    - [joeseesun, qiaomu-ai-rss](https://github.com/joeseesun/qiaomu-ai-rss)
+      * [Qiaomu AI RSS - Obsidian Plugin插件](https://community.obsidian.md/plugins/qiaomu-ai-rss)
 
   ---
   **[声渡 SubCast：YouTube 和播客的双语字幕与 AI 精读]{s}**
@@ -301,7 +309,7 @@
 
   ---
   **[向阳乔木]{g}**
-    - [向阳乔木·做更多事，让更多人知道](https://www.qiaomu.ai/)
+    - [向阳乔木·做更多事，让更多人知道 qiaomu.ai](https://www.qiaomu.ai/)
 
 ---
 ### 0016. Romain Simon
@@ -813,6 +821,7 @@
 ### 1200. Hailey
 **[Hailey]{e}**
 * **[Hailey | AI Video Creator · 3D Builder · Founder@BranvoOffici 专注 AI 视频、3D 动画专业创作，3D作品曾获大厂收购](https://x.com/HaileyAILabs)**
+  - [微缩奇遇](https://playminiature3d.com)
 
 ---
 ### 1400. anabology·Claudia克劳迪娅
