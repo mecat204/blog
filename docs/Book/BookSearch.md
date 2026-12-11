@@ -2,12 +2,15 @@
 **[z-library]{s}**
   - [zh.z-library | proxy | 官网](https://zh.z-library.sk/)
   - [备用 | 官网](https://zlib.bz/)
-  - [zz-library | proxy](https://zh.z-library.sk/)
 
 ---
 **[zlib]{s}**
 * **[heartleo, zlib](https://github.com/heartleo/zlib)**
   - [zlib: a Z-Library CLI for your terminal and AI agents](https://zlib.heartleo.dev/)
+
+---
+**[小力盘搜索]{s}**
+* **[小力盘搜索](https://www.xiaolipan.com/)**
 
 ---
 **[Anna’s Archive·安娜的档案]{s}**

@@ -258,6 +258,10 @@
 * **[Free IELTS Online Practice Tests | IELTS Online Tests](https://ieltsonlinetests.com/)**
 
 ---
+**[英文电子书合集]{s}**
+* **[英文电子书合集](https://ebooks.stevenpub.com/)**
+
+---
 ### 0025. 天气 地质活动
 **[Ventusky]{s}**
 * **[Ventusky | Ventusky - Weather Forecast, Radar and Wind Maps](https://www.ventusky.com/)**
