@@ -866,6 +866,21 @@
      - [学AI,不焦虑](https://readacorn.com/zh)
 
 ---
+### 6500. mylesBaiM
+**[mylesBaiM]{s}**
+* **[mylesBaiM | ChatGPT Loyalist ChatGPT 忠诚者 | AI & Vibe 人工智能与氛围 | Coding 🤖 Codex 20x User | Codex 20x 用户编码 | Full-Stack Dev | Exploring AI tools, sharing coding | experiences & exposing the truth 全栈开发探索人工智能工具，分享编码经验并揭露真相](https://x.com/mylesBaiM)**
+
+---
+### 6501. Parker
+**[Parker]{s}**
+* **[focusing on tech, crypto, ai. | 专注于科技、加密货币、人工智能。| building on  @bot   @solana  dm for biz | 建立在 @bot @solana dm 的商业基础上](https://x.com/DotComParker)**
+
+---
+### 6502. OpenAI
+**[OpenAI]{s}**
+* **[OpenAI’s mission is to ensure that artificial general intelligence benefits all of humanity. We’re hiring: http://openai.com/jobs | OpenAI 的使命是确保通用人工智能造福全人类。我们正在招聘：http://openai.com/jobs](https://x.com/OpenAI)**
+
+---
 ### 8000. lumxss
 **[lumxss]{s}**
 * **[lumxss, web3撸毛，日常分享，Cryptox AI重度用户AI工具分享](https://x.com/bkdgiffug)**

@@ -2801,6 +2801,9 @@ f
     ---
     - [普通人真的能做到吗 | Min: 02:03 | 063](https://v.douyin.com/uFOTfynI8_A/)
 
+    ---
+    - [《易经》：水到绝处是风景，人到绝境是重生 | Min: 03:15 | 069](https://v.douyin.com/p8xHIlE72u0/)
+
 ---
 ### 0114. AI创可贴
 **[AI创可贴]{s}**
@@ -4006,6 +4009,12 @@ f
 **[画研]{s}**
 * **[画研 | 大话西游20年老玩家。单号5开队长 | 伍佰章 | Douyin](https://v.douyin.com/JiZDZ0b_K8g/)**
   - [奶奶听的到，你信吗](https://v.douyin.com/fy2Sm1Y0BF4/)
+
+---
+### 0220. 启光-AI
+**[启光-AI]{s}**
+* **[启光-AI | 新片场 Shotlab 签约创作人 AI 新手村玩家 | 佰章](https://v.douyin.com/Gfwr3oFY5ZI/)**
+  - [陶渊明给每个中国人注入了隐居的念头](https://v.douyin.com/n6nq7Mftr0A/)
 
 ---
 ### 0300. YTB-Ai漫剧
