@@ -272,6 +272,18 @@
 * **[全球气象数据 | earth :: a global map of wind, weather, and ocean conditions](https://earth.nullschool.net/)**
 
 ---
+**[USGS全球地震监控·美国地质调查局]{s}**
+* **[USGS全球地震监控](https://earthquake.usgs.gov/earthquakes/map/)**
+
+---
+**[ShakeView全球实时地震地图]{s}**
+* **[ShakeView全球实时地震地图](https://shakeviewer.com/)**
+
+---
+**[EMSC全球地震地图·欧洲地中海地震中心]{s}**
+* **[EMSC全球地震地图](https://www.emsc-csem.org/Earthquake_map/)**
+
+---
 **[国家地震科学数据中心]{s}**
 * **[国家地震科学数据中心](https://data.earthquake.cn/index.html)**
 
