@@ -21,9 +21,9 @@
     - [ritual有仪式感的重复性行为； rite传统正式仪式本身]{lb}
 
 ---
-### 0002. 明熙在记录·粉笔记录s
+### 0002. 明熙在记录·粉笔记录
 **[明熙在记录·粉笔记录]{e}**
-* **[用文字传递能量，很开心能帮助到你欧 | 千章 | Douyin](https://v.douyin.com/3PY2njqqRLM/)**
+* **[用文字传递能量，很开心能帮助到你欧 | 仟章 | Douyin](https://v.douyin.com/3PY2njqqRLM/)**
 
   ---
   **[001. 每日英语]{g}**
@@ -35,7 +35,7 @@
 ---
 ### 0003. JH
 **[JH]{e}**
-* **[JH | 拥有的从来都是侥幸，无常才是人生的常态，所有的成熟都是从失去开始。| 千章](https://v.douyin.com/gPq5wDayQ4U/)**
+* **[JH | 拥有的从来都是侥幸，无常才是人生的常态，所有的成熟都是从失去开始。| 仟章](https://v.douyin.com/gPq5wDayQ4U/)**
   - [英语人生感悟 英文语录经典治愈系](https://v.douyin.com/WxSHLc_ucrI/)
   - [Solve the problem, or leave the problem. Do not live with the proble]{lb}
 
@@ -127,7 +127,7 @@
 ---
 ### 0009. 每日英语单词本
 **[每日英语单词本]{s}**
-* **[每日英语单词本 | 📖英语专业八级 ✨高级英语教师资格证 🤟每日无痛学英语 jidanci101 | 千章 | Douyin](https://v.douyin.com/g5TWiNm8Tsw/)**
+* **[每日英语单词本 | 📖英语专业八级 ✨高级英语教师资格证 🤟每日无痛学英语 jidanci101 | 仟章 | Douyin](https://v.douyin.com/g5TWiNm8Tsw/)**
 
 
 ---
@@ -202,7 +202,7 @@
 ---
 ### 0015. 日拱一卒～珍挺好
 **[日拱一卒～珍挺好]{s}**
-* **[日拱一卒～珍挺好 | A little effort everyday, you will make a big difference | 想用最低成本 日供一卒的坚持学英语。犹豫只会偷走时间,行动才能改写结局.积攒词链就像攒钱一样, 量变积累质变,期待起飞的那一天. | 千章 | Douyin](https://v.douyin.com/Aqa6zGPc9FU/)**
+* **[日拱一卒～珍挺好 | A little effort everyday, you will make a big difference | 想用最低成本 日供一卒的坚持学英语。犹豫只会偷走时间,行动才能改写结局.积攒词链就像攒钱一样, 量变积累质变,期待起飞的那一天. | 仟章 | Douyin](https://v.douyin.com/Aqa6zGPc9FU/)**
 
 ---
 ### 0016. Lumin英语迷
@@ -300,7 +300,7 @@
 ---
 ### 0019. nicekid英语
 **[nicekid英语]{s}**
-* **[nicekid英语 | 千章 | Douyin](https://v.douyin.com/5OBNvqIDOR8/)**
+* **[nicekid英语 | 仟章 | Douyin](https://v.douyin.com/5OBNvqIDOR8/)**
   - [大自然](https://v.douyin.com/E98lUikM4aw/)
   - [nature, pond池塘, boat, ship, lake, bridge, picnic, bench, park, place, camp露营, fire, river, stream, field, mountain, hill, top, wood, forest, sea, ocean, fish, coral珊瑚, beach, sand, crab螃蟹, wave海浪, stone, rock岩石, pebble鹅软石, plant, grass, flower, blossom, rose, tree, leaf, cherry, fruit]{lb}
 
@@ -375,7 +375,7 @@
 ---
 ### 0023. 糖糖英语播报
 **[糖糖英语播报]{s}**
-* **[糖糖英语播报 | 从一个小小的单词和有意思的句子，到更大的世界 🌍 关注我, 一起看见 | 千章 | Douyin](https://v.douyin.com/vR0xJwkk9sg/)**
+* **[糖糖英语播报 | 从一个小小的单词和有意思的句子，到更大的世界 🌍 关注我, 一起看见 | 仟章 | Douyin](https://v.douyin.com/vR0xJwkk9sg/)**
 
   ---
   **[001. IELTS雅思词汇]{g}**
