@@ -878,7 +878,9 @@
 ---
 ### 6502. OpenAI
 **[OpenAI]{s}**
-* **[OpenAI’s mission is to ensure that artificial general intelligence benefits all of humanity. We’re hiring: http://openai.com/jobs | OpenAI 的使命是确保通用人工智能造福全人类。我们正在招聘：http://openai.com/jobs](https://x.com/OpenAI)**
+* **[OpenAI’s mission is to ensure that artificial general intelligence benefits all of humanity.](https://x.com/OpenAI)**
+  - [Job](http://openai.com/jobs)
+
 
 ---
 ### 8000. lumxss
@@ -898,6 +900,71 @@
     - [i8K影视导航](https://i8k.tv/)
     - [GoFilm](https://github.com/ProudMuBai/GoFilm)
       * [m.mubai.link](https://m.mubai.link/index)
+
+---
+### 9985. komal sharma
+**[komal sharma]{s}**
+  * **[Tech Enthusiast 技术爱好者  | Al & Startups](https://x.com/itz_komal01)**
+    - [01. Cinejoy](https://cinejoy.pk/)
+    - [02. Vumeto]
+    - [03. MovieOrca](https://movieorca.bz/)
+    - [04. Atlantic](https://)
+    - [05. Nexa](https://)
+    - [06. Watched](https://)
+    - [07. Chillflix](https://)
+    - [08. BingeBang](https://)
+    - [09. 7Movies](https://)
+    - [10. CineLite](https://)
+    - [11. Cyneva](https://)
+    - [12. SweetFox](https://)
+    - [13. SnugTV](https://)
+    - [14. AllFlix](https://)
+    - [15. ArrowTV](https://)
+    - [16. Moonflix](https://)
+    - [17. Movisu](https://)
+    - [18. PopcornMovies](https://)
+    - [19. Way2Movies](https://)
+    - [20. CineBros](https://)
+    - [21. ThugTV](https://)
+    - [22. Flixer](https://)
+    - [23. MoviePal](https://)
+    - [24. Reelix](https://)
+    - [25. P-Stream Forks](https://)
+    - [26. Cineshine](https://)
+    - [27. Sleepy](https://)
+    - [28. Daoban](https://)
+    - [29. MeowTV](https://)
+    - [30. Koddo](https://)
+    - [31. Movie Night](https://)
+    - [32. BingeBox](https://)
+    - [33. MovieBite](https://)
+    - [34. Nuuh](https://)
+    - [35. Toflix](https://)
+    - [36. M-Zone](https://)
+    - [37. Cinema (BZ)](https://)
+    - [38. Cinevu](https://)
+    - [39. 111flix](https://)
+    - [40. Vuflix](https://)
+    - [41. Reeflix](https://)
+    - [42. Movi47](https://)
+    - [43. FlickyStream](https://)
+    - [44. CorsFlix](https://)
+    - [45. Cinezo](https://)
+    - [46. ZetMoon](https://)
+    - [47. SyStream](https://)
+    - [48. Sinya](https://)
+    - [49. Rive](https://rivestream.app)
+    - [50. Nova](https://novahd.cc)
+    - [51. fprime](https://fprime.at)
+    - [52. ShuttleTV](https://shuttletv.pk)
+    - [53. Coreflix](https://coreflix.tv)
+    - [54. Ghostflix](https://ghostflix.st)
+    - [55. Bingr](https://bingr.st)
+    - [56. FlyStream](https://flystream.net)
+    - [57. Vivarium](https://vivarium.st)
+    - [58. RIVO](https://rivo.st)
+    - [59. Catflix](https://catflix.mov)
+    - [60. MoanaTV](https://moanatv.live)
 
 ---
 ### 9986. 小众软件

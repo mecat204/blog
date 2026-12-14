@@ -235,6 +235,9 @@
 
 ---
 ### 0024. 教育·教材
+* **[英语学习资源导航 | 全网最全](https://en.knowledgefxg.com/)**
+
+---
 * **[教材 | 教科书 | 人教版](https://jc.pep.com.cn/)**
 
 ---
@@ -323,6 +326,10 @@
 ---
 **[GoFilm]{s}**
 * **[GoFilm](https://m.mubai.link/index)**
+
+---
+**[Cineby]{s}**
+* **[Cineby](https://www.cineby.homes/)**
 
 ---
 ### 0029. 青禾导航
