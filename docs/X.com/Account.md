@@ -825,6 +825,13 @@
     * [CLI-Anything Hub - Agent-Friendly CLI Registry](https://clianything.cc/)
 
 ---
+### 0142. Chasen
+**[Chasen]{s}**
+* **[Chasen | AI原住民｜Pi / Antigravity / Grok Bot / Claude Code / DSH 😋 喜欢研究 Agent 怎么更省 token、更好用](https://x.com/chasen_liao)**
+  - [chasen-intro.vercel.app](https://chasen-intro.vercel.app/index.html)
+  - [hasen-Liao](https://github.com/Chasen-Liao)
+
+---
 ### 1000. Elon Musk
 **[Elon Musk]{s}**
 * **[Elon Musk](https://x.com/elonmusk)**
