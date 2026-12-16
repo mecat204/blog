@@ -1069,7 +1069,10 @@
       - [045. Catflix](https://catflix.mov)
 
       ---
-      - [046. moanatv. - Watch movies, TV shows and anime](https://moanatv.live)
+      - [046. moanatv - Watch movies, TV shows and anime](https://moanatv.live)
+
+      ---
+      - [047. Mapple — Movies, TV, Anime & More](https://mapple.fun/)
 
 ---
 ### 9986. 小众软件
