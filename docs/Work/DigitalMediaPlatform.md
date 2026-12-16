@@ -336,6 +336,10 @@
 * **[Cineby](https://www.cineby.homes/)**
 
 ---
+**[Subtitle字幕]{s}**
+* **[Subtitle Cat – Download and translate subtitles in 100+ languages](https://www.subtitlecat.com/)**
+
+---
 ### 0029. 青禾导航
 **[青禾导航]{s}**
 * **[青禾导航](https://www.qinghedaohang.com/)**
