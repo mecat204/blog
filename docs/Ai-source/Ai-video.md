@@ -4033,6 +4033,14 @@ f
   - [愿和平 愿幸福](https://v.douyin.com/x58_V7xql6E/)
 
 ---
+### 0223. 劳模动画·凡人二创
+**[劳模动画]{s}**
+* **[劳模动画 | 凡人AI二创 梦到哪生成到哪 | 佰章 | Douyin](https://v.douyin.com/HVPdFOZTnGE/)**
+  - [韩兄，你到底喜欢谁](https://v.douyin.com/wQSxz0cK2q4/)
+  - [我会找到逆转时间的公式然后救下你](https://v.douyin.com/kj-uyQXhUH0/)
+  - [瑶妹，火锅好吃嘛？下次还带你吃](https://v.douyin.com/-0Wt-DNQQTk/)
+
+---
 ### 0300. YTB-Ai漫剧
 **[ShengshiDrama]{s}**
 * **[ShengshiDrama | 2.8M subscribers | YTB](https://www.youtube.com/@ShengshiDrama)**

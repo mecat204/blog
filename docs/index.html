@@ -214,7 +214,6 @@ body {
 }
 
 /* ==================六、主题切换按钮=== ============= \*/
-
 .theme-toggle {
   position: fixed;
   top: 14px;
@@ -240,12 +239,12 @@ body {
   transition: all 0.2s;
 }
 
-.theme-toggle\:hover {
+.theme-toggle:hover {
   transform: scale(1.08);
   background: var(--hover-bg);
 }
 
-.theme-toggle\:focus-visible {
+.theme-toggle:focus-visible {
   outline: 2px solid var(--link-color);
   outline-offset: 3px;
 }
@@ -276,7 +275,7 @@ body {
 }
 
 .suffix {
-  background: #74b9ff;
+  background: #057ff9;
 }
 
 .prefix {
@@ -334,7 +333,7 @@ body {
 
 <!-- 主题切换按钮 -->
 
-<button class="theme-toggle" id="themeToggle" title="切换主题" aria-label="切换主题" type="button"> 🌙</button>
+<button class="theme-toggle" id="themeToggle" title="切换主题" aria-label="切换主题" type="button">🌙</button>
 
 <script>
 window.$docsify = {

@@ -265,7 +265,7 @@
 * **[英文电子书合集](https://ebooks.stevenpub.com/)**
 
 ---
-### 0025. 天气 地质活动
+### 0025. 天气 地质活动 mapped.earth
 **[Ventusky]{s}**
 * **[Ventusky | Ventusky - Weather Forecast, Radar and Wind Maps](https://www.ventusky.com/)**
   - [CalculatorSoup](https://www.calculatorsoup.com/calculators/conversions/fahrenheit-to-celsius.php)
@@ -289,6 +289,10 @@
 ---
 **[国家地震科学数据中心]{s}**
 * **[国家地震科学数据中心](https://data.earthquake.cn/index.html)**
+
+---
+**[The Earth, Rendered as Data | mapped.earth]{s}**
+* **[mapped.earth](https://mapped.earth)**
 
 ---
 **[windy.com]{s}**
