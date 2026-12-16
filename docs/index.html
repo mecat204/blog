@@ -8,87 +8,368 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0" />
 
   <!-- Theme: Simple -->
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@5/dist/themes/addons/core-dark.min.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify-themeable@0/dist/css/theme-simple.css" />
   <link rel="stylesheet" href="https://unpkg.com/docsify-copy-code@2/styles.css" />
-  <style>
-    .markdown-section h3 {
-      display: inline-block;
-      padding: 4px 10px;
-      border-radius: 8px;
-      background: #89c3eb;
-    }
 
-    .markdown-section li strong a,
-    .markdown-section li strong a:hover {
-       color: #817b80;
-    }
+<!-- 页面加载前读取主题，避免闪烁 -->
+<script>
+   (function () {
+     try {
+       const theme = localStorage.getItem('docsify-theme') || 'light';
+       document.documentElement.setAttribute('data-theme', theme);
+     } catch (e) {
+       document.documentElement.setAttribute('data-theme', 'light');
+     }
+   })();
+</script>
 
-    .root, .suffix, .prefix, .end, .gray, .lumegreen,
-    .titianred, .marrsgreen, .marrsgreen, .kleinblue, .chinesered, .lightbule{
-      display: inline-block;
-      padding: 2px 6px;
-      border-radius: 6px;
-      margin-right: 2px;
-      font-weight: bold;
-    }
+<style>
+/* ===========一、浅色主题 =========== */
+:root {
+  color-scheme: light;
+  --bg-color: #ffffff;
+  --sidebar-bg: #f8f9fa;
+  --navbar-bg: #ffffff;
+  --text-color: #34495e;
+  --heading-color: #2c3e50;
+  --border-color: #e5e7eb;
+  --link-color: #42a5f5;
+  --code-bg: #f5f6f8;
+  --quote-bg: #f7f8fa;
+  --table-bg: #ffffff;
+  --hover-bg: #edf2f7;
+  --button-bg: #edf2f7;
+  --button-color: #34495e;
+}
 
-    .root   { background: #f4bc048b; }
-    .suffix { background: #74b9ff; }
-    .prefix { background: #92e908; }
-    .end    { background: #e908b84d; }
-    .gray    { background: #817b807d; }
+/* ========      二、深色主题 ======== */
+[data-theme="dark"] {
+    color-scheme: dark;
+    --sidebar-bg: #22252a;
+    --navbar-bg: #191b1f;
+    --text-color: #c9d1d9;
+    --heading-color: #e6edf3;
+    --border-color: #383d45;
+    --link-color: #79b8ff;
+    --code-bg: #252930;
+    --quote-bg: #22262d;
+    --table-bg: #22252a;
+    --hover-bg: #303640;
+    --button-bg: #303640;
+    --button-color: #e6edf3;
+}
 
-    .lumegreen { background: #6ECC54; }
-    .titianred { background: #D34947; }
-    .marrsgreen { background: #018B8D; }
-    .kleinblue { background: #002FA7; }
-    .chinesered {background: #C8161D;}
+/* 深色模式：整个页面背景 */
+html[data-theme="dark"],
+html[data-theme="dark"] body,
+html[data-theme="dark"] #app,
+html[data-theme="dark"] .app-container,
+html[data-theme="dark"] .content,
+html[data-theme="dark"] main,
+html[data-theme="dark"] .markdown-section,
+html[data-theme="dark"] .markdown-section > div {
+    background-color: #191b1f !important;
+    color: #c9d1d9;
+}
 
-    .lightbule {background: #89c3eb;}
+/* 右侧正文区域 */
+html[data-theme="dark"] .content {
+    background-color: #191b1f !important;
+}
 
-  /*
+/* 正文文字 */
+html[data-theme="dark"] .markdown-section p,
+html[data-theme="dark"] .markdown-section li,
+html[data-theme="dark"] .markdown-section h1,
+html[data-theme="dark"] .markdown-section h2,
+html[data-theme="dark"] .markdown-section h3,
+html[data-theme="dark"] .markdown-section h4,
+html[data-theme="dark"] .markdown-section h5,
+html[data-theme="dark"] .markdown-section h6 {
+    color: #c9d1d9;
+}
+
+/* 代码区域 */
+html[data-theme="dark"] .markdown-section pre {
+    background-color: #252930 !important;
+}
+
+/* 页面导航栏 */
+html[data-theme="dark"] .app-nav {
+    background-color: #191b1f;
+}
+
+/* ==============三、页面基础样式======== */
+html body #app {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+body {
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.content .markdown-section {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+.sidebar {
+  background-color: var(--sidebar-bg);
+  border-right: 1px solid var(--border-color);
+}
+
+.sidebar ul li a {
+  color: var(--text-color);
+}
+
+.sidebar ul li.active > a {
+  color: var(--link-color);
+  border-right-color: var(--link-color);
+}
+
+.app-nav {
+  background-color: var(--navbar-bg);
+}
+
+.app-nav a {
+  color: var(--text-color);
+}
+
+.markdown-section h1,
+.markdown-section h2,
+.markdown-section h3,
+.markdown-section h4,
+.markdown-section h5,
+.markdown-section h6 {
+  color: var(--heading-color);
+}
+
+.markdown-section h3 {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: #89c3eb;
+}
+
+.markdown-section li strong a, .markdown-section li strong a:hover {
+  color: #817b80;
+}
+
+.markdown-section a {
+  color: var(--link-color);
+}
+
+.markdown-section p,
+.markdown-section li {
+  color: var(--text-color);
+}
+
+.markdown-section hr {
+  border-color: var(--border-color);
+}
+
+/* ================= =四、代码块 ============ \*/
+
+.markdown-section pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+.markdown-section pre > code {
+  background: transparent;
+  color: var(--text-color);
+}
+
+.markdown-section code {
+  background: var(--code-bg);
+  color: var(--text-color);
+}
+
+/*==============================五、引用与表格============================== */
+.markdown-section blockquote {
+  background: var(--quote-bg);
+  border-left: 4px solid var(--link-color);
+}
+
+.markdown-section blockquote p {
+  color: var(--text-color);
+}
+
+.markdown-section table {
+  background: var(--table-bg);
+  border-color: var(--border-color);
+}
+
+.markdown-section th,
+.markdown-section td {
+  border-color: var(--border-color);
+  color: var(--text-color);
+}
+
+.markdown-section tr:nth-child(2n) {
+  background: var(--hover-bg);
+}
+
+/* ==================六、主题切换按钮=== ============= \*/
+
+.theme-toggle {
+  position: fixed;
+  top: 14px;
+  right: 22px;
+  z-index: 9999;
+
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+
+  background: var(--button-bg);
+  color: var(--button-color);
+
+  font-size: 21px;
+  cursor: pointer;
+
+  transition: all 0.2s;
+}
+
+.theme-toggle\:hover {
+  transform: scale(1.08);
+  background: var(--hover-bg);
+}
+
+.theme-toggle\:focus-visible {
+  outline: 2px solid var(--link-color);
+  outline-offset: 3px;
+}
+
+@media screen and (max-width: 768px) {
+  .theme-toggle {
+    top: 10px;
+    right: 12px;
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+  }
+}
+
+/* ============七、自定义颜色=========== */
+.root, .suffix, .prefix, .end, .gray,
+.lumegreen, .titianred, .marrsgreen,
+.kleinblue, .chinesered, .lightbule {
+  display: inline-block;
+  padding: 2px 6px;
+  border-radius: 6px;
+  margin-right: 2px;
+  font-weight: bold;
+}
+
+.root {
+  background: #f4bc048b;
+}
+
+.suffix {
+  background: #74b9ff;
+}
+
+.prefix {
+  background: #92e908;
+}
+
+.end {
+  background: #e908b84d;
+}
+
+.gray {
+  background: #817b807d;
+}
+
+.lumegreen {
+  background: #6ECC54;
+}
+
+.titianred {
+  background: #D34947;
+}
+
+.marrsgreen {
+  background: #018B8D;
+}
+
+.kleinblue {
+  background: #002FA7;
+}
+
+.chinesered {
+  background: #C8161D;
+}
+
+.lightbule {
+  background: #89c3eb;
+}
+
+/*
   勃艮第红 | BURGUNDY RED | #470125
   申布伦黄 | SCHONBRUNNER GELB | #F9D46C
   蒂芙尼蓝 | TIFFANY BLUE | #71E2D1
   凡戴克棕 | VANDYKE BROWN | #492D22
   爱马仕橙 | HERMES ORANGE | #EB5C20
-  普鲁士蓝| PRUSSIAN BLUE | #0D3A69
-  */
+  普鲁士蓝 | PRUSSIAN BLUE | #0D3A69
+*/
 
-  </style>
+</style>
+
 </head>
+
 <body>
-  <div id="app"></div>
 
-  <script>
-    window.$docsify = {
-      name: '',
-      repo: '',
-      loadSidebar: true,
-      subMaxLevel: 3,
-      loadNavbar: true,
-      coverpage: true,
-      onlyCover: false, // 修改为 false，显示文档内容
-      copyCode: {
-        buttonText: 'copy',
-        successText: 'success',
-        errorText: ''
-      },
-    };
-  </script>
+<div id="app"></div>
 
-  <!-- 先加载插件 -->
-  <script src="https://unpkg.com/docsify-copy-code@2"></script>
-  <!-- Docsify v4 -->
-  <script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
-  <script>
-  window.$docsify.plugins = [].concat(
-    window.$docsify.plugins || [],
-    function (hook) {
-      hook.afterEach(function (html) {
-        return html
-         // ===== 普通文本 =====
-         .replace(/\[([^\]]+)\]\{r\}/g, '<span class="root">$1</span>')
+<!-- 主题切换按钮 -->
+
+<button class="theme-toggle" id="themeToggle" title="切换主题" aria-label="切换主题" type="button"> 🌙</button>
+
+<script>
+window.$docsify = {
+  name: '',
+  repo: '',
+  loadSidebar: true,
+  subMaxLevel: 3,
+  loadNavbar: true,
+  coverpage: true,
+  onlyCover: false,
+
+  copyCode: {
+    buttonText: 'copy',
+    successText: 'success',
+    errorText: ''
+  },
+};
+</script>
+
+<!-- Docsify 插件 -->
+<script src="https://unpkg.com/docsify-copy-code@2"></script>
+
+<!-- Docsify v4 -->
+<script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
+
+<!-- Markdown 扩展语法 -->
+<script>
+window.$docsify.plugins = [].concat(
+  window.$docsify.plugins || [],
+  function (hook) {
+    hook.afterEach(function (html) {
+      return html
+
+        // 普通文本
+        .replace(/\[([^\]]+)\]\{r\}/g, '<span class="root">$1</span>')
          .replace(/\[([^\]]+)\]\{p\}/g, '<span class="prefix">$1</span>')
          .replace(/\[([^\]]+)\]\{s\}/g, '<span class="suffix">$1</span>')
          .replace(/\[([^\]]+)\]\{e\}/g, '<span class="end">$1</span>')
@@ -100,8 +381,41 @@
          .replace(/\[([^\]]+)\]\{k\}/g, '<span class="kleinblue">$1</span>')
          .replace(/\[([^\]]+)\]\{c\}/g, '<span class="chinesered">$1</span>')
          .replace(/\[([^\]]+)\]\{lb\}/g, '<span class="lightbule">$1</span>')
-      });
+    });
   });
-  </script>
+</script>
+
+<!-- 主题切换逻辑 -->
+
+<script>
+(function () {
+    const button = document.getElementById('themeToggle');
+
+    function updateButton() {
+        const theme = document.documentElement.getAttribute('data-theme');
+
+        button.textContent = theme === 'dark' ? '☀️' : '🌙';
+        button.title = theme === 'dark' ? '切换到浅色模式' : '切换到深色模式';
+        button.setAttribute('aria-label', button.title);
+    }
+
+    button.addEventListener('click', function () {
+        const currentTheme = document.documentElement.getAttribute('data-theme');
+        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+
+        document.documentElement.setAttribute('data-theme', newTheme);
+
+        try {
+            localStorage.setItem('docsify-theme', newTheme);
+        } catch (e) {
+            console.warn('无法保存主题设置');
+        }
+
+        updateButton();
+    });
+
+    updateButton();
+})();
+</script>
 </body>
 </html>

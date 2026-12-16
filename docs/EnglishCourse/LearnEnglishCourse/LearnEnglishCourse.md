@@ -38,8 +38,10 @@
 * **[TED](https://www.ted.com/)**
   - [Sarah Crawford-Bohl](https://www.ted.com/talks/sarah_crawford_bohl_how_to_speak_up_even_when_you_don_t_want_to)
 
+---
+**[TED-Ed]{s}**
 * **[TED-Ed](https://ed.ted.com/)**
-* **[pm 8:00 Trancy start]{lb}**
+  - [pm 8:00 Trancy start]{lb}**
 
 ---
 **[Teco-lab]{s}**
@@ -49,13 +51,34 @@
 
 ---
 **[English learn | GPT]{s}**
-* **[DashPlayer](https://dash-player.solidspoon.xyz/)**
-* **[ESLDesk](https://esldesk.com/)**
+* **[DashPlayer | DashPlayer - 英语学习播放器](https://dash-player.solidspoon.xyz/)**
+
+---
+**[ESLDesk]{s}**
+* **[Free Vocabulary, Grammar & Quizzes for English Learners | ESLDesk](https://esldesk.com/)**
+
+---
+**[USA Learns Homepage]{s}**
 * **[USA Learns Homepage](https://www.usalearns.org/)**
+
+---
+**[TED-Ed]{s}**
 * **[Lessons Worth Sharing | TED-Ed](https://ed.ted.com/)**
-* **[YouGlish](https://youglish.com/)**
+
+---
+**[YouGlish]{s}**
+* **[YouGlish | How to Pronounce English Like a Native | YouGlish](https://youglish.com/)**
+
+---
+**[Engoo]{s}**
 * **[Study English, Stay Informed - Engoo Daily News](https://engoo.com/)**
-* **[elllo](https://elllo.org/)**
+
+---
+**[elllo]{s}**
+* **[elllo | English Listening Lesson Library Online](https://elllo.org/)**
+
+---
+**[Breaking News English Lesson]{s}**
 * **[Cockroaches - ESL Lesson Plan - Breaking News English Lesson](https://breakingnewsenglish.com/)**
 
 ---
@@ -64,40 +87,39 @@
 * **[EngLearner | 英语学习工具导航网站 - 学英语不求人](https://www.englearner.site)**
 
   **[001. movie]{g}**
-    - [巴别英语-看美剧学英语 | **巴别英语**](https://www.babelabc.com/)
-    - [**Let Me English**](https://letmeenglish.com/zh-hans/)
-      * [**听力训练**](https://letmeenglish.com/zh-hans/listening/)
+    - [巴别英语-看美剧学英语 | 巴别英语](https://www.babelabc.com/)
+    - [Let Me English](https://letmeenglish.com/zh-hans/)
+      * [听力训练](https://letmeenglish.com/zh-hans/listening/)
     - [BBC纪录片专题](https://pan.quark.cn/s/c857233e3cd5#/list/share)
 
   ---
   **[002. 新概念英语]{g}**
-    - [**西瓜英语** | **新概念英语学习**](https://learnenai.com/)
-    - [**新概念英语** | NCE.ICHOCHY](https://nce.ichochy.com/)
+    - [西瓜英语 | 新概念英语学习](https://learnenai.com/)
+    - [新概念英语 | NCE.ICHOCHY](https://nce.ichochy.com/)
 
   ---
   **[003. 语法]{g}**
-    - [**英语语法**](https://hzpt-inet-club.github.io/english-note/)
-    - [**语法俱乐部**](https://llwslc.github.io/grammar-club/content/Preface.html)
+    - [英语语法](https://hzpt-inet-club.github.io/english-note/)
+    - [语法俱乐部](https://llwslc.github.io/grammar-club/content/Preface.html)
     - [极速英语提供【英语零基础自学教材】 | 详细的、完全免费的英语学习笔记_夸克英语笔记](https://www.ncego.com/)
 
   ---
   **[004. Book]{g}**
-    - [**American Literature** | Short Stories & Classic Literature for Readers & Teachers](https://americanliterature.com/)
+    - [American Literature | Short Stories & Classic Literature for Readers & Teachers](https://americanliterature.com/)
     - [bilinguis.com | 免费双语读物](http://zh.bilinguis.com/)
     - [爱丽丝梦游仙境 | **Trancy AI双语**](https://www.typelit.io/typing-console/Alice_in_Wonderland/0/11)
     - [Obooko | Instantly download free eBooks, novels and textbooks online](https://www.obooko.com/)
-    - [AI教母论文 | English]()
 
   ---
   **[005. 听力]{g}**
-    - **[爱听写](https://www.idictation.cn/home)**
+    - [爱听写](https://www.idictation.cn/home)
 
   ---
   **[XXEnglish | 学习英语网,单词,英语单词,英语词典,单词词典,在线词典,单词查询](https://www.xxenglish.com/)**
 
   ---
   **[006. Speaking]{g}**
-    - **[Hi Speaking](https://hispeaking.com)**
+    - [Hi Speaking](https://hispeaking.com)
 
   ---
   **[007. News]{g}**
@@ -163,8 +185,8 @@
 
 ---
 **[英语学习]{s}**
-* **[英语学习 | GitCN](https://gitcn.org/collections/learning-english?utm_source=chatgpt.com)**
-  * **[1000h](https://1000h.org/)**
+* **[英语学习 | GitCN](https://gitcn.org/collections/learning-english)**
+  - [1000h](https://1000h.org/)
 
 ---
 **[grammarly]{s}**
