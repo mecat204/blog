@@ -832,6 +832,12 @@
   - [hasen-Liao](https://github.com/Chasen-Liao)
 
 ---
+### 0500. Mapped Earth
+**[Mapped Earth]{s}**
+* **[Mapped Earth | Animated maps that move you, drawn by real data.](https://x.com/mappedearth)**
+  - [mapped.earth: The Earth, Rendered as Data | mapped.earth](https://mapped.earth)
+
+---
 ### 1000. Elon Musk
 **[Elon Musk]{s}**
 * **[Elon Musk](https://x.com/elonmusk)**
