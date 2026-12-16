@@ -310,6 +310,7 @@
   ---
   **[向阳乔木]{g}**
     - [向阳乔木·做更多事，让更多人知道 qiaomu.ai](https://www.qiaomu.ai/)
+    - [Sip 细品 — macOS 原生全模态 AI 信息学习与创作工作台](https://sip.qiaomu.ai)
 
 ---
 ### 0016. Romain Simon
@@ -866,6 +867,12 @@
     * [Touch Glass (Windows Vista)](https://www.youtube.com/watch?v=mk7-yqaD5ek)
     * [The Cake Is Not a Lie,蛋糕不是谎言](https://www.youtube.com/watch?v=fOD9kssbk5g)
     * [WHITEPILL](https://www.youtube.com/watch?v=G7megUHUqFo)
+
+---
+### 2000. keshi·Japan
+**[keshi]{e}**
+* **[keshi | Niji journey. mid journey. Vidu. See dance.](https://x.com/keshiAIart)**
+  - [keshiAIart-youtube](https://www.youtube.com/@keshiaiart-youtube)
 
 ---
 ### 6000. Jenny Why
