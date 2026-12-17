@@ -31,113 +31,141 @@
   - [《原神》「月之三」版本特别节目 ](https://www.youtube.com/watch?v=LxT7S7TDd-s)
 
   ---
+  - [City of Winds and Idylls - Disc 1: City of Winds and Idylls｜Genshin Impact, 风与田园之城 - Disc 1: 风与田园之城｜原神](https://www.youtube.com/watch?v=AALrH26HAmw&list=RDAALrH26HAmw&start_radio=1)
+     * [01. Twilight Serenity (Genshin Impact Main Theme Var.) - 00:00]{lb}
+     * [02. Legend of the Wind - 01:41]{lb}
+     * [03. The City Favored by Wind - 03:08]{lb}
+     * [04. Bustling Afternoon in Mondstadt - 04:11]{lb}
+     * [05. Dusk in Mondstadt - 06:00]{lb}
+     * [06. Mondstadt Starlit - 07:48]{lb}
+     * [07. Moonlight in Mondstadt - 08:49]{lb}
+     * [08. Another Day in Mondstadt - 09:38]{lb}
+     * [09. Windborne Hymn - 10:31]{lb}
+     * [10. Knights of Favonius - 12:19]{lb}
+     * [11. Angel's Share - 13m35s]{lb}
+     * [12. Silhouette and Silk Steps - 15:28]{lb}
+     * [13. Perilous Path - 16:59]{lb}
+     * [14. Say My Name - 19:19]{lb}
+     * [15. Welp, Didn't Expect That - 21:11]{lb}
+     * [16. An Interesting Labour - 22:33]{lb}
+     * [17. Make Haste, Partner - 24:00]{lb}
+     * [18. A Happy Day - 25:29]{lb}
+     * [19. Reunion in the Whispering Woods - 25:58]{lb}
+     * [20. Startled - 26:35]{lb}
+     * [21. Meeting Amber - 27:04]{lb}
+     * [22. Storm Befalls - 27:18]{lb}
+     * [23. Slight Distress - 28:23]{lb}
+     * [24. Tender Strength - 30:44]{lb}
+     * [25. Imminent Triumph - 32:07]{lb}
+
+  ---
   - [Jadeite Redolence - Disc 1: Enthralled by the Spring Breeze｜Genshin Impact, 《原神》沉玉沐芳 - Disc 1: 春风几度醉翘英](https://www.youtube.com/watch?v=UM7F_WM1Vhk&list=PLqWr7dyJNgLJCVtbW0yz_CpwpwyVwPJNX&index=1)
-    * [#16 Mountains of Mist - 00:28:12]{lb}
-    * [#17 A Jade-Like Ode - 00:30:19]{lb}
-    * [#18 Nightcap at Nightfall - 00:31:52]{lb}
-    * [#19 A Mild Tale Untold - 00:33:32]{lb}
+     * [16 Mountains of Mist - 00:28:12]{lb}
+     * [17 A Jade-Like Ode - 00:30:19]{lb}
+     * [18 Nightcap at Nightfall - 00:31:52]{lb}
+     * [19 A Mild Tale Untold - 00:33:32]{lb}
 
   ---
   - [Jadeite Redolence - Disc 2: Clouds Over Lingmeng｜Genshin Impact, 翡翠香 - 碟二：灵梦云彩｜原神](https://www.youtube.com/watch?v=roHkAJvAt9s&list=PLqWr7dyJNgLJCVtbW0yz_CpwpwyVwPJNX&index=2)
-    * [#1 Guhua's Legacy - 00:00:00]{lb}
-    * [#2 Xuanlian's Wavering Light - 00:01:48]{lb}
-    * [#3 Night's Whispering Breath - 00:03:36]{lb}
-    * [#4 Into the Yonder and Water - 00:05:09]{lb}
-    * [#5 Ancient Slumber - 00:06:47]{lb}
-    * [#6 Jade Chimes - 00:08:14]{lb}
-    * [#7 Spring's Tender Sigh - 00:10:17]{lb}
-    * [#8 Creek's Shade - 00:11:38]{lb}
-    * [#9 Embracing a Misty Sheen - 00:13:15]{lb}
-    * [#10 Through Ancient Veils - 00:14:56]{lb}
-    * [#11 Amidst Foggy Mountains - 00:16:40]{lb}
-    * [#12 Dusk's Descent - 00:18:12]{lb}
-    * [#13 When the Herb Fades - 00:19:34]{lb}
-    * [#14 Trace of Grace - 00:21:33]{lb}
-    * [#15 Distant Gleam of Lingshu - 00:23:20]{lb}
-    * [#16 Garden of Jade - 00:25:30]{lb}
-    * [#17 Shaded Valley's Repose - 00:27:27]{lb}
-    * [#18 Isolated Pine - 00:29:05]{lb}
-    * [#19 Fujin's Chant - 00:30:42]{lb}
-    * [#20 Retaining Clouds - 00:31:57]{lb}
-    * [#21 Past Yearning - 00:34:20]{lb}
-    * [#22 With the Wind, Flowing Epoch - 00:36:08]{lb}
-    * [#23 Thoughts Straying as Clouds - 00:37:42]{lb}
-    * [#24 Moonlit Lanterns - 00:41:04]{lb}
-    * [#25 Breaking the Miasma - 00:45:19]{lb}
-    * [#26 Mountainborn Gale - 00:47:58]{lb}
+     * [01 Guhua's Legacy - 00:00:00]{lb}
+     * [02 Xuanlian's Wavering Light - 00:01:48]{lb}
+     * [03 Night's Whispering Breath - 00:03:36]{lb}
+     * [04 Into the Yonder and Water - 00:05:09]{lb}
+     * [05 Ancient Slumber - 00:06:47]{lb}
+     * [06 Jade Chimes - 00:08:14]{lb}
+     * [07 Spring's Tender Sigh - 00:10:17]{lb}
+     * [08 Creek's Shade - 00:11:38]{lb}
+     * [09 Embracing a Misty Sheen - 00:13:15]{lb}
+     * [10 Through Ancient Veils - 00:14:56]{lb}
+     * [11 Amidst Foggy Mountains - 00:16:40]{lb}
+     * [12 Dusk's Descent - 00:18:12]{lb}
+     * [13 When the Herb Fades - 00:19:34]{lb}
+     * [14 Trace of Grace - 00:21:33]{lb}
+     * [15 Distant Gleam of Lingshu - 00:23:20]{lb}
+     * [16 Garden of Jade - 00:25:30]{lb}
+     * [17 Shaded Valley's Repose - 00:27:27]{lb}
+     * [18 Isolated Pine - 00:29:05]{lb}
+     * [19 Fujin's Chant - 00:30:42]{lb}
+     * [20 Retaining Clouds - 00:31:57]{lb}
+     * [21 Past Yearning - 00:34:20]{lb}
+     * [22 With the Wind, Flowing Epoch - 00:36:08]{lb}
+     * [23 Thoughts Straying as Clouds - 00:37:42]{lb}
+     * [24 Moonlit Lanterns - 00:41:04]{lb}
+     * [25 Breaking the Miasma - 00:45:19]{lb}
+     * [26 Mountainborn Gale - 00:47:58]{lb}
 
   ---
   - [Realm of Tranquil Eternity - Disc 1: Sakura and Violet Thunder｜Genshin Impact](https://www.youtube.com/watch?v=1xMRU4D9ODc&list=RD1xMRU4D9ODc&start_radio=1)
-    * [#01 Inazuma - 00:00]{lb}
-    * [#02 Fall of Maples - 05:36]{lb}
-    * [#03 Separated Dream - 07:32]{lb}
-    * [#04 Streets of Elegance - 09:13]{lb}
-    * [#05 Lingering Blossom - 11:11]{lb}
-    * [#06 The Land of Her Serenity - 12:20]{lb}
-    * [#07 In the Strange Realm of Sakura - 13:55]{lb}
-    * [#08 Blue Dream - 15:24]{lb}
-    * [#09 Dream of Scattered Petals - 16:47]{lb}
-    * [#10 Thoughts of Lightning - 18:47]{lb}
-    * [#11 The Mysterious Islands - 20:41]{lb}
-    * [#12 Sakura-Scented Kiseru - 22:05]{lb}
-    * [#13 Her Legacy - 23:33]{lb}
-    * [#14 Everlasting Devotion - 24:44]{lb}
-    * [#15 Kitsune's Mask - 26:12]{lb}
-    * [#16 Hanachirusato - 27:52]{lb}
-    * [#17 Time to Say Farewell - 29:26]{lb}
-    * [#18 Flickering Sakura - 30:58]{lb}
-    * [#19 Sigh of an Old Friend - 32:03]{lb}
-    * [#20 The Sealed Harbor - 33:17]{lb}
-    * [#21 Island for Outlanders - 34:30]{lb}
-    * [#22 Dream of Homeland - 36:03]{lb}
-    * [#23 Interwoven Nostalgia - 37:07]{lb}
-    * [#24 Preparation of Matsuri - 38:09]{lb}
-    * [#25 Island of Hanabi - 40:30]{lb}
-    * [#26 Murmuring Creek - 41:39]{lb}
-    * [#27 Remaining Tenderness - 43:11]{lb}
-    * [#28 A Harmonious Rest - 45:02]{lb}
-    * [#29 Hakushin's Lullaby - 47:42]{lb}
+    * [01 Inazuma - 00:00]{lb}
+    * [02 Fall of Maples - 05:36]{lb}
+    * [03 Separated Dream - 07:32]{lb}
+    * [04 Streets of Elegance - 09:13]{lb}
+    * [05 Lingering Blossom - 11:11]{lb}
+    * [06 The Land of Her Serenity - 12:20]{lb}
+    * [07 In the Strange Realm of Sakura - 13:55]{lb}
+    * [08 Blue Dream - 15:24]{lb}
+    * [09 Dream of Scattered Petals - 16:47]{lb}
+    * [10 Thoughts of Lightning - 18:47]{lb}
+    * [11 The Mysterious Islands - 20:41]{lb}
+    * [12 Sakura-Scented Kiseru - 22:05]{lb}
+    * [13 Her Legacy - 23:33]{lb}
+    * [14 Everlasting Devotion - 24:44]{lb}
+    * [15 Kitsune's Mask - 26:12]{lb}
+    * [16 Hanachirusato - 27:52]{lb}
+    * [17 Time to Say Farewell - 29:26]{lb}
+    * [18 Flickering Sakura - 30:58]{lb}
+    * [19 Sigh of an Old Friend - 32:03]{lb}
+    * [20 The Sealed Harbor - 33:17]{lb}
+    * [21 Island for Outlanders - 34:30]{lb}
+    * [22 Dream of Homeland - 36:03]{lb}
+    * [23 Interwoven Nostalgia - 37:07]{lb}
+    * [24 Preparation of Matsuri - 38:09]{lb}
+    * [25 Island of Hanabi - 40:30]{lb}
+    * [26 Murmuring Creek - 41:39]{lb}
+    * [27 Remaining Tenderness - 43:11]{lb}
+    * [28 A Harmonious Rest - 45:02]{lb}
+    * [29 Hakushin's Lullaby - 47:42]{lb}
 
   ---
   - [Outside It Is Growing Dark - Disc 1: Peace Dropping From the Veils of the Moonlight｜Genshin Impact, 外面天色渐暗 - Disc 1: 和平从月光的面纱中落下｜原神](https://www.youtube.com/watch?v=gt-qLR8v96Q&list=RDgt-qLR8v96Q&start_radio=1)
-    * [#1 Nod-Krai - 00:00:00]{lb}
-    * [#2 The Bustling Port Market - 00:04:20]{lb}
-    * [#3 Tourdion of Silver Seagulls - 00:06:28]{lb}
-    * [#4 Sea Shanties Resounding - 00:08:14]{lb}
-    * [#5 Desire's Intent - 00:10:21]{lb}
-    * [#6 Terms of Accord - 00:12:30]{lb}
-    * [#7 Homecoming to Port - 00:14:01]{lb}
-    * [#8 Unfurling Night - 00:15:52]{lb}
-    * [#9 The Still Sea-Cliff - 00:17:24]{lb}
-    * [#10 The Swinging Motion of the Hulls - 00:19:00]{lb}
-    * [#11 Shetau of Tulaytullah and Pushpavatika - 00:21:11]{lb}
-    * [#12 A Carefree Cup - 00:22:33]{lb}
-    * [#13 Notes From Striking the Anvil - 00:24:09]{lb}
-    * [#14 A Borrowed Hour - 00:25:28]{lb}
-    * [#15 At Ease Near Night's End - 00:26:58]{lb}
-    * [#16 Fields After Dusk - 00:29:02]{lb}
-    * [#17 Fresh Baked Egg Rolls - 00:30:43]{lb}
-    * [#18 Old Tales Inscribed in Verse - 00:31:39]{lb}
-    * [#19 Lakelight Turquoise - 00:32:32]{lb}
-    * [#20 Reflections in a Timeless Calm - 00:34:48]{lb}
-    * [#21 Shimmering Water Like Flickering Souls - 00:37:05]{lb}
-    * [#22 Where the Wandering Ones Rest - 00:38:39]{lb}
-    * [#23 Lullaby of the New Moon (I): Somnias a Luna - 00:40:27]{lb}
-    * [#24 Lullaby of the New Moon (II): Lucens ut risus - 00:42:33]{lb}
-    * [#25 Lullaby of the New Moon (III): Petala ceciderunt - 00:44:31]{lb}
-    * [#26 The Distant Moon Sits Alone - 00:46:40]{lb}
-    * [#27 Hymn to the Moon - 00:49:09]{lb}
-    * [#28 The Bright Frontier Land - 00:51:38]{lb}
-    * [#29 Ancient Heirs of Grace - 00:53:54]{lb}
-    * [#30 Rite Beneath the Radiance - 00:56:10]{lb}
-    * [#31 The Path That the Moon Reveals - 00:58:10]{lb}
-    * [#32 Led by Lucent Guidance - 01:00:09]{lb}
-    * [#33 Wading in Hazy Light - 01:01:09]{lb}
-    * [#34 Dzwony na nieszpory - 01:02:50]{lb}
-    * [#35 The Redoubt Amidst the Frigid Wind - 01:04:32]{lb}
-    * [#36 Raised on Fallen Meteorites - 01:06:16]{lb}
-    * [#37 Keen as Winter Hail - 01:08:18]{lb}
-    * [#38 The Forbidding Ground - 01:10:14]{lb}
+    * [01 Nod-Krai - 00:00:00]{lb}
+    * [02 The Bustling Port Market - 00:04:20]{lb}
+    * [03 Tourdion of Silver Seagulls - 00:06:28]{lb}
+    * [04 Sea Shanties Resounding - 00:08:14]{lb}
+    * [05 Desire's Intent - 00:10:21]{lb}
+    * [06 Terms of Accord - 00:12:30]{lb}
+    * [07 Homecoming to Port - 00:14:01]{lb}
+    * [08 Unfurling Night - 00:15:52]{lb}
+    * [09 The Still Sea-Cliff - 00:17:24]{lb}
+    * [10 The Swinging Motion of the Hulls - 00:19:00]{lb}
+    * [11 Shetau of Tulaytullah and Pushpavatika - 00:21:11]{lb}
+    * [12 A Carefree Cup - 00:22:33]{lb}
+    * [13 Notes From Striking the Anvil - 00:24:09]{lb}
+    * [14 A Borrowed Hour - 00:25:28]{lb}
+    * [15 At Ease Near Night's End - 00:26:58]{lb}
+    * [16 Fields After Dusk - 00:29:02]{lb}
+    * [17 Fresh Baked Egg Rolls - 00:30:43]{lb}
+    * [18 Old Tales Inscribed in Verse - 00:31:39]{lb}
+    * [19 Lakelight Turquoise - 00:32:32]{lb}
+    * [20 Reflections in a Timeless Calm - 00:34:48]{lb}
+    * [21 Shimmering Water Like Flickering Souls - 00:37:05]{lb}
+    * [22 Where the Wandering Ones Rest - 00:38:39]{lb}
+    * [23 Lullaby of the New Moon (I): Somnias a Luna - 00:40:27]{lb}
+    * [24 Lullaby of the New Moon (II): Lucens ut risus - 00:42:33]{lb}
+    * [25 Lullaby of the New Moon (III): Petala ceciderunt - 00:44:31]{lb}
+    * [26 The Distant Moon Sits Alone - 00:46:40]{lb}
+    * [27 Hymn to the Moon - 00:49:09]{lb}
+    * [28 The Bright Frontier Land - 00:51:38]{lb}
+    * [29 Ancient Heirs of Grace - 00:53:54]{lb}
+    * [30 Rite Beneath the Radiance - 00:56:10]{lb}
+    * [31 The Path That the Moon Reveals - 00:58:10]{lb}
+    * [32 Led by Lucent Guidance - 01:00:09]{lb}
+    * [33 Wading in Hazy Light - 01:01:09]{lb}
+    * [34 Dzwony na nieszpory - 01:02:50]{lb}
+    * [35 The Redoubt Amidst the Frigid Wind - 01:04:32]{lb}
+    * [36 Raised on Fallen Meteorites - 01:06:16]{lb}
+    * [37 Keen as Winter Hail - 01:08:18]{lb}
+    * [38 The Forbidding Ground - 01:10:14]{lb}
 
   ---
   - [《原神》剧情PV-「沙中遗事」](https://www.youtube.com/watch?v=EEGh9J0TH2E)
@@ -146,6 +174,127 @@
   ---
   - [Story Teaser: The Swallows Return | Genshin Impact](https://www.youtube.com/watch?v=9wwm86um-UU)
   - [Character Trailer - "Vodyanitsa: Tonight, We Sink as One" | Genshin Impact](https://www.youtube.com/watch?v=8Ty-Btue6OI)
+
+---
+### 0001. BunnyHelp·GenshinImpact
+**[BunnyHelp]{s}**
+* **[BunnyHelp | 3.11K | YTB](https://www.youtube.com/@BunnyHelp/videos)**
+
+  - [Genshin Impact - All Calm / Relaxing Music](https://www.youtube.com/watch?v=nGDk6JqfQu0&list=RDnGDk6JqfQu0&index=1)
+  - [00:00:00 01 - Genshin Impact Main Theme]{lb}
+  - [00:01:40 02 - A Sweet Smile]{lb}
+  - [00:02:37 03 - Bustling Afternoon in Mondstadt]{lb}
+  - [00:04:23 04 - Dusk in Mondstadt]{lb}
+  - [00:06:12 05 - A Familiar Sight and Leisure]{lb}
+  - [00:07:15 06 - Dawn Winery Theme (no vocals)]{lb}
+  - [00:08:20 07 - Legend of Redemption]{lb}
+  - [00:09:59 08 - Reminiscence, scuffed]{lb}
+  - [00:10:48 09 - The City Favored by Wind]{lb}
+  - [00:11:46 10 - Liyue (First Movement)]{lb}
+  - [00:13:13 11 - Mondstadt Starlit]{lb}
+  - [00:14:11 12 - Bustling Afternoon in Mondstadt]{lb}
+  - [00:15:57 13 - Melodious Flute]{lb}
+  - [00:16:40 14 - Sun Rises in Liyue]{lb}
+  - [00:18:16 15 - Blossoms Across the Valley]{lb}
+  - [00:19:22 16 - Freedom of Crane]{lb}
+  - [00:20:35 17 - Wind-Washed Mountains]{lb}
+  - [00:21:13 18 - Moonlight in Mondstadt]{lb}
+  - [00:22:00 19 - Legend of Redemption (AV)]{lb}
+  - [00:23:30 20 - Stroll in the Shadows]{lb}
+  - [00:24:51 21 - Hazy Light]{lb}
+  - [00:27:11 22 - Treasury from the Northland]{lb}
+  - [00:28:23 23 - Unreleased]{lb}
+  - [00:29:51 24 - Sun Rises in Liyue]{lb}
+  - [00:31:24 25 - Remembrance (MTV)]{lb}
+  - [00:32:56 26 - Unreleased]{lb}
+  - [00:35:02 27 - Relaxation in Liyue]{lb}
+  - [00:36:08 28 - Unreleased]{lb}
+  - [00:36:45 29 - The Horizon]{lb}
+  - [00:37:54 30 - Unreleased]{lb}
+  - [00:39:05 31 - Dwelling in the Past]{lb}
+  - [00:40:42 32 - Dusk in Mondstadt]{lb}
+  - [00:42:29 33 - Unreleased]{lb}
+  - [00:43:50 34 - Rhythms from the Conch]{lb}
+  - [00:45:22 35 - Say My Name (First Movement)]{lb}
+  - [00:46:16 36 - Unreleased]{lb}
+  - [00:48:23 37 - Unreleased]{lb}
+  - [00:49:51 38 - Flows of Jade-like Water]{lb}
+  - [00:50:44 39 - Call it a Day in Liyue]{lb}
+  - [00:52:15 40 - Foxes at Play]{lb}
+  - [00:53:43 41 - Cozy Leisure Time]{lb}
+  - [00:55:07 42 - Wind-Washed Mountains]{lb}
+  - [00:55:44 43 - Rhythm Amidst the Reeds]{lb}
+  - [00:56:40 44 - Joy of Returning]{lb}
+  - [00:57:48 45 - Dawn Winery Theme (w/ vocals)]{lb}
+  - [00:58:55 46 - Joy of Returning (AV)]{lb}
+  - [00:59:58 47 - Sojourner's Sweet Dream]{lb}
+  - [01:01:25 48 - Faint Tracks]{lb}
+  - [01:02:32 49 - Scattered Amongst the Tides]{lb}
+  - [01:04:02 50 - Maiden's Longing]{lb}
+  - [01:05:06 51 - Moonlit Wilderness]{lb}
+  - [01:06:19 52 - Whispering Plain]{lb}
+  - [01:07:20 53 - Another Hopeful Tomorrow]{lb}
+  - [01:08:42 54 - Unreleased]{lb}
+  - [01:09:55 55 - Stroll in the Shadows]{lb}
+  - [01:11:17 56 - Red Leaf on the Chessboard]{lb}
+  - [01:12:02 57 - A Transparent Moon]{lb}
+  - [01:12:56 58 - Wayward Souls (AV)]{lb}
+  - [01:13:50 59 - Unreleased]{lb}
+  - [01:15:08 60 - Unreleased]{lb}
+  - [01:16:30 61 - A New Day with Hope]{lb}
+  - [01:18:09 62 - Above the Sea of Clouds]{lb}
+  - [01:19:02 63 - Gentle Rain]{lb}
+  - [01:19:57 64 - Eternal Anamnesis (MTV)]{lb}
+  - [01:21:52 65 - Wayward Souls]{lb}
+  - [01:22:50 66 - Moss Covered Path]{lb}
+  - [01:23:49 67 - Drink with a Hermit]{lb}
+  - [01:25:00 68 - Above the Sea of Clouds]{lb}
+  - [01:25:54 69 - Rays of Sunlight]{lb}
+  - [01:27:09 70 - Forlorn Child of Archaic Winds]{lb}
+  - [01:30:24 71 - Rhythms from the Conch (AV)]{lb}
+  - [01:31:58 72 - A Casual Visit]{lb}
+  - [01:32:58 73 - Statue of the Seven (AV)]{lb}
+  - [01:34:19 74 - Wayfarer's Peace]{lb}
+  - [01:35:42 75 - Remembrance (MTV)]{lb}
+  - [01:37:13 76 - Flow of Mildness]{lb}
+  - [01:38:28 77 - Unreleased]{lb}
+  - [01:39:16 78 - Unreleased]{lb}
+  - [01:39:54 79 - Stealing Words of the Moon]{lb}
+  - [01:41:17 80 - Awaiting the Future]{lb}
+  - [01:42:35 81 - Beckoning (MTV)]{lb}
+  - [01:44:12 82 - Lost Expectation (with shakuhachi)]{lb}
+  - [01:45:43 83 - A Storm, A Spire, and A Sanctum]{lb}
+  - [01:49:04 84 - Vague Whispers]{lb}
+  - [01:50:01 85 - Lost Expectation (without shakuhachi)]{lb}
+  - [01:51:33 86 - The Absence of Adepti]{lb}
+  - [01:52:26 87 - Rainbow at Summit]{lb}
+  - [01:53:42 88 - Winding River]{lb}
+  - [01:54:30 89 - Legends Swept Away]{lb}
+  - [01:55:18 90 - Unreleased (MTV)]{lb}
+  - [01:56:41 91 - The Edge of the Prairie]{lb}
+  - [01:57:49 92 - Awaiting the Future (AV)]{lb}
+  - [01:59:04 93 - Tender Strength]{lb}
+  - [02:00:25 94 - Slight Distress]{lb}
+  - [02:02:42 95 - Lone Sojourner]{lb}
+  - [02:03:29 96 - Adeptus' Solace]{lb}
+  - [02:05:13 97 - Unreleased (Erhu MTV)]{lb}
+  - [02:06:31 98 - Solitude Mountains]{lb}
+  - [02:07:36 99 - Unreleased]{lb}
+  - [02:08:54 100 - Clear Sky over Liyue]{lb}
+  - [02:10:10 101 - Melodious Flute]{lb}
+  - [02:10:55 102 - Maiden's Longing]{lb}
+  - [02:12:03 103 - Cold Night]{lb}
+  - [02:13:01 104 - Slight Distress]{lb}
+  - [02:15:20 105 - Slumbering Lore]{lb}
+  - [02:17:02 106 - Unreleased]{lb}
+  - [02:18:05 107 - Unreleased]{lb}
+  - [02:18:29 108 - The Fading Stories]{lb}
+  - [02:20:29 109 - Good Night, Liyue]{lb}
+  - [02:21:55 110 - Vague Whispers]{lb}
+  - [02:22:53 111 - Pure Sky]{lb}
+  - [02:23:53 112 - Main Theme, Piano Variation]{lb}
+  - [02:25:12 113 - Twilight Serenity (MTV)]{lb}
+  - [02:26:50 114 - Wandering Flight]{lb}
 
 ---
 **[原神]{s}**

@@ -233,6 +233,152 @@
   - [Winter Deep Work Music | Snow Cabin Deep Focus Music For Maximum Productivity And Coding Flow State,冬季深度工作音乐|雪屋深焦音乐可实现最大生产力和编码流程状态](https://www.youtube.com/watch?v=prhsYirQk3U)
 
 ---
+### 0027. 灯火図書館·Japan
+**[灯火図書館]{s}**
+* **[Tomoshibi-LibraryBGM | 29 subscribers | YTB](https://www.youtube.com/@Tomoshibi-LibraryBGM/videos)**
+  - [The Waiting Book | Celtic Fantasy Music for Reading & Study | 3 Hours, 等待之书|凯尔特奇幻音乐阅读和学习| 3小时](https://www.youtube.com/watch?v=RlwgLhim98M)
+
+  ---
+  **[Mixes are playlists YouTube makes for you]{g}**
+     - [Mixes are playlists YouTube makes for you | 001](https://www.youtube.com/watch?v=RlwgLhim98M&list=RDRlwgLhim98M&start_radio=1)
+
+---
+### 0028. 静かな時間·Japan
+**[静かな時間]{s}**
+* **[静かな時間 | 2.18K subscribers | YTB](https://www.youtube.com/@calmtime_jp)**
+  - [星空を駆ける夜行列車｜流れ星と海を眺める癒しのピアノBGM](https://www.youtube.com/watch?v=G5H-0hVyX48&list=RDG5H-0hVyX48&start_radio=1)
+
+---
+### 0029. STY_co·Japan
+**[STY_co]{s}**
+* **[STY_co | 22.4K subscribers | YTB](https://www.youtube.com/@SYnthe_Bgm-su6hs/videos)**
+
+  ---
+  **[混音-透明暗黑奇幻背景]{g}**
+    - [被淹没的图书馆 - | 推荐用于工作、集中注意力和睡眠 | 001](https://www.youtube.com/watch?v=zCt2lD7mFVA&list=RDzCt2lD7mFVA&start_radio=1)
+
+---
+### 0030. BunnyHelp·GenshinImpact
+**[BunnyHelp]{s}**
+* **[BunnyHelp | 3.11K | YTB](https://www.youtube.com/@BunnyHelp/videos)**
+
+  - [Genshin Impact - All Calm / Relaxing Music](https://www.youtube.com/watch?v=nGDk6JqfQu0&list=RDnGDk6JqfQu0&index=1)
+  - [00:00:00 01 - Genshin Impact Main Theme]{lb}
+  - [00:01:40 02 - A Sweet Smile]{lb}
+  - [00:02:37 03 - Bustling Afternoon in Mondstadt]{lb}
+  - [00:04:23 04 - Dusk in Mondstadt]{lb}
+  - [00:06:12 05 - A Familiar Sight and Leisure]{lb}
+  - [00:07:15 06 - Dawn Winery Theme (no vocals)]{lb}
+  - [00:08:20 07 - Legend of Redemption]{lb}
+  - [00:09:59 08 - Reminiscence, scuffed]{lb}
+  - [00:10:48 09 - The City Favored by Wind]{lb}
+  - [00:11:46 10 - Liyue (First Movement)]{lb}
+  - [00:13:13 11 - Mondstadt Starlit]{lb}
+  - [00:14:11 12 - Bustling Afternoon in Mondstadt]{lb}
+  - [00:15:57 13 - Melodious Flute]{lb}
+  - [00:16:40 14 - Sun Rises in Liyue]{lb}
+  - [00:18:16 15 - Blossoms Across the Valley]{lb}
+  - [00:19:22 16 - Freedom of Crane]{lb}
+  - [00:20:35 17 - Wind-Washed Mountains]{lb}
+  - [00:21:13 18 - Moonlight in Mondstadt]{lb}
+  - [00:22:00 19 - Legend of Redemption (AV)]{lb}
+  - [00:23:30 20 - Stroll in the Shadows]{lb}
+  - [00:24:51 21 - Hazy Light]{lb}
+  - [00:27:11 22 - Treasury from the Northland]{lb}
+  - [00:28:23 23 - Unreleased]{lb}
+  - [00:29:51 24 - Sun Rises in Liyue]{lb}
+  - [00:31:24 25 - Remembrance (MTV)]{lb}
+  - [00:32:56 26 - Unreleased]{lb}
+  - [00:35:02 27 - Relaxation in Liyue]{lb}
+  - [00:36:08 28 - Unreleased]{lb}
+  - [00:36:45 29 - The Horizon]{lb}
+  - [00:37:54 30 - Unreleased]{lb}
+  - [00:39:05 31 - Dwelling in the Past]{lb}
+  - [00:40:42 32 - Dusk in Mondstadt]{lb}
+  - [00:42:29 33 - Unreleased]{lb}
+  - [00:43:50 34 - Rhythms from the Conch]{lb}
+  - [00:45:22 35 - Say My Name (First Movement)]{lb}
+  - [00:46:16 36 - Unreleased]{lb}
+  - [00:48:23 37 - Unreleased]{lb}
+  - [00:49:51 38 - Flows of Jade-like Water]{lb}
+  - [00:50:44 39 - Call it a Day in Liyue]{lb}
+  - [00:52:15 40 - Foxes at Play]{lb}
+  - [00:53:43 41 - Cozy Leisure Time]{lb}
+  - [00:55:07 42 - Wind-Washed Mountains]{lb}
+  - [00:55:44 43 - Rhythm Amidst the Reeds]{lb}
+  - [00:56:40 44 - Joy of Returning]{lb}
+  - [00:57:48 45 - Dawn Winery Theme (w/ vocals)]{lb}
+  - [00:58:55 46 - Joy of Returning (AV)]{lb}
+  - [00:59:58 47 - Sojourner's Sweet Dream]{lb}
+  - [01:01:25 48 - Faint Tracks]{lb}
+  - [01:02:32 49 - Scattered Amongst the Tides]{lb}
+  - [01:04:02 50 - Maiden's Longing]{lb}
+  - [01:05:06 51 - Moonlit Wilderness]{lb}
+  - [01:06:19 52 - Whispering Plain]{lb}
+  - [01:07:20 53 - Another Hopeful Tomorrow]{lb}
+  - [01:08:42 54 - Unreleased]{lb}
+  - [01:09:55 55 - Stroll in the Shadows]{lb}
+  - [01:11:17 56 - Red Leaf on the Chessboard]{lb}
+  - [01:12:02 57 - A Transparent Moon]{lb}
+  - [01:12:56 58 - Wayward Souls (AV)]{lb}
+  - [01:13:50 59 - Unreleased]{lb}
+  - [01:15:08 60 - Unreleased]{lb}
+  - [01:16:30 61 - A New Day with Hope]{lb}
+  - [01:18:09 62 - Above the Sea of Clouds]{lb}
+  - [01:19:02 63 - Gentle Rain]{lb}
+  - [01:19:57 64 - Eternal Anamnesis (MTV)]{lb}
+  - [01:21:52 65 - Wayward Souls]{lb}
+  - [01:22:50 66 - Moss Covered Path]{lb}
+  - [01:23:49 67 - Drink with a Hermit]{lb}
+  - [01:25:00 68 - Above the Sea of Clouds]{lb}
+  - [01:25:54 69 - Rays of Sunlight]{lb}
+  - [01:27:09 70 - Forlorn Child of Archaic Winds]{lb}
+  - [01:30:24 71 - Rhythms from the Conch (AV)]{lb}
+  - [01:31:58 72 - A Casual Visit]{lb}
+  - [01:32:58 73 - Statue of the Seven (AV)]{lb}
+  - [01:34:19 74 - Wayfarer's Peace]{lb}
+  - [01:35:42 75 - Remembrance (MTV)]{lb}
+  - [01:37:13 76 - Flow of Mildness]{lb}
+  - [01:38:28 77 - Unreleased]{lb}
+  - [01:39:16 78 - Unreleased]{lb}
+  - [01:39:54 79 - Stealing Words of the Moon]{lb}
+  - [01:41:17 80 - Awaiting the Future]{lb}
+  - [01:42:35 81 - Beckoning (MTV)]{lb}
+  - [01:44:12 82 - Lost Expectation (with shakuhachi)]{lb}
+  - [01:45:43 83 - A Storm, A Spire, and A Sanctum]{lb}
+  - [01:49:04 84 - Vague Whispers]{lb}
+  - [01:50:01 85 - Lost Expectation (without shakuhachi)]{lb}
+  - [01:51:33 86 - The Absence of Adepti]{lb}
+  - [01:52:26 87 - Rainbow at Summit]{lb}
+  - [01:53:42 88 - Winding River]{lb}
+  - [01:54:30 89 - Legends Swept Away]{lb}
+  - [01:55:18 90 - Unreleased (MTV)]{lb}
+  - [01:56:41 91 - The Edge of the Prairie]{lb}
+  - [01:57:49 92 - Awaiting the Future (AV)]{lb}
+  - [01:59:04 93 - Tender Strength]{lb}
+  - [02:00:25 94 - Slight Distress]{lb}
+  - [02:02:42 95 - Lone Sojourner]{lb}
+  - [02:03:29 96 - Adeptus' Solace]{lb}
+  - [02:05:13 97 - Unreleased (Erhu MTV)]{lb}
+  - [02:06:31 98 - Solitude Mountains]{lb}
+  - [02:07:36 99 - Unreleased]{lb}
+  - [02:08:54 100 - Clear Sky over Liyue]{lb}
+  - [02:10:10 101 - Melodious Flute]{lb}
+  - [02:10:55 102 - Maiden's Longing]{lb}
+  - [02:12:03 103 - Cold Night]{lb}
+  - [02:13:01 104 - Slight Distress]{lb}
+  - [02:15:20 105 - Slumbering Lore]{lb}
+  - [02:17:02 106 - Unreleased]{lb}
+  - [02:18:05 107 - Unreleased]{lb}
+  - [02:18:29 108 - The Fading Stories]{lb}
+  - [02:20:29 109 - Good Night, Liyue]{lb}
+  - [02:21:55 110 - Vague Whispers]{lb}
+  - [02:22:53 111 - Pure Sky]{lb}
+  - [02:23:53 112 - Main Theme, Piano Variation]{lb}
+  - [02:25:12 113 - Twilight Serenity (MTV)]{lb}
+  - [02:26:50 114 - Wandering Flight]{lb}
+
+---
 ### 9999. Download
 **[dlpanda]{s}**
 * **[dlpanda](https://www.dlpanda.com)**
