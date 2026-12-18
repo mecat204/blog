@@ -3073,9 +3073,9 @@ f
     - [合欢宗主封妖 | 027](https://v.douyin.com/B7HuVhzRXuU/)
 
 ---
-### 0135. 十年踪迹·AI 搞笑情景剧
-**[十年踪迹·AI 搞笑情景剧]{s}**
-* **[十年踪迹·AI 搞笑情景剧 | AI 视频独立制作人 | 伍佰章 | Douyin](https://v.douyin.com/IOOyFVpTvNQ/)**
+### 0135. 十年踪迹·Ai搞笑情景剧
+**[十年踪迹·Ai搞笑情景剧]{s}**
+* **[十年踪迹·Ai搞笑情景剧 | Ai视频独立制作人 | 伍佰章 | Douyin](https://v.douyin.com/IOOyFVpTvNQ/)**
 
   ---
   **[001. 奇妙豆包姐]{g}**
@@ -3098,6 +3098,9 @@ f
 
     ---
     - [豆包小北去银行取钱，结果被保安按在地上 | 184](https://v.douyin.com/zRN1EVuSZBQ/)
+
+    ---
+    - [豆姐用最直白的方式教你如何靠睡觉赚钱 | 206](https://v.douyin.com/wgp9SJg7jKg/)
 
 ---
 ### 0136. 蚕豆
@@ -3251,9 +3254,9 @@ f
   - [仙人模式，启动！ 我现在什么都不缺了](https://v.douyin.com/JswbttQrm58/)
 
 ---
-### 0146. 我不是白鹤
-**[我不是白鹤]{e}**
-* **[我不是白鹤 | 做点有意思的仙侠轻喜剧❤️❤️ 内容均为架空故事，不要代入现代 | 佰章 | Douyin](https://v.douyin.com/Qt46guRwhaU/)**
+### 0146. 小师妹萧婉·我不是白鹤
+**[小师妹萧婉·我不是白鹤]{e}**
+* **[小师妹萧婉·我不是白鹤 | 做点有意思的仙侠轻喜剧❤️❤️ 内容均为架空故事，不要代入现代 | 佰章 | Douyin](https://v.douyin.com/Qt46guRwhaU/)**
 
   ---
   **[001. 小师妹]{s}**
@@ -3261,6 +3264,8 @@ f
     - [这不合适吧 一念逍遥 | 065](https://v.douyin.com/7xOUiSYqehM/)
     - [到底哪个是孙悟空 | 064](https://v.douyin.com/lzR7SaJR7Ws/)
     - [当兄弟看上美女时 | 073](https://v.douyin.com/b_dRVoKX9M4/)
+    - [还能复合吗 | 087](https://v.douyin.com/9T42EofsEa4/)
+    - [你会不会玩啊 一念逍遥 | 088](https://v.douyin.com/Bz_9Ay7S3fY/)
 
 ---
 ### 0147. 坤儿是萌新·养鱼人现状
@@ -4033,12 +4038,86 @@ f
   - [愿和平 愿幸福](https://v.douyin.com/x58_V7xql6E/)
 
 ---
-### 0223. 劳模动画·凡人二创
+### 0223. 祥文·GenshinImpact
+**[祥文]{s}**
+* **[祥文 | 游戏人间 | Douyin](https://v.douyin.com/357YdPtVMPM/)**
+  - [岩王帝姬·诺艾尔·少女飘摇的杀意](https://v.douyin.com/G1bLTpU8ymU/)
+
+---
+### 0224. 劳模动画·凡人二创
 **[劳模动画]{s}**
 * **[劳模动画 | 凡人AI二创 梦到哪生成到哪 | 佰章 | Douyin](https://v.douyin.com/HVPdFOZTnGE/)**
   - [韩兄，你到底喜欢谁](https://v.douyin.com/wQSxz0cK2q4/)
   - [我会找到逆转时间的公式然后救下你](https://v.douyin.com/kj-uyQXhUH0/)
   - [瑶妹，火锅好吃嘛？下次还带你吃](https://v.douyin.com/-0Wt-DNQQTk/)
+
+---
+### 0225. keshi&挑食猫🐱·Japan
+**[keshi&挑食猫🐱]{e}**
+* **[keshi&挑食猫🐱 | 主平台【X：keshiAIart】| 仟章 | Douyin](https://v.douyin.com/WmszLWUyynU/)**
+  - [星屑墨水🌟（有鲸）| Kling 4.5 Preview](https://v.douyin.com/vFwHVVWVQ3U/)
+
+---
+### 0226. 第一视角丶Vlog·凡人二创
+**[第一视角丶Vlog]{s}**
+* **[第一视角丶Vlog | 花絮爱好者，之后可能会更新一些其他国漫的花絮 感谢各位道友的关注 | 佰章 | Douyin](https://v.douyin.com/JHLR_KLghUM/)**
+
+  ---
+  **[001.凡人修仙传幕后花絮]{g}**
+    - [群星花絮2丶高清修复合集，凡人修仙传幕后花絮 | Min: 03:49 | 001](https://v.douyin.com/Oi1cfoVPuuI/)
+
+    ---
+    - [瑶妹虚天殿片场个人专辑丶送给各位喜欢瑶妹的道友们 | Min: 01:51 | 016](https://v.douyin.com/Te9VOhMzKjA/)
+
+---
+### 0227. 七七·凡人二创
+**[七七]{s}**
+* **[七七 | 仙剑 古剑 轩辕剑 国漫 ٩(ˊωˋ*)و✧ 手作 | 佰章 | Douyin](https://v.douyin.com/ZCkUhazzrYM/)**
+  - [银月宝宝 凡人修仙传](https://v.douyin.com/ctwReXaJV_k/)
+
+---
+### 0228. 王大发·金庸作品集
+**[王大发]{s}**
+* **[王大发 | AIGC 大发 谢谢支持 | 佰章 | Douyin](https://v.douyin.com/qRjIUxuWWZg/)**
+  - [飞雪连天射白鹿, 笑书神侠倚碧鸳]{lb}
+
+  ---
+  **[金庸作品集]{g}**
+    - [天龙八部 | 再见江湖，还是年少时的心动 小时候，总想着仗剑走天涯，去看看金庸笔下的江湖。 后来才明白，最让人怀念的，从来不是那些绝世武功，而是阿朱的温柔、阿碧的陪伴、钟灵的笑容，还有那些不曾被岁月改变的真心。 如果时光能够倒流，真想再回到那个守着电视机、相信爱情、相信江湖的年纪。 愿我们历经世事，依然心有温柔，眼里有光。](https://v.douyin.com/WWP3ttL7BaA/)
+
+    ---
+    - [笑傲江湖](https://v.douyin.com/TH_EY8h7NRk/)
+
+    ---
+    - [神雕侠侣](https://v.douyin.com/e06HHzab61c/)
+
+    ---
+    - [倚天屠龙记](https://v.douyin.com/UCc7FgUB73k/)
+
+    ---
+    - [鹿鼎记](https://v.douyin.com/QOU0F8Mo-Yw/)
+
+    ---
+    - [双儿｜江湖再大，总有人等你回家 后来，小宝见过了世间繁华，也走过了半生江湖。| 鹿鼎记](https://v.douyin.com/ZXYB9DKE0cY/)
+
+    ---
+    - [段誉与王语嫣。那年初见，她轻轻回眸，他却恍惚了半生](https://v.douyin.com/NCetstIfC6k/)
+
+---
+### 0229. 小奇同学
+**[小奇同学]{s}**
+* **[小奇同学 | 每一帧都是热爱，努力更新中 那道光终会打在我们身上 | 佰章 | Douyin](https://v.douyin.com/rk6ThO9x8iw/)**
+  - [大闹天宫·每一份天真的英雄梦，都小心藏在方寸之间](https://v.douyin.com/v_1PQ7jOCOQ/)
+
+---
+### 0230. 东门童画·凡人二创
+**[东门童画]{s}**
+* **[东门童画 | Pixmax超创 | 叁佰章 | Douyin](https://v.douyin.com/gA2k4wHm82Q/)**
+  - [左梅凝右紫灵😛新模型全球首发！Kling 4.5 Preview 上](https://v.douyin.com/xBlCf96D7X0/)
+  - [韩立VS龟妖，“大庚剑阵、千重峰、辟邪神雷、乾蓝冰焰”一起上！新模型全球首发！Kling 4.5 Preview 上，RunningHub，45秒电影级直出，低至0.078元/秒](https://v.douyin.com/nGnaoso9bZo/)
+  - [柳玉《脱口秀》，提到这柳玉，东门是一言难尽](https://v.douyin.com/tJgd4dw2XdA/)
+  - [脱口秀 落云宗吕洛开放麦](https://v.douyin.com/rCmPjEgSNf0/)
+  - [凡人二创 玄阴岛“瞎叫夜”盛典](https://v.douyin.com/NhUI854tgSk/)
 
 ---
 ### 0300. YTB-Ai漫剧
@@ -4508,6 +4587,23 @@ f
 **[漫游记-AI]{s}**
 * **[漫游记-AI | | 佰章 | Douyin](https://v.douyin.com/OQf87QB6BHo/)**
   - [凝vs至阳 Ai打斗。听说二人关系不简单，至阳：我是真的放水了。](https://v.douyin.com/V8pNpGq1CCs/)
+
+---
+### 4003. 喵神记·凡人二创
+**[喵神记]{s}**
+* **[喵神记 | 全Ai二创番外篇，支持国漫 | 伍佰章 | Douyin](https://v.douyin.com/8aftXnNN8UU/)**
+
+  ---
+  **[001.凡人]{g}**
+    - [这个落云宗有点乱~钟吾：底层人不是人是吧~ | 030](https://v.douyin.com/NEPQdG4SbVU/)
+
+---
+### 4004. 哈基月吖·凡人二创
+**[哈基月吖]{s}**
+* **[哈基月吖 | 每周更新 | 凡人二创剧情 | 佰章 | Douyin](https://v.douyin.com/RieXMi3XDJI/)**
+  - [凡人二创｜元瑶再见韩立，真相竟然是… 经典重现](https://v.douyin.com/8QIsoxp7A8U/)
+  - [二创剧情｜天一城议战韩立再见南宫阙](https://v.douyin.com/DobEtu45WDI/)
+  - [二创剧情｜白凝与韩立的羁绊 白凝实力超强！大庚精奉上](https://v.douyin.com/pgQFL3vcX_8/)
 
 ---
 ### 9999. Download
