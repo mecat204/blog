@@ -449,27 +449,22 @@
   - [【第4集】全球使用频率最高的1200句，每天10分钟，坚持听，两个月听懂美国人](https://v.douyin.com/xHJuHqGcGnU/)
 
 ---
-### 0003. Douyin
-**[菲教英语网课推荐]{s}**
+### 0003. 菲教英语网课推荐
+**[菲教英语网课推荐]{e}**
 * **[菲教英语网课推荐 | 试听课咨询私信我呦 👉适合各年龄段的零基础，雅思托福 | 贰仟章 | Douyin](https://v.douyin.com/vVfQfoX9dYE/)**
   - [跟外教老师练口语，提升你的英语水平](https://v.douyin.com/MMgIQU9fmuo/)
   - [萌娃跟外教老师一对一学习英语，坚持2年，进步很大！ | 外教一对一  | 外教英语  | 英语启蒙](https://v.douyin.com/zK8HOOOrfIo/)
   - [阅读的提升口语最快的方法 | 英语外教](https://v.douyin.com/lxInWasAlj8/)
 
 ---
+### 0003. Mona
 **[Mona]{s}**
 * **[Mona | 热爱生活，享受生活，活在当下！ | 叁仟章 | Douyin](https://v.douyin.com/wOG6LH62MDw/)**
   - [开心就好 | 英文语录 | 生活很好，记得微笑，众口难调，开心就好](https://v.douyin.com/xDTD6DaYERo/)
   - [人生中的每一次选择，都是一种渡，有的人越过小溪，有的人越过海洋！ | 英文语录](https://v.douyin.com/x-fPjM64Q-g/)
 
 ---
-**[在线英语网课]{s}**
-* **[在线英语网课 | 课程涵盖: 零基础英语, 启蒙英语, 雅思口语, 商务英语 | 贰仟章 | Douyin](https://v.douyin.com/gp1CxFZ-ihY/)**
-  - [英语流利说英语，英语流利说英语水平测试，流利说app学英语靠谱吗，外教一对一网课，来看看学生真人外教上课视频，比线下划算！ 跟着外教老师学英语，快速提高英语水平！六个月后进步非常大，轻松和外教交流，经验分享给大家，| 跟着外教老师提高英语口语 | 英语流利说app](https://v.douyin.com/37zdZhEhzJM/)
-  - [新东方线上雅思网课，新东方线上雅思培训，雅思英语口语提升首选！外教1对1，25分钟纯英文对话+即时纠错，发音地道、自信开口。](https://v.douyin.com/5CVVaQZgPpM/)
-  - [51talk英语课程，51talk](https://v.douyin.com/kNnZmFrMVzU/)
-
----
+### 0004. 莘莘云课堂
 **[莘莘云课堂]{s}**
 * **[莘莘云课堂 | 学科类英语知识归纳总结 ✍️原创英语时文及习题组每日更新 | 贰仟章 | Douyin](https://v.douyin.com/S9SpIxflWIo/)**
 
@@ -484,21 +479,15 @@
     - [六尺巷 | 020](https://v.douyin.com/nyNfwbv8vDQ/)
 
 ---
-**[英语口语外教老师Lisa]{s}**
-* **[英语口语外教老师Lisa | 贰仟章 | ](https://v.douyin.com/EZW3DGFW1gc/)**
-  - [ 7岁娃的第一次外教课 ，线上一对一外教，半个小时沉浸式的英文环境，有输入有输出，有实时互动，而且还是一对一](https://v.douyin.com/i5yqbkg2rJ4/)
-  - [15岁初中生零基础学习英语口语，零基础外教英语，绝佳口语对话练习，与外教老师一对一练习英语，你会更快地进步，口语听力突飞猛进 |Teacher: Anna MaeA](https://v.douyin.com/QK9vQfesZ44/)
-  - [跟着对话外教教你学英语，跟外教一对一口语陪练，每天练习25分钟，零基础也能开口说流利英语，一起来看看四年级小学生真实上课实录](https://v.douyin.com/t38jmin-3yY/)
-  - [大学生跟着外教真实上雅思课实况，外教一对一网课，来看看学生真人外教上课视频，比线下划算！ 跟着外教老师学英语，快速提高雅思英语水平](https://v.douyin.com/CJe4M0Wc_J0/)
-
----
-**[英语荷花老师]{s}**
+### 0004. 英语荷花老师
+**[英语荷花老师]{e}**
 * **[英语荷花老师 | 剑桥大学认证英语培训师、高途优秀主讲老师 | 美国公立学校优秀教师、 10年三国英语教学经验、 跟我学方法 听口很简单 | 叁佰章 | Douyin](https://v.douyin.com/Vg-W1zrfwHM/)**
   - [成事者的两把钥匙：笑对麻烦，静避是非](https://v.douyin.com/fgSi9kHgwGo/)
   - [游泳队出国前狂练口语…原来冠军也怕尬聊](https://v.douyin.com/FnlhLmSd008/)
   - [6个让老外惊呆的地道表达](https://v.douyin.com/RGGHIDywfjQ/)
 
 ---
+### 0004. Boya松绑了
 **[Boya松绑了]{s}**
 * **[Boya松绑了 | 能松绑的 只有自己 刀就在你手里 | 伍佰章 | Douyin](https://v.douyin.com/S7sDJ3gSei0/)**
 
@@ -508,50 +497,29 @@
   - [来着35岁大佬的人生建议 | 005](https://v.douyin.com/xXuSOHthFZo/)
   - [多学点东西，在社会上才能不吃亏 | 007](https://v.douyin.com/rGHiLBXuumM/)
 
----
-**[CC英语听读]{s}**
-* **[CC英语听读 | 每日英语文章分享,一起来打卡学习 |  佰章 | Douyin](https://v.douyin.com/VQVWqMakCdo/)**
-  - [And i have learned that one important trait that distinguishes those who truly excel in life is hard work.](https://v.douyin.com/HL_dxJG0lUA/)
-  - [放松美好的生活。](https://v.douyin.com/7h-65W0Gj8I/)
-  - [付出才会有收获！](https://v.douyin.com/gkfcsJ1BGCA/)
 
 ---
+### 0004. 阿崔cxr
 **[阿崔cxr]{s}**
 * **[阿崔cxr | 句乐部创始人 用游戏化的方式通过句子习得英语 谨慎体验 小心上瘾 | 佰章 | Douyin](https://v.douyin.com/db2HKpQSCl4/)**
-  - [句乐部的小高手 英语这么学就对了 重复重复再重复才是习得语言的秘诀 | 句乐部 | 认真学习的孩子 | 英语学习](https://v.douyin.com/peijB1BjDW0/)
-  - [5分钟上手句乐部 | 新手不完全指北🚀 📱 今天给大家介绍句乐部的新手指北 🎯 这是一个专注于英语句型练习的在线学习平台,让我带你快速了解如何开始使用~
-    * 第一步：访问网站 - 打开浏览器输入网址即可开始体验 - 无需注册即可免费试玩多个精选课程
-    * 基础操作指南： - 空格键：来到下一个横线/提交答案/来到下一题 - Enter键：提交答案/进入下一题 - 超贴心的操作设计,让学习更顺畅！
-    * 完成试玩后： - 系统会展示你的学习数据 - 想继续学习?只需简单注册即可 - 支持手机号/邮箱/微信扫码三种方式
-    * 注册成功后可以： - 查看个人学习数据分析 - 绑定课程学习包 - 开启完整的学习之旅 💡 Tips:建议先试玩体验,喜欢再注册哦](https://v.douyin.com/vDaHgRqP7kg/)
-  - [再见，2025！ | 创始人故事 | 创业日记 | 句乐部 | 无痛学英语 | 学英语](https://v.douyin.com/LrW2fSHy77U/)
-
----
-### 0003. 思她说说
-**[思她说说]{e}**
-* **[思她说说 | 读书 | 诗词 | 慢生活 愿我分享的文字，能成为你疲惫生活里的温柔解药 | 先完成再完美, 做永远清醒且有温度的自己 | 贰佰章 | Douyin](https://v.douyin.com/xlJh-zfWtME/)**
-  - [胡适说一个人愚昧的四大表现：第一：对从未见过的人恨之入骨。第二，对从未做过的事引以为豪。第三，对吹捧出来的神倒头就拜。第四，对画而未得的饼感恩戴德](https://v.douyin.com/5HVKAmv6d-s/)
-  - [学来的都是术，悟道才是道。术可以学，道只能悟。从书上和别人那学来的，我们称之为知识。纸上得来终觉浅，绝知此事要躬行。只有自己在生活中、实践中领悟到的，才是真正的智慧。](https://v.douyin.com/OPBccatDBLY/)
-  - [自由第一课，接受没有人爱你。自由第二课，任何人的爱都是负担。自由第三课，爱上任何人都无法自由。自由第四课，接受所有的关系都是阶段性的，活在缘分里而非关系里。自由第五课，释怀所有人的离开。自由第六课，允许一切发生。爱人之前先学会爱自己。](https://v.douyin.com/nEUnRmmg2zE/)
-
----
-**[福瑶]{s}**
-* **[福瑶 | 自由、无限、感恩、依心而活🍀 治愈 | 生活——读书修气质、写字养心性！希望这里可以给大家带来力量和温暖！以道养心, 以善陪伴. | 佰章 | Douyin](https://v.douyin.com/j_rYzYfG3dg/)**
-  - [来时的路，也还在路上，待，顶峰相见 | 无人扶我青云志我自踏雪至山巅](https://v.douyin.com/9C1wwoXd1SA/)
-  - [苦尽甘来时，再讲来时路，每一步都算数，困卦是告诉我们当进退两难时，时机未到就先安心的养精蓄锐，人生除了生死，其他都是擦伤，好好把当下的每一天过好](https://v.douyin.com/G7UVVSo4SUg/)
-  - [伴侣是不是命定？人死后去了哪里？世上真的有"魂"吗](https://v.douyin.com/9P71uxs3btQ/)
 
   ---
-  **[001. 学习《周易》的不焦虑]{g}**
-    - [乾卦周易第一卦 初九爻"潜龙勿用"事以密成，言以泄败 | 001](https://v.douyin.com/QzzKknHIjeA/)
-    - [有福之人无心插柳柳成荫 无福之人机关算尽尽成空 | 007](https://v.douyin.com/k3OT-g5PKR4/)
+  **[句乐部]{g}**
+     - [句乐部的小高手 英语这么学就对了 重复重复再重复才是习得语言的秘诀 | 句乐部 | 认真学习的孩子 | 英语学习](https://v.douyin.com/peijB1BjDW0/)
 
-  ---
-  **[002. 今天说个玄学]{g}**
-    - [刷到这条视频说明老天在告诉你：往后的日子，我们松快儿的过 | 001](https://v.douyin.com/qFe1EfOsGvY/)
-    - [突然意识到一个问题，如果此生只能爱一个人，那为什么不按照自己的理想型培养自己 | 028 ](https://v.douyin.com/rLpkm-Kk7Vg/)
+     ---
+     - [句乐部·注册](https://v.douyin.com/vDaHgRqP7kg/)
+     - [句乐部]{lb}
+
+     ---
+     - [句乐部]{lb}
+     * **[句乐部](https://julebu.co)**
+
+    ---
+    - [再见，2025！ | 创始人故事 | 创业日记 | 句乐部 | 无痛学英语 | 学英语](https://v.douyin.com/LrW2fSHy77U/)
 
 ---
+### 0004. Emily英文绘本故事
 **[Emily英文绘本故事]{s}**
 * **[Emily英文绘本故事 | 北大本硕 | 15年 + 教育人 | 俩娃妈妈 | 把教育经验熬成原创英语绘本故事 | 用妈妈的视角, 讲孩子能听懂的英文内容, 每天5分钟磨耳朵,陪娃轻松爱上英语 | 佰章 | Douyin](https://v.douyin.com/jkP_utJS_p8/)**
   - [守株待兔英文版](https://v.douyin.com/o-1mfFfzW4M/)

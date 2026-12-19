@@ -8,6 +8,7 @@
   - [Youtube](精选账号/Youtube)
   - [University](精选账号/University)
   - [Bilibili](精选账号/Bilibili)
+  - [道友集](精选账号/道友集)
   - [Douyin](精选账号/Douyin)
   - [TikTok](精选账号/TikTok)
   - [备忘集](精选账号/备忘集)
