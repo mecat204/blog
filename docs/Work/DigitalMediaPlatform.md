@@ -265,6 +265,13 @@
 * **[英文电子书合集](https://ebooks.stevenpub.com/)**
 
 ---
+**[Anthropic]{s}**
+* **[Home \ Anthropic](https://www.anthropic.com/)**
+
+---
+**[Game]{s}**
+* **[Online ESL Games](https://www.gamestolearnenglish.com/)**
+---
 ### 0025. 天气 地质活动 mapped.earth
 **[Ventusky]{s}**
 * **[Ventusky | Ventusky - Weather Forecast, Radar and Wind Maps](https://www.ventusky.com/)**

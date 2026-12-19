@@ -86,6 +86,7 @@
 **[EngLearner]{s}**
 * **[EngLearner | 英语学习工具导航网站 - 学英语不求人](https://www.englearner.site)**
 
+  ---
   **[001. movie]{g}**
     - [巴别英语-看美剧学英语 | 巴别英语](https://www.babelabc.com/)
     - [Let Me English](https://letmeenglish.com/zh-hans/)
@@ -207,21 +208,23 @@
   - pwd: min
 
 ---
-### 0002. English 精品
+### 0002. 英语雪梨老师·English·精品
 **[英语雪梨老师]{e}**
-* **[英语雪梨老师 | 香港中文大学翻译硕士 | 二仟章 | Douyin](https://v.douyin.com/KBw5U92lhwc/)**
+* **[英语雪梨老师 | 香港中文大学翻译硕士 | 贰仟章 | Douyin](https://v.douyin.com/KBw5U92lhwc/)**
   - [年兽的故事](https://v.douyin.com/Pp6E5207qkg/)
   - [春节一定要给孩子读这本～ Maisy’s Chinese New Year](https://v.douyin.com/OvBhfqii2KA/)
-  - **[原音: a e i o u | 英语启蒙](https://v.douyin.com/L9j_bLhPiFk/**)**
-  - **[开闭音节](https://v.douyin.com/zbLyVGZOd-I/)**
-  - **[用一首歌搞定最常用的26字母自然拼读](https://v.douyin.com/5QC4IoIci9w/)**
-  - **[寒假就看这5部英语纪录片](https://v.douyin.com/hKwyNh1W62k/)**
+  - [原音: a e i o u | 英语启蒙](https://v.douyin.com/L9j_bLhPiFk/)
+  - [开闭音节](https://v.douyin.com/zbLyVGZOd-I/)
+  - [用一首歌搞定最常用的26字母自然拼读](https://v.douyin.com/5QC4IoIci9w/)
+  - [寒假就看这5部英语纪录片](https://v.douyin.com/hKwyNh1W62k/)
     * [Plant Earth | 地球脉动](https://pan.quark.cn/s/9a87169ebf29#/list/share)
     * [Too Cute | 萌宠成长记]()
     * [Wild China | 美丽中国]()
     * [Andy's Adventures | 安迪的冒险]()
     * [Little Human Planet | 小小人类星球]()
-  - **[一首歌让你掌握48音标 | 国际音标](https://v.douyin.com/cX7EOaZEx6Y/)**
+
+  ---
+  - [一首歌让你掌握48音标 | 国际音标](https://v.douyin.com/cX7EOaZEx6Y/)
 
   ---
   **[001. 自然拼读]{g}**
@@ -339,7 +342,7 @@
     - [连读 | 011](https://v.douyin.com/veTV9XYCX-E/)
 
 ---
-**[夏夏不温柔（学英语版）]{p}**
+**[夏夏不温柔（学英语版）]{s}**
 * **[夏夏不温柔（学英语版）| 感恩相遇，如果能感染到你，我会倍感幸福 | 仟章 | Douyin](https://v.douyin.com/iRGr_X0cxB4/)**
 
   ---
@@ -353,15 +356,14 @@
     - [烧饭做菜真的不容易，感谢身边默默付出的那一位 | 064](https://v.douyin.com/uPlkOjxFmbk/)
 
 ---
+### 0002. 欧美外教在线一对一口语·English·精品
 **[欧美外教在线一对一口语-葡然蕴]{e}**
-* **[欧美外教在线一对一口语-葡然蕴 | 零基础英语 | 启蒙英语 | 雅思口语 | 零基础英语 | 商务英语 | 二仟章 | Douyin](https://v.douyin.com/dtwC1ZGrWxQ/)**
+* **[欧美外教在线一对一口语-葡然蕴 | 零基础英语 | 启蒙英语 | 雅思口语 | 零基础英语 | 商务英语 | 叁仟章 | Douyin](https://v.douyin.com/dtwC1ZGrWxQ/)**
   - [北美外教一对一网课 外教：英语是一项改变人生的技能](https://v.douyin.com/Ix5dt7a8F-Q/)
   - [欧美外教英语课一对一网课](https://v.douyin.com/cNQsa9vj7nQ/)
   - [在线英语外教一对一英语口语 外教：记忆单词的最佳方式是多读。|英语流利说](https://v.douyin.com/S_WuSgv0SEM/)
-  - **[English Fluency Jounery | 223万 | Youtube](https://www.youtube.com/@EnglishFluencyJourney/videos)**
-  - [English Fluency Journey | Hanna Khoma](https://www.englishfluencyjourney.com/)
 
-  ---
+---
   **[001. 51talk英语外教一对一]{g}**
     - [51talk外教一对一，外教一对一，母语者教你如何正确高效的学英语 | 001](https://v.douyin.com/sa-SjAcZloQ/)
     - [51talk英语外教一对一 在线授课，英语是用来说的，一定的语言环境对于英语的学成有非常帮助 | 011](https://v.douyin.com/flgq6-R01PM/)
@@ -397,16 +399,23 @@
     - [男人哭可以吗？ | 184](https://v.douyin.com/cns6ULzSGlE/)
 
 ---
+**[English Fluency Jounery]{e}**
+* **[English Fluency Jounery | 2.25M  | YTB](https://www.youtube.com/@EnglishFluencyJourney/videos)**
+  - [English Fluency Journey | Hanna Khoma](https://www.englishfluencyjourney.com/)
+
+---
+### 0002. 乃炎英语·English·精品
 **[乃炎英语]{e}**
-* **[乃炎英语 | 奈炎工作室 | 英语学习顾问, 专注成人零基础英语起步到提升 | 七年教龄 | 英语专八, 资深英语培训师 | 高级英语教师资格证 CATTI三级 | 一起快乐学英语 | Douyin | 五百章 | Douyin](https://v.douyin.com/pPqC74m3eTU/)**
-  - **[日常口语](https://v.douyin.com/D8Wk9TkC14Y/)**
+* **[乃炎英语 | 奈炎工作室 | 英语学习顾问, 专注成人零基础英语起步到提升 | 七年教龄 | 英语专八, 资深英语培训师 | 高级英语教师资格证 CATTI三级 | 一起快乐学英语 | Douyin | 伍佰章 | Douyin](https://v.douyin.com/pPqC74m3eTU/)**
+  - [日常口语](https://v.douyin.com/D8Wk9TkC14Y/)
   - [每天学习五句实用地道英语表达](https://v.douyin.com/__4RppvgmSE/)
   - [马上学了就可以使用的日常口语](https://v.douyin.com/dR3AdukO5Dw/)
   - [学完这80个短语，口语进步立竿见影](https://v.douyin.com/rAvZzpnXdy0/)
-  - **[坚持做自己 答案会出现在自己的节奏里](https://v.douyin.com/sfKwkKVTQXI/)**
-  - **[30句学完就能用的地道英语口语和我一起来学习吧](https://v.douyin.com/wB1zD3qrgtw/)**
-  - **["加减乘除"的英语表达你知道吗？和我一起来学习吧 | 等加减乘除- Equal,Plus,minus,Divided,Times](https://v.douyin.com/97TeaLAhQAk/)**
-  - **[7首英语神曲，搞定常见英语时态一起来学习吧](https://v.douyin.com/qEaDHxMyM4U/)**
+  - [坚持做自己 答案会出现在自己的节奏里](https://v.douyin.com/sfKwkKVTQXI/)
+  - [30句学完就能用的地道英语口语和我一起来学习吧](https://v.douyin.com/wB1zD3qrgtw/)
+  - ["加减乘除"的英语表达你知道吗？和我一起来学习吧 | 等加减乘除- Equal,Plus,minus,Divided,Times](https://v.douyin.com/97TeaLAhQAk/)
+  - [7首英语神曲，搞定常见英语时态一起来学习吧](https://v.douyin.com/qEaDHxMyM4U/)
+
     * [一般现在时 | You Are My Sunshine]{lb}
     * [一般过去时 | Yesterday Once More]{lb}
     * [现在进行时 | Lemon Tree]{lb}
@@ -416,8 +425,9 @@
     * [过去完成时&虚拟语气 | If I were A Boy]{lb}
 
 ---
+### 0002. 高高Lindsey
 **[高高Lindsey]{e}**
-* **[高高Lindsey | 语言的极限就是我世界的极限 | 北外口译硕士 | 4K |  百章 | Douyin](https://v.douyin.com/Km65NtSiWqA/)**
+* **[高高Lindsey | 语言的极限就是我世界的极限 | 北外口译硕士 | 4K |  佰章 | Douyin](https://v.douyin.com/Km65NtSiWqA/)**
   - [没有语言环境如何学好英语？这3个习惯一定要养成 避免踩坑](https://v.douyin.com/kVvrsm8ERo0/)
   - [如何快速获得语感？并停止在大脑中把中文译为英文 | Min: 04:50](https://v.douyin.com/vdy3qZoFl0Q/)
   - [分级美音播客&频道推荐｜磨耳朵👂给大脑注入养分 | Min: 04:58](https://v.douyin.com/YG8zsgmXKr8/)
@@ -425,37 +435,7 @@
   - [语言不是知识而是肌肉 - 英语脑如何真正建立](https://v.douyin.com/3WWtrtae2dc/)
 
 ---
-**[Leah的小日记]{e}**
-* **[Leah的小日记 | 好好生活 跟我学习英语 | 莉雅老师教英语 | 百章 | Douyin](https://v.douyin.com/zLRSwv2ARHc/)**
-  - [全英vlog｜跟着我的vlog学点英语吧](https://v.douyin.com/TPiSv2S-qXQ/)
-  - [可抄作业｜我的春季英文书单](https://v.douyin.com/4j_AyhrL4AA/)
-
----
-**[莉雅老师]{e}**
-* **[莉雅老师 | 自由英语老师 | 英语教育学毕业 ✌️英语母语者 | TESOL 国际英语教师资格证 | 伍佰章](https://v.douyin.com/cl4e-WOHyQE/)**
-
-  ---
-  **[001. 日常英语]{g}**
-    - ["追求"用英语怎么说 | 001](https://v.douyin.com/DRnPb9slPYg/)
-    - [外国人说的 "burnt out" 累了 | 217](https://v.douyin.com/ddegxTgbe6s/)
-
-  ---
-  **[002. 英语发音]{g}**
-    - [li-ter-al-ly | 001](https://v.douyin.com/T2-iCjOKL9M/)
-    - [the | 032](https://v.douyin.com/_TF06H8Ys18/)
-
-  ---
-  **[003. 学习灵感]{g}**
-    - [你是不是觉得英语太难了！我来告诉你最重要的是坚持 | 001](https://v.douyin.com/bA99WSdVF6Y/)
-    - [想练好英语就大胆说出来吧 | 009](https://v.douyin.com/5EkWyYkcKsw/)
-
-  ---
-  **[004. 英文歌]{g}**
-    - [bewhatyouwannabe | 001](https://v.douyin.com/5fGs_0eZpvo/)
-    - [今天来学一首英语歌吧 | 005](https://v.douyin.com/5AiJ3Krdb7M/)
-    - [这首字母歌你们都会唱吗 | 006](https://v.douyin.com/feSOcPjsmcE/)
-
----
+### 0002. Erin姜姜来
 **[Erin姜姜来]{e}**
 * **[Erin姜姜来 | 27fall 国际生 intj + 大白羊 | Email: erinjiangmuxuan@outlook.com](https://v.douyin.com/Tx6dyFgb0_M/)**
   - [允许自己不完美](https://v.douyin.com/xT1kOy5BQ84/)
@@ -471,27 +451,27 @@
 ---
 ### 0003. Douyin
 **[菲教英语网课推荐]{s}**
-* **[菲教英语网课推荐 | 试听课咨询私信我呦 👉适合各年龄段的零基础，雅思托福 | 二仟章 | Douyin](https://v.douyin.com/vVfQfoX9dYE/)**
+* **[菲教英语网课推荐 | 试听课咨询私信我呦 👉适合各年龄段的零基础，雅思托福 | 贰仟章 | Douyin](https://v.douyin.com/vVfQfoX9dYE/)**
   - [跟外教老师练口语，提升你的英语水平](https://v.douyin.com/MMgIQU9fmuo/)
   - [萌娃跟外教老师一对一学习英语，坚持2年，进步很大！ | 外教一对一  | 外教英语  | 英语启蒙](https://v.douyin.com/zK8HOOOrfIo/)
   - [阅读的提升口语最快的方法 | 英语外教](https://v.douyin.com/lxInWasAlj8/)
 
 ---
-**[Mona]{p}**
-* **[Mona | 热爱生活，享受生活，活在当下！ | 三仟章 | Douyin](https://v.douyin.com/wOG6LH62MDw/)**
+**[Mona]{s}**
+* **[Mona | 热爱生活，享受生活，活在当下！ | 叁仟章 | Douyin](https://v.douyin.com/wOG6LH62MDw/)**
   - [开心就好 | 英文语录 | 生活很好，记得微笑，众口难调，开心就好](https://v.douyin.com/xDTD6DaYERo/)
   - [人生中的每一次选择，都是一种渡，有的人越过小溪，有的人越过海洋！ | 英文语录](https://v.douyin.com/x-fPjM64Q-g/)
 
 ---
-**[在线英语网课]{p}**
-* **[在线英语网课 | 课程涵盖: 零基础英语, 启蒙英语, 雅思口语, 商务英语 | 二仟章 | Douyin](https://v.douyin.com/gp1CxFZ-ihY/)**
+**[在线英语网课]{s}**
+* **[在线英语网课 | 课程涵盖: 零基础英语, 启蒙英语, 雅思口语, 商务英语 | 贰仟章 | Douyin](https://v.douyin.com/gp1CxFZ-ihY/)**
   - [英语流利说英语，英语流利说英语水平测试，流利说app学英语靠谱吗，外教一对一网课，来看看学生真人外教上课视频，比线下划算！ 跟着外教老师学英语，快速提高英语水平！六个月后进步非常大，轻松和外教交流，经验分享给大家，| 跟着外教老师提高英语口语 | 英语流利说app](https://v.douyin.com/37zdZhEhzJM/)
   - [新东方线上雅思网课，新东方线上雅思培训，雅思英语口语提升首选！外教1对1，25分钟纯英文对话+即时纠错，发音地道、自信开口。](https://v.douyin.com/5CVVaQZgPpM/)
   - [51talk英语课程，51talk](https://v.douyin.com/kNnZmFrMVzU/)
 
 ---
-**[莘莘云课堂]{p}**
-* **[莘莘云课堂 | 学科类英语知识归纳总结 ✍️原创英语时文及习题组每日更新 | 二仟章 | Douyin](https://v.douyin.com/S9SpIxflWIo/)**
+**[莘莘云课堂]{s}**
+* **[莘莘云课堂 | 学科类英语知识归纳总结 ✍️原创英语时文及习题组每日更新 | 贰仟章 | Douyin](https://v.douyin.com/S9SpIxflWIo/)**
 
   ---
   **[001. 英语时文]{g}**
@@ -505,21 +485,21 @@
 
 ---
 **[英语口语外教老师Lisa]{s}**
-* **[英语口语外教老师Lisa | 二仟章 | ](https://v.douyin.com/EZW3DGFW1gc/)**
+* **[英语口语外教老师Lisa | 贰仟章 | ](https://v.douyin.com/EZW3DGFW1gc/)**
   - [ 7岁娃的第一次外教课 ，线上一对一外教，半个小时沉浸式的英文环境，有输入有输出，有实时互动，而且还是一对一](https://v.douyin.com/i5yqbkg2rJ4/)
   - [15岁初中生零基础学习英语口语，零基础外教英语，绝佳口语对话练习，与外教老师一对一练习英语，你会更快地进步，口语听力突飞猛进 |Teacher: Anna MaeA](https://v.douyin.com/QK9vQfesZ44/)
   - [跟着对话外教教你学英语，跟外教一对一口语陪练，每天练习25分钟，零基础也能开口说流利英语，一起来看看四年级小学生真实上课实录](https://v.douyin.com/t38jmin-3yY/)
   - [大学生跟着外教真实上雅思课实况，外教一对一网课，来看看学生真人外教上课视频，比线下划算！ 跟着外教老师学英语，快速提高雅思英语水平](https://v.douyin.com/CJe4M0Wc_J0/)
 
 ---
-**[英语荷花老师]{p}**
-* **[英语荷花老师 | 剑桥大学认证英语培训师、高途优秀主讲老师 | 美国公立学校优秀教师、 10年三国英语教学经验、 跟我学方法 听口很简单 | 三百章 | Douyin](https://v.douyin.com/Vg-W1zrfwHM/)**
+**[英语荷花老师]{s}**
+* **[英语荷花老师 | 剑桥大学认证英语培训师、高途优秀主讲老师 | 美国公立学校优秀教师、 10年三国英语教学经验、 跟我学方法 听口很简单 | 叁佰章 | Douyin](https://v.douyin.com/Vg-W1zrfwHM/)**
   - [成事者的两把钥匙：笑对麻烦，静避是非](https://v.douyin.com/fgSi9kHgwGo/)
   - [游泳队出国前狂练口语…原来冠军也怕尬聊](https://v.douyin.com/FnlhLmSd008/)
   - [6个让老外惊呆的地道表达](https://v.douyin.com/RGGHIDywfjQ/)
 
 ---
-**[Boya松绑了]{p}**
+**[Boya松绑了]{s}**
 * **[Boya松绑了 | 能松绑的 只有自己 刀就在你手里 | 伍佰章 | Douyin](https://v.douyin.com/S7sDJ3gSei0/)**
 
   ---
@@ -529,15 +509,15 @@
   - [多学点东西，在社会上才能不吃亏 | 007](https://v.douyin.com/rGHiLBXuumM/)
 
 ---
-**[CC英语听读]{p}**
-* **[CC英语听读 | 每日英语文章分享,一起来打卡学习 |  百章 | Douyin](https://v.douyin.com/VQVWqMakCdo/)**
+**[CC英语听读]{s}**
+* **[CC英语听读 | 每日英语文章分享,一起来打卡学习 |  佰章 | Douyin](https://v.douyin.com/VQVWqMakCdo/)**
   - [And i have learned that one important trait that distinguishes those who truly excel in life is hard work.](https://v.douyin.com/HL_dxJG0lUA/)
   - [放松美好的生活。](https://v.douyin.com/7h-65W0Gj8I/)
   - [付出才会有收获！](https://v.douyin.com/gkfcsJ1BGCA/)
 
 ---
-**[阿崔cxr]{p}**
-* **[阿崔cxr | 句乐部创始人 用游戏化的方式通过句子习得英语 谨慎体验 小心上瘾 | 百章 | Douyin](https://v.douyin.com/db2HKpQSCl4/)**
+**[阿崔cxr]{s}**
+* **[阿崔cxr | 句乐部创始人 用游戏化的方式通过句子习得英语 谨慎体验 小心上瘾 | 佰章 | Douyin](https://v.douyin.com/db2HKpQSCl4/)**
   - [句乐部的小高手 英语这么学就对了 重复重复再重复才是习得语言的秘诀 | 句乐部 | 认真学习的孩子 | 英语学习](https://v.douyin.com/peijB1BjDW0/)
   - [5分钟上手句乐部 | 新手不完全指北🚀 📱 今天给大家介绍句乐部的新手指北 🎯 这是一个专注于英语句型练习的在线学习平台,让我带你快速了解如何开始使用~
     * 第一步：访问网站 - 打开浏览器输入网址即可开始体验 - 无需注册即可免费试玩多个精选课程
@@ -547,15 +527,16 @@
   - [再见，2025！ | 创始人故事 | 创业日记 | 句乐部 | 无痛学英语 | 学英语](https://v.douyin.com/LrW2fSHy77U/)
 
 ---
-**[思她说说]{p}**
+### 0003. 思她说说
+**[思她说说]{e}**
 * **[思她说说 | 读书 | 诗词 | 慢生活 愿我分享的文字，能成为你疲惫生活里的温柔解药 | 先完成再完美, 做永远清醒且有温度的自己 | 贰佰章 | Douyin](https://v.douyin.com/xlJh-zfWtME/)**
   - [胡适说一个人愚昧的四大表现：第一：对从未见过的人恨之入骨。第二，对从未做过的事引以为豪。第三，对吹捧出来的神倒头就拜。第四，对画而未得的饼感恩戴德](https://v.douyin.com/5HVKAmv6d-s/)
   - [学来的都是术，悟道才是道。术可以学，道只能悟。从书上和别人那学来的，我们称之为知识。纸上得来终觉浅，绝知此事要躬行。只有自己在生活中、实践中领悟到的，才是真正的智慧。](https://v.douyin.com/OPBccatDBLY/)
   - [自由第一课，接受没有人爱你。自由第二课，任何人的爱都是负担。自由第三课，爱上任何人都无法自由。自由第四课，接受所有的关系都是阶段性的，活在缘分里而非关系里。自由第五课，释怀所有人的离开。自由第六课，允许一切发生。爱人之前先学会爱自己。](https://v.douyin.com/nEUnRmmg2zE/)
 
 ---
-**[福瑶]{p}**
-* **[福瑶 | 自由、无限、感恩、依心而活🍀 治愈 | 生活——读书修气质、写字养心性！希望这里可以给大家带来力量和温暖！以道养心, 以善陪伴. | 百章 | Douyin](https://v.douyin.com/j_rYzYfG3dg/)**
+**[福瑶]{s}**
+* **[福瑶 | 自由、无限、感恩、依心而活🍀 治愈 | 生活——读书修气质、写字养心性！希望这里可以给大家带来力量和温暖！以道养心, 以善陪伴. | 佰章 | Douyin](https://v.douyin.com/j_rYzYfG3dg/)**
   - [来时的路，也还在路上，待，顶峰相见 | 无人扶我青云志我自踏雪至山巅](https://v.douyin.com/9C1wwoXd1SA/)
   - [苦尽甘来时，再讲来时路，每一步都算数，困卦是告诉我们当进退两难时，时机未到就先安心的养精蓄锐，人生除了生死，其他都是擦伤，好好把当下的每一天过好](https://v.douyin.com/G7UVVSo4SUg/)
   - [伴侣是不是命定？人死后去了哪里？世上真的有"魂"吗](https://v.douyin.com/9P71uxs3btQ/)
@@ -571,151 +552,147 @@
     - [突然意识到一个问题，如果此生只能爱一个人，那为什么不按照自己的理想型培养自己 | 028 ](https://v.douyin.com/rLpkm-Kk7Vg/)
 
 ---
-**[Emily英文绘本故事]{p}**
-* **[Emily英文绘本故事 | 北大本硕 | 15年 + 教育人 | 俩娃妈妈 | 把教育经验熬成原创英语绘本故事 | 用妈妈的视角, 讲孩子能听懂的英文内容, 每天5分钟磨耳朵,陪娃轻松爱上英语 | 百章 | Douyin](https://v.douyin.com/jkP_utJS_p8/)**
+**[Emily英文绘本故事]{s}**
+* **[Emily英文绘本故事 | 北大本硕 | 15年 + 教育人 | 俩娃妈妈 | 把教育经验熬成原创英语绘本故事 | 用妈妈的视角, 讲孩子能听懂的英文内容, 每天5分钟磨耳朵,陪娃轻松爱上英语 | 佰章 | Douyin](https://v.douyin.com/jkP_utJS_p8/)**
   - [守株待兔英文版](https://v.douyin.com/o-1mfFfzW4M/)
   - [狮子王](https://v.douyin.com/erRH2wGf7ss/)
   - [疯狂原始人](https://v.douyin.com/6M9pCejaAZI/)
 
 ---
-**[茵茵老师]{p}**
-* **[茵茵老师 | 一名一线英语教书匠 | 五百章 | Douyin](https://v.douyin.com/APnunC4tVXM/)**
-  - [励志英语](https://v.douyin.com/FS3sz0uAsbs/)
-
----
-**[口语侠–Morgan教雅思]{p}**
+**[口语侠–Morgan教雅思]{s}**
 * **[口语侠–Morgan教雅思 | 贰佰章 | Douyin](https://v.douyin.com/8yNeQLjVlPs/)**
   - [口语练习](https://v.douyin.com/8NHv93dqy7w/)
 
 ---
-**[每日英语]{p}**
-* **[每日英语 | 五百章 | Douyin](https://v.douyin.com/GD4AG2UBaQU/)**
+**[每日英语]{s}**
+* **[每日英语 | 伍佰章 | Douyin](https://v.douyin.com/GD4AG2UBaQU/)**
   - [英语 | 英语口语 | 英语跟读 | 英语合拍配音朗读](https://v.douyin.com/gIOKICHzYGo/)
   - [英语 | 英语口语 | 英语跟读 | 英语合拍](https://v.douyin.com/4VW0GkiC3dY/)
   - [英语 | 英语口语 | 英语跟读 | 英语合拍配音朗读](https://v.douyin.com/t-P1OJOU168/)
 
 ---
 **[Aileen琳琳]{e}**
-* **[Aileen琳琳 | 英语翻译研究生毕业/本硕211 上海高级口译/前省重点高中英语老师 | 五百章 | Douyin](https://v.douyin.com/NUoIHP865BE/)**
+* **[Aileen琳琳 | 英语翻译研究生毕业/本硕211 上海高级口译/前省重点高中英语老师 | 伍佰章 | Douyin](https://v.douyin.com/NUoIHP865BE/)**
   - [学生的川渝妈妈好温柔哈哈哈 | 英语口语](https://v.douyin.com/76J8NKpbjTg/)
   - [谢谢，有被油到，哈哈哈哈 | 英语口语](https://v.douyin.com/-8r4FrtMjrc/)
 
 ---
-**[冯同学读英语]{p}**
+**[冯同学读英语]{s}**
 * **[冯同学读英语 | 冯同学💤 是我儿子本人的抖音号码，感兴趣的也可以关注一下 | 仟章 | Douyin](https://v.douyin.com/j8P2OAq9Eps/)**
   - [点滴积累不慌不忙，温柔坚持，终会遇见更好的自己](https://v.douyin.com/Xs7FtSC4edc/)
   - [日常练英语，是给自己的温柔充电，也是奔赴远方的铺垫](https://v.douyin.com/5p_mjill2yo/)
   - [不必焦虑进度，认真对待每一次练习，英语自然会温柔回馈](https://v.douyin.com/SpEE-CvBs6I/)
 
 ---
-**[每日英语天天练]{p}**
-* **[每日英语天天练 | 百章 | Douyin](https://v.douyin.com/BWtb9hqpzkY/)**
+**[每日英语天天练]{s}**
+* **[每日英语天天练 | 佰章 | Douyin](https://v.douyin.com/BWtb9hqpzkY/)**
   - [每日英语|海洋生物类单词 | 英语  | 英语没那么难  | 实用英语  | 小学英语  | 单词速记](https://v.douyin.com/MpWFz83OIDI/)
   - [每日英语|一图学完调味品类单词| 英语 | 英语没那么难 | 日常英语 | 实用英语 | 亲子英语](https://v.douyin.com/yqX9yXneiRw/)
   - [分类记单词|自然景观类 | 英语  | 英语没那么难  | 实用英语  | 日常英语  | 亲子英语](https://v.douyin.com/paBZ7B2LMWg/)
 
 ---
-**[Cleo的小世界]{p}**
+### 0003. Cleo的小世界
+**[Cleo的小世界]{e}**
 * **[Cleo的小世界 |  贰佰章 | Douyin](https://v.douyin.com/62TEDPrsx9k/)**
   - [Cleo讲科普-拿破仑真的很矮吗](https://v.douyin.com/OG1c7jv26RQ/)
 
 ---
-**[LearnAndRecord]{p}**
+**[LearnAndRecord]{s}**
 * **[LearnAndRecord | 贰佰章 | Douyin](https://v.douyin.com/cytyFEYt_E0/)**
   - [第三十二集|A1 英语听力练习 用英语思考](https://v.douyin.com/4lsQ08Voybw/)
 
 ---
-**[超能英语听力]{p}**
-* **[超能英语听力 | 三百章 | Douyin](https://v.douyin.com/lX4sHA_1d7Q/)**
+**[超能英语听力]{s}**
+* **[超能英语听力 | 叁佰章 | Douyin](https://v.douyin.com/lX4sHA_1d7Q/)**
   - [生活英语](https://v.douyin.com/Z_iHRNFp-XI/)
 
 ---
-**[keke]{p}**
+**[keke]{s}**
 * **[keke](https://kekenet.com)**
 
 ---
-**[英语学习Pie]{p}**
-* **[英语学习Pie | 整理了过往80期Vlog的900句 |从慢英语起步 和你一起沉浸式磨耳朵练口语 分享学习视频及地道口语素材 | 百章 | Douyin](https://v.douyin.com/lZB9XB_5XR0/)**
+**[英语学习Pie]{s}**
+* **[英语学习Pie | 整理了过往80期Vlog的900句 |从慢英语起步 和你一起沉浸式磨耳朵练口语 分享学习视频及地道口语素材 | 佰章 | Douyin](https://v.douyin.com/lZB9XB_5XR0/)**
   - [全英VLOG｜宝藏博主解锁英语的时间表达 全英VLOG｜宝藏博主解锁英语的时间表达 视频来源｜**Youtuber: Miss Jean Teaches**](https://v.douyin.com/g_lCWolBqas/)
   - [要多久才能说一口流利英语 | **Youtuber: Miss Jean Teaches**](https://v.douyin.com/pfXTpJlJ3Pk/)
 
 ---
-**[轻松场景英语]{p}**
-* **[轻松场景英语 | 百章 | Douyin](https://v.douyin.com/6h1G6rk_EUQ/)**
+**[轻松场景英语]{s}**
+* **[轻松场景英语 | 佰章 | Douyin](https://v.douyin.com/6h1G6rk_EUQ/)**
   - [关于家庭|每日英语](https://v.douyin.com/MpGNreYwAQg/)
 
 ---
-**[英文分享]{p}**
+**[英文分享]{s}**
 * **[英文分享 | 一百五十章 | Douyin](https://v.douyin.com/7-G0O3pffJE/)**
   - [生活会眷孤勇者，也会压倒犹豫不决的人。](https://v.douyin.com/kwfk-79Ern4/)
 
 ---
-**[英文学习]{p}**
+**[英文学习]{s}**
 * **[英文学习 | 贰佰章 | Douyin](https://v.douyin.com/vBJ3ikPtYcw/)**
   - [每天进步一点](https://v.douyin.com/spLFlpZjC2o/)
 
 ---
-**[周六English]{p}**
+**[周六English]{s}**
 * **[周六English | 一百五十章 | Douyin](https://v.douyin.com/-t1NofrWDHU/)**
   - [美国母亲节的历史](https://v.douyin.com/8oQWIVf230o/)
 
 ---
-**[松鼠联盟]{p}**
-* **[松鼠联盟 | 英文绘本原创作者 | 愿每个故事都是跨越时空的握手 | 百章 | Douyin](https://v.douyin.com/DJJPyBRIkvs/)**
+**[松鼠联盟]{s}**
+* **[松鼠联盟 | 英文绘本原创作者 | 愿每个故事都是跨越时空的握手 | 佰章 | Douyin](https://v.douyin.com/DJJPyBRIkvs/)**
   - [书和玫瑰 每天五分钟英语绘本 原创英语绘本动画 英语磨耳朵 | 看动画学英语  | 英语绘本  | 英语没那么难](https://v.douyin.com/HXRwmvhjQ4E/)
   - [卖火柴的小女孩 每天五分钟英语绘本 原创英语绘本动画 英语磨耳朵 | 看动画学英语  | 英语绘本](https://v.douyin.com/1ucbgFGNCfE/)
 
 ---
-**[Daily Read]{p}**
-* **[Daily Read | 日读 | 百章 | 付费 | Douyin](https://v.douyin.com/eRqySSmpQ-U/)**
+**[Daily Read]{s}**
+* **[Daily Read | 日读 | 佰章 | 付费 | Douyin](https://v.douyin.com/eRqySSmpQ-U/)**
   - [精品英语磨耳朵：想英语流利？每天和它对话5分钟 高清音质 & 精品内容 & 双语字幕，高效激活英语潜能，沉浸式强化英语听力 | 英语 | 英语学习 | 英语听力 | 英语口语 | 英语磨耳朵](https://v.douyin.com/2cJcqd95DjU/)
   - [精品英语磨耳朵：5个简单测试，精准定位你的英语水平 高清音质 & 精品内容 & 双语字幕，高效激活英语潜能，沉浸式强化英语听力 | 英语 | 英语听力 | 英语口语 | 英语学习 | 英语磨耳朵](https://v.douyin.com/c_EtIkbNixE/)
 
 ---
-**[DL 英语听力]{p}**
+**[DL 英语听力]{s}**
 * **[DL 英语听力 | Daily English Listening 坚持100天 | Douyin | 十余章 | Douyin](https://v.douyin.com/3Msadks-DXo/)**
   - [第7集 Englishpod 电脑中病毒了 坚持100天，英语听力，突飞猛进 适合初学者英语实用听力素材 | 每日学习打卡 | 英语听力 | 日常英语 | 每日英语 | 英语没那么难](https://v.douyin.com/8yOp7ChuHyc/)
 
 ---
-**[Simon英语原著阅读]{p}**
+**[Simon英语原著阅读]{s}**
 * **[Simon英语原著阅读 | 每本书都有整理全书单词及短语，橱窗购书附赠 | 半百 | Douyin](https://v.douyin.com/tn3aP_8WEWs/)**
   - [你所需要学习的点都在书里。评论区告诉我你最喜欢的书，我们一起来读 | 学英语 | 英语学习方法 | 英语阅读 | 让阅读成为一种习惯 | 英语](https://v.douyin.com/k7sJvR2oj4U/)
   - [怎样练好英语口语 英语口语到底该怎么去练？小子不才，学习十余载，愿与君共享，与君共勉！英语口语练习 | 英语口语 | 流利英语 | 纯正英语 | 让阅读成为一种习惯](https://v.douyin.com/P_mjGHn_U2U/)
 
 ---
-**[快听听力]{p}**
+**[快听听力]{s}**
 * **[快听听力 | 贰佰章 | Douyin](https://v.douyin.com/06UXFkAWso0/)**
   - [考试神器](https://v.douyin.com/wHfY52mXcJU/)
 
 ---
-**[开源雅思]{p}**
+**[开源雅思]{s}**
 * **[开源雅思](https://www.ieltsday.com/)**
   - [雅思词汇真经.pdf](https://drive.google.com/drive/folders/1TzLOdRB6AnEylq8nTxUp1r6lNTeQ3fhb)
 
 ---
-**[FreeMdict Foru]{p}**
+**[FreeMdict Foru]{s}**
 * **[FreeMdict Foru - 自由 无门槛 免费](https://forum.freemdict.com/t/topic/9657)**
 
 ---
-**[FreeMdict Forum]{p}**
+**[FreeMdict Forum]{s}**
 * **[FreeMdict Forum](https://forum.freemdict.com/)**
   - [牛津高阶、韦氏高阶和剑桥在线完美版](https://forum.freemdict.com/t/topic/25795/1)
   - [downloads.freemdict](https://downloads.freemdict.com/Recommend/)
   - [英语学习资源导航](https://en.knowledgefxg.com/)
 
 ---
-**[Felix英语 | Ariannita]{p}**
+**[Felix英语 | Ariannita]{s}**
 * **[Felix英语 | 仟章 | Douyin](https://v.douyin.com/LuaEhzr_HZc/)**
   - **[Youtuber: Ariannita]**
 
-**[Ariannita la Gringa]{p}**
+**[Ariannita la Gringa]{s}**
 * **[Ariannita la Gringa | 202万  | Youtube](https://www.youtube.com/@ariannitalagringa)**
   - [Religious Vocabulary in English](https://www.youtube.com/watch?v=Ae8odmRJNu0)
   - [購物中心英語詞彙](https://www.youtube.com/watch?v=VFe7Ap1kfk0)
   - [Visiting an International Market](https://www.youtube.com/watch?v=3VP8OZyr87A)
 
 ---
-**[朱梓橦]{p}**
+**[朱梓橦]{s}**
 * **[朱梓橦 | 凤凰卫视双语主持人、媒体人、导演、律师 | 分享自律健康生活、语言艺术、法律小常识 | 仟章 | Douyin](https://v.douyin.com/nz8G2JiTgHI/)**
   - [主持凤凰卫视《风云对话》，专访芬兰驻华大使孟蓝](https://v.douyin.com/4xiRS0bhysM/)
   - [梦想本不会发光，发光的是追梦的你](https://v.douyin.com/AffVAd2qCpE/)
@@ -723,26 +700,26 @@
   - [把手机调成"灰度模式"，眼睛会感谢你](https://v.douyin.com/JCHuD2REfe8/)
 
 ---
-**[英语学习打卡{p}**
+**[英语学习打卡{s}**
 * **[英语学习打卡 | 贰佰章 | Douyin](https://v.douyin.com/cYhcSTZIvYs/)**
   - [每天跟我学涨知识井英语](https://v.douyin.com/PhNArQe-h2o/)
 
 ---
-**[薛麦Max]{p}**
-* **[薛麦Max | 百章 | Douyin](https://v.douyin.com/B17fqLy_u_0/)**
+**[薛麦Max]{s}**
+* **[薛麦Max | 佰章 | Douyin](https://v.douyin.com/B17fqLy_u_0/)**
 
 ---
 **[钱继東]{s}**
-* **[钱继東 | 百章 | Douyin](https://v.douyin.com/l2iXNfLhvdg/)**
+* **[钱继東 | 佰章 | Douyin](https://v.douyin.com/l2iXNfLhvdg/)**
 
 ---
-**[Steve Kaufmann]{p}**
+**[Steve Kaufmann]{s}**
 * **[Steve Kaufmann | 五十章 | Douyin](https://v.douyin.com/TxLEBUqeOUw/)**
   - [跨过心理障碍](https://v.douyin.com/MBMVC1WAaBI/)
   - [学语言害怕开口？这招帮你轻松跨过心理障碍 很多人把说错一句话看得太严重，结果越想避免错误，心理负担就越重。反而，那些敢于多听、多读、多试的学习者，更快突破了心理障碍。 这也印证了心理语言学里的一个理论： 📖 Affective Filter Hypothesis（情感过滤假说） —— 当我们焦虑、紧张时，大脑对语言的吸收效率会下降；而在放松、愉快的状态下，我们更容易习得语言。]{lb}
 
 ---
-**[TED 视频精选]{p}**
+**[TED 视频精选]{s}**
 * **[TED 视频精选 | 仟章 | Douyin](https://v.douyin.com/ww6tnRMHqKM/)**
   - [6个科学学习法](https://v.douyin.com/fVrslOuU-lQ/)
   - 情绪记忆法（越骂记得越牢）
@@ -753,12 +730,12 @@
   - 3遍循环记忆（永久刻进大脑）
 
 ---
-**[TED精选演讲]{p}**
-* **[TED精选演讲 | 五百章 | Douyin](https://v.douyin.com/QNPfTBHhKhU/)**
+**[TED精选演讲]{s}**
+* **[TED精选演讲 | 伍佰章 | Douyin](https://v.douyin.com/QNPfTBHhKhU/)**
 
 ---
-**[TED今日演讲]{p}**
-* **[TED今日演讲 | 每日更新全球演讲，学习英语，聆听思想 | 百章 | Douyin](https://v.douyin.com/TTu5BG_zzbE/)**
+**[TED今日演讲]{s}**
+* **[TED今日演讲 | 每日更新全球演讲，学习英语，聆听思想 | 佰章 | Douyin](https://v.douyin.com/TTu5BG_zzbE/)**
   - **[泰勒纽约大学演讲：现在开始你要靠自己了](https://v.douyin.com/o0jHjUE0uLc/)**
   - **[奥巴马献给高中毕业生的演讲](https://v.douyin.com/BiX8jUQobFI/)**
   - **[怎样不把所有事都往心里去](https://v.douyin.com/JcHPXb5nWkQ/)**
@@ -810,7 +787,7 @@
     - [雅思口语11月Part2新题——重要的河流/湖泊 | 039](https://v.douyin.com/-yrTCGJ8KKY/)
 
 ---
-**[夏冰雹频道]{p}**
+**[夏冰雹频道]{s}**
 * **[夏冰雹频道 | 英语教育博主 专注英文教学五年 听力口语阅读理解好评如潮 | 书籍: 绽放作者 | 激发年轻人挖掘热爱与潜能, 活出想要的人生 | 仟章 | Douyin](https://v.douyin.com/suT9hTmBYss/)**
     - [15年的好习惯](https://v.douyin.com/6Y8P2kxOQEU/)
     - [30岁活成18岁的状态？我坚持了15年的好习惯，让我精力充沛 从青春期熬夜发胖的 "死肥宅" 到彻底改变：15 岁那年我靠调整生活习惯瘦了 35 斤，之后 15 年始终坚持不熬夜、每天运动、拒绝超加工食品，现在 30 岁仍保持着 15 岁般的高能量状态。这些习惯不仅让我精力充沛，更让学业事业一路稳步提升。 视频里会拆解我的规律睡眠技巧、随时随地能做的运动方案、简单易执行的饮食原则，以及如何利用每天黄金 4 小时放大成长效率。只要你跟着做就能养出持久高能量，越活越顺]{lb}
@@ -880,7 +857,7 @@
     - [在印尼救助濒死的海龟，重新思考人与自然的关系 | 006](https://v.douyin.com/54RXe-SD97w/)
 
 ---
-**[美国小学Sunny老师]{p}**
+**[美国小学Sunny老师]{s}**
 * **[美国小学Sunny老师 | 口语星球创始人 | 英语原版娃家长必读 | 曾任教与美国蓝丝带公立小学 | 仟章 | Douyin](https://v.douyin.com/tUM9U3-NVZ0/)**
 
   ---
@@ -914,7 +891,7 @@
     - [国庆节带美国朋友看中国🇨🇳她的一句话让我泪目 最让外国人惊叹的已经不仅仅是中国的高科技和美食了，而是 | 010](https://v.douyin.com/eqtaUmIoJCM/)
 
 ---
-**[橙爸情绪超稳定]{p}**
+**[橙爸情绪超稳定]{s}**
 * **[橙爸情绪超稳定 | 贰佰章 | Douyin](https://v.douyin.com/V4fGE6K1UnM/)**
   - [布鲁伊 |  动画](https://v.douyin.com/sm5w17VCXnk/)
 
@@ -924,19 +901,19 @@
     - [小鸡彩虹 | 动画 | 011](https://v.douyin.com/UuQBXhphQjs/)
 
 ---
-**[ABC在路上- 突破英语]{p}**
-* **[ABC在路上- 突破英语 | 每个人都可以达到英语听力自由，分级大量听 | 二仟章 | Douyin](https://v.douyin.com/lBdotnqjVYw/)**
+**[ABC在路上- 突破英语]{s}**
+* **[ABC在路上- 突破英语 | 每个人都可以达到英语听力自由，分级大量听 | 贰仟章 | Douyin](https://v.douyin.com/lBdotnqjVYw/)**
   - [3个月突破英语](https://v.douyin.com/iIKcKoIhvKg/)
   - [HOW TO DEAL WITH DISRESPECTFUL PEOPLE](https://v.douyin.com/9bGOgE1-3rk/)
   - [How To Deal With a Narcissist](https://v.douyin.com/I0fqeWtg-zI/)
 
 ---
-**[北美外教一对一口语]{p}**
+**[北美外教一对一口语]{s}**
 * **[北美外教一对一口语 | 仟章 | Douyin](https://v.douyin.com/5gy921EoPv0/)**
 
 ---
-**[来点思考]{p}**
-* **[来点思考 | Dan Koe | 三百章 | Douyin](https://v.douyin.com/OkNpJEuLTEg/)**
+**[来点思考]{s}**
+* **[来点思考 | Dan Koe | 叁佰章 | Douyin](https://v.douyin.com/OkNpJEuLTEg/)**
   - [你还在慢慢学吗？用AI加速学习，10倍提高效率 | AI加速学习 | Min: 27:56](https://v.douyin.com/dJUjAceOkEg/)
   - [两周就能学会任何技能，为什么你这么慢？ | Min: 27:56](https://v.douyin.com/uYLph2ZzDRA/)
   - [32分钟教你主宰20多岁：人生逆袭的8大关键技能 中英文稿+视频总结稿+思维导图等知识库 | Min:32:05](https://v.douyin.com/mea40459-vo/)
@@ -944,8 +921,8 @@
   - [百万收入技能组合：赚钱必备的高价值技能——Dan Koe  | Min: 35:04](https://v.douyin.com/ldx-1Rz4jig/)
 
 ---
-**[dankoe]{p}**
-* **[dankoe | 大家好,让我们一起6个月改变人生 | Read my book, and you'll know the way. Become a member, and you'll be the way. Free,and you'll never. Choose. | 百章 | Douyin](https://v.douyin.com/tN4bvreV5vE/)**
+**[dankoe]{s}**
+* **[dankoe | 大家好,让我们一起6个月改变人生 | Read my book, and you'll know the way. Become a member, and you'll be the way. Free,and you'll never. Choose. | 佰章 | Douyin](https://v.douyin.com/tN4bvreV5vE/)**
   - [How To Make Progress 10X Faster In Life (Full Guide) | Min: 35:04](https://v.douyin.com/XyQq7MkQ4hI/)
   - [How I'd build a one-person business (if I started over in 2026) | Min: 31:02](https://v.douyin.com/nOUHvgiqFnU/)
   - [How to fix your entire life in 1 day](https://v.douyin.com/01ZnvXSZQdo/)
@@ -970,27 +947,27 @@
       - 《雅思口语题库》：重要性无需多言，题库中的所有题目及对应答案，至少需完整练习两遍。 . 此外，所有推荐书籍均已整理完毕，可导入手机或 iPad 中随时学习。实际上，雅思备考只要摸准学习节奏，过程就会思路清晰、难度降低。靠谱的备考方法从无捷径可言，都是往届考生总结的实用经验，但大家也能依据自身基础灵活调整。
 
 ---
-**[LingQInChina]{p}**
-* **[LingQInChina | 欢迎大家关注LingQ语言学习平台 | 百章 | Douyin](https://v.douyin.com/jWFu-jYRcm0/)**
+**[LingQInChina]{s}**
+* **[LingQInChina | 欢迎大家关注LingQ语言学习平台 | 佰章 | Douyin](https://v.douyin.com/jWFu-jYRcm0/)**
   - [Steve Kaufmann：欢迎中国朋友加入我的语言世界](https://v.douyin.com/306jXkMHjZM/)
   - **[LingQ](https://www.lingq.com/en/)**
   - [我没有天赋，我只有好奇心 我不是语言学家，也不是专业研究员，我只是一个对世界充满好奇的人。 而这，就是我能坚持学 20 种语言的唯一动力，也是 Steve Kaufmann（70 多岁还在学语言）的核心理念： 语言学习不是任务，不是责任，而是一种探索世界的方式 | Min: 07:07](https://v.douyin.com/6si0JmSE2wI/)
   - [语言学习到底需要做什么 语言不是靠背，是靠大量输入 + 自然吸收 | Min: 05:07](https://v.douyin.com/pNCcNTRFawc/)
 
 ---
-**[Linda老师英文故事]{p}**
-* **[Linda老师英文故事 | 知名IB国际学校一线老师 | 创动画片分级教学体系 | 英语启蒙 | 美式教育 | 同步IB国际学校课堂 | 三百章 | Douyin](https://v.douyin.com/1kltKx3OtS8/)**
+**[Linda老师英文故事]{s}**
+* **[Linda老师英文故事 | 知名IB国际学校一线老师 | 创动画片分级教学体系 | 英语启蒙 | 美式教育 | 同步IB国际学校课堂 | 叁佰章 | Douyin](https://v.douyin.com/1kltKx3OtS8/)**
   - [每天5分钟！用故事打造娃的"英语耳朵"，听说读能力全提升 | 英语启蒙](https://v.douyin.com/Dc6oAsuCwEg/)
 
 ---
-**[木木英语]{p}**
+**[木木英语]{s}**
 * **[木木英语 | 📚英语爱好者 🧸努力学习英语中 ❤️好好吃饭💛好好睡觉 | 好好生活 | 贰佰章 | Douyin](https://v.douyin.com/QZzJk4kA2NE/)**
   - **[英语磨耳朵：如何寻找人生方向并明确自己的追求](https://v.douyin.com/PkE0mrjAIhc/)**
   - [英语磨耳朵：春节中国最重要的传统节日](https://v.douyin.com/bdWxc9528QA/)
   - [中国茶文化](https://v.douyin.com/puToofDaqWw/)
 
 ---
-**[久别辞]{p}**
+**[久别辞]{s}**
 * **[久别辞 | 世界上任何书籍都不能带给你好运 但是它能让你悄悄成为自己 读过同一本书，就是我们最好的相逢。 | 贰佰章 | Douyin](https://v.douyin.com/-M5R0fs46Mo/)**
   - [5%改变 | 好书推荐| 成长必读| 书籍推荐|好书分享](https://v.douyin.com/UgBhNa-5yCk/)
 
@@ -1007,8 +984,8 @@
   - [今天分享的是杨绛传，不要活得太明白看淡一切， 做一个快乐的中年少女，中年是年龄，少女是心态。当我们看淡了所有的人和事，你就会明白这样一个道理。惜我者我惜之，嫌我者我弃之，懂我者，我惜之，爱我者我必爱之，生活是自己的，千万别为难自己，有什么样的能力，就过什么样的生活，尽力而为量力而行。做个温暖的人，有自己的喜好，有自己的原则，有自己的信仰。用顺其自然的态度过随遇而安的生活。余生站在属于自己的高度，看该看的风景。记住一个女人最好的状态，莫过于眼里写满了故事，脸上却不见风霜，不羡慕谁不嘲笑谁，也不依赖谁，只是悄悄的努力吞下委屈，喂大格局，活成自己喜欢的样子，成为自己的光]{lb}
 
 ---
-**[山雨书苑]{p}**
-* **[山雨书苑 | AI-video |  LYwh阳光下没有新鲜事， 每一个你困惑的问题， 都能在书中找到答案 | 三百章 | Douyin](https://v.douyin.com/YpcJu_MHGuI/)**
+**[山雨书苑]{s}**
+* **[山雨书苑 | AI-video |  LYwh阳光下没有新鲜事， 每一个你困惑的问题， 都能在书中找到答案 | 叁佰章 | Douyin](https://v.douyin.com/YpcJu_MHGuI/)**
   - [居里夫人 | 女性科学家 | 诺贝尔奖 | 辐射之母 | 一战英雄](https://v.douyin.com/kG0rG3dkMVc/)
   - [她发现的镭照亮了人类医学之路，也以辐射一寸寸焚烧着自己的生命。她是玛丽·居里——一位被教科书记载为"科学圣人"，却曾被骂为"波兰荡妇"、险被驱逐的受难者。 在停尸房改造的棚屋里熬煮4吨矿渣，用双手从酸雾与放射性尘埃中提炼出0.1克镭。丈夫车祸身亡后，她独自抚养女儿、成为法国首位女教授。 一纸与学生的情书却让她被举国唾骂，暴徒砸碎她家的窗户，诺贝尔委员会甚至劝她"别来领奖"。 然而一战爆发，这个被辱骂的女人却将私家车改成X光车，带着女儿驶入战壕，跪在血污中为士兵拍片，拯救了上百万生命。 她放弃镭的专利，说："它属于全人类。" 66岁，她死于长期辐射导致的骨髓衰竭，至今遗骸仍具放射性。 世界以痛吻她，她报之以歌——用一具千年后仍会"发光"的躯体，为人类换取了光明的未来。]{lb}
 
@@ -1048,7 +1025,7 @@
 
 ---
 **[晨菲chenfei]{e}**
-* **[晨菲chenfei | 凡是发生皆有利于我。 It's okay to make a mistake but don't make it twice. | 百章 | Douyin](https://v.douyin.com/8Dhbmktl-7g/)**
+* **[晨菲chenfei | 凡是发生皆有利于我。 It's okay to make a mistake but don't make it twice. | 佰章 | Douyin](https://v.douyin.com/8Dhbmktl-7g/)**
   - [moishine老师说真的很好吃 | 留学 | 悉尼大学](https://v.douyin.com/U2INdfwojUo/)
   - [外国人用英文吵架](https://v.douyin.com/DhhaaKhGd4M/)
   - [外国同学用中文吵架belike](https://v.douyin.com/raYtftsMbCU/)
@@ -1056,7 +1033,7 @@
 
 ---
 **[杰瑞姐姐]{e}**
-* **[杰瑞姐姐 | 如果所有人都理解你，那你得普通成什么样 | 五百章 | Douyin](https://v.douyin.com/O36gRkr4zi4/)**
+* **[杰瑞姐姐 | 如果所有人都理解你，那你得普通成什么样 | 伍佰章 | Douyin](https://v.douyin.com/O36gRkr4zi4/)**
   - [各种量词英语表达](https://v.douyin.com/sXwQMmvcr_c/)
   - [和跟着蛙蛙学英语-认各国国旗](https://v.douyin.com/QwFPgBWFxrk/)
   - [和跟着蛙蛙学英语 一起 | 合拍 人心中的成见是一座大山](https://v.douyin.com/yUr2ExM3DeM/)
@@ -1064,13 +1041,13 @@
   - [明日复明日，明日何其多 | 滚动太快了，哈哈](https://v.douyin.com/YBAo2O3dY6w/)
 
 ---
-* **[听语英语研习社 | 听力 | 嗨，我是星晴 🌷【听语英语研习社】知识星球主理人 | 多年英语翻译经验，分享点滴英语知识，伴你成长 | 五百章 | Douyin](https://v.douyin.com/paNb0F2Vl0U/)**
+* **[听语英语研习社 | 听力 | 嗨，我是星晴 🌷【听语英语研习社】知识星球主理人 | 多年英语翻译经验，分享点滴英语知识，伴你成长 | 伍佰章 | Douyin](https://v.douyin.com/paNb0F2Vl0U/)**
   - [Important Terms and Ideas for Describing Artificial Intelligence](https://v.douyin.com/xGszsdPynX8/)
   - [Five Things to Know about Notre Dame Cathedral](https://v.douyin.com/aEQBD38i-fk/)
   - [冰山对南大西洋企鹅等动物产生的影响](https://v.douyin.com/gtDPXriWtHo/)
 
 ---
-* **[一叶手记 | 手写生活缝隙里的光 - 记录温暖，也治愈慌张。日子有烟火，笔下有远方。问绕前行，步履不停。百章 | Douyin](https://v.douyin.com/NjsN49u1frA/)**
+* **[一叶手记 | 手写生活缝隙里的光 - 记录温暖，也治愈慌张。日子有烟火，笔下有远方。问绕前行，步履不停。佰章 | Douyin](https://v.douyin.com/NjsN49u1frA/)**
   - [一切都是最好的安排，加油！| 人生感悟](https://v.douyin.com/3WwtO15sgTM/)
   - [只要我们持之以恒，我们追求的东西都会一一到来，二月，加油！ | **持之以恒**](https://v.douyin.com/I1H3DZH04sg/)
   - [千里之行，始于足下](https://v.douyin.com/lAGKKCuI15E/)
@@ -1085,7 +1062,7 @@
   - [神奇的动物 40](https://v.douyin.com/ftFa61pV-6c/)
 
 ---
-* **[姜姜的英语书屋 | 电子书籍 | 4K电子书籍阅读 |  天文学科普 | 科技改变生活 | 艺术科普 | 古代古代历史 | 商业启蒙 | 金融如何运转 | 五百章 | Douyin](https://v.douyin.com/ZyctINMF2NQ/)**
+* **[姜姜的英语书屋 | 电子书籍 | 4K电子书籍阅读 |  天文学科普 | 科技改变生活 | 艺术科普 | 古代古代历史 | 商业启蒙 | 金融如何运转 | 伍佰章 | Douyin](https://v.douyin.com/ZyctINMF2NQ/)**
   - [揭秘发电站](https://v.douyin.com/vLXDtN5i648/)
 
 ---
@@ -1113,7 +1090,7 @@
     - [拥抱自己的不完美，不要去羡慕别人的完美 | 084](https://v.douyin.com/vKoo_ErlmZ8/)
 
 ---
-* **[是萬萬啊 | 我在过我的第二个🎧18岁 13年资深电影美术.疗愈能量艺术创造者 | 分享美好 | 活成黑夜里的微光 | 每日三事: 修行, 感恩, 知足 | 百章 | Douyin](https://v.douyin.com/DisZuVgx3vY/)**
+* **[是萬萬啊 | 我在过我的第二个🎧18岁 13年资深电影美术.疗愈能量艺术创造者 | 分享美好 | 活成黑夜里的微光 | 每日三事: 修行, 感恩, 知足 | 佰章 | Douyin](https://v.douyin.com/DisZuVgx3vY/)**
   - [重塑人生：真正厉害的人，都在重复做这两件事 | 人生建议](https://v.douyin.com/5izqKD9ci-Q/)
   - [跳出受害者叙事：不要困在情绪里](https://v.douyin.com/NO0c2fIdW2I/)
   - [一个人变强最快的方法：焦虑觉醒 这个世界上所有，真正的行动力高手，不是有能耐在同一时间做很多事的人，而是会想办法避免同时做很多事的人](https://v.douyin.com/YimG1_vpax0/)
@@ -1147,11 +1124,11 @@
   - [雪花轻吻山巅，咖啡暖手 炉火旁，冬日的仙境悄然绽放 踏雪觅果，阳光洒落心间 这十一月的清晨，藏着治愈的温柔](https://v.douyin.com/PokajBVenxU/)
 
 ---
-* **[大脚柚子英语学习日记 | 一起学习 | 一起进步 | 一起成长 | 百章 | Douyin](https://v.douyin.com/DPQLH9FbHKI/)**
+* **[大脚柚子英语学习日记 | 一起学习 | 一起进步 | 一起成长 | 佰章 | Douyin](https://v.douyin.com/DPQLH9FbHKI/)**
   - [我真的很想学会 如何把那件事从脑子里释放出来，并且只在坐下来准备高效工作的时候才去想它。](https://v.douyin.com/6O4KGSmRwVg/)
 
 ---
-* **[41_ Syee | 一个时而可爱，时而搞笑的女孩纸啦 | 百章 | Douyin](https://v.douyin.com/nWAI1_GmGlw/)**
+* **[41_ Syee | 一个时而可爱，时而搞笑的女孩纸啦 | 佰章 | Douyin](https://v.douyin.com/nWAI1_GmGlw/)**
   - [一个问题：🍎自带的App免费又好用，为什么大家都放着吃灰](https://v.douyin.com/YIamuiyQpoc/)
   - [故事的一开始，便早已是伤痕累累…](https://v.douyin.com/ZgDSSlIglR4/)
   - [为啥呀 这小说比☠️品还上瘾](https://v.douyin.com/JQWU6TuCPLg/)
@@ -1160,7 +1137,7 @@
 * **[EnglishBooksSummaries](https://www.youtube.com/@EnglishBooksSummaries/videos)**
 
 ---
-* **[immersive 英语 | 英语没有捷径，无他，唯手熟尔～～ | 五百章 | Douyin](https://v.douyin.com/BJbdmHJyVBE/)**
+* **[immersive 英语 | 英语没有捷径，无他，唯手熟尔～～ | 伍佰章 | Douyin](https://v.douyin.com/BJbdmHJyVBE/)**
   - [今日单词：# persist；风雨无阻persist学英语](https://v.douyin.com/dT4VjUdgYn4/)
 
 ---
@@ -1168,12 +1145,12 @@
 * **[学习啦在线学习网 | 免费的技能、特长、知识学习网站_学习.励志.成长!](https://www.xuexila.com/)**
 
 ---
-* **[福临 | 谁是谁的谁 | 三百章 | Douyin](https://v.douyin.com/uZL6LRyNIA4/)**
+* **[福临 | 谁是谁的谁 | 叁佰章 | Douyin](https://v.douyin.com/uZL6LRyNIA4/)**
   - [英语每天一分钟](https://v.douyin.com/rrLGNXEO7fo/)
   - [每日英语一读](https://v.douyin.com/jxzGPdosCkg/)
 
 ---
-* **[蜜糖CoCo | 85后宝妈，关注亲子共同成长 | 三百章 | Douyin](https://v.douyin.com/i0UspbotyBs/)**
+* **[蜜糖CoCo | 85后宝妈，关注亲子共同成长 | 叁佰章 | Douyin](https://v.douyin.com/i0UspbotyBs/)**
   - [俱乐部](https://julebu.co)
   - [每日高频英语单词，轻松搞定小学英语 轻松搞定小学英语，每日学习背诵英语单词。](https://v.douyin.com/2Fq1bWOWSwY/)
   - [每日高频英语单词 | 月份](https://v.douyin.com/akE6MQmtxho/)
@@ -1234,7 +1211,7 @@
   - [英语阅读](https://v.douyin.com/fRQBkoVfhkE/)
 
 ---
-* **[英语启蒙UXA | 五百章 | Douyin](https://v.douyin.com/lWxrQf40OU8/)**
+* **[英语启蒙UXA | 伍佰章 | Douyin](https://v.douyin.com/lWxrQf40OU8/)**
   - **学生**
     * **momo英语启蒙**
     * **KK英语动画屋**
@@ -1259,7 +1236,7 @@
 
   - [颜色英文儿歌横屏版  | 英语启蒙UXA-横版可电视投屏的尺寸来了 | 星星启蒙英语优秀学生作业](https://v.douyin.com/tpT3DjwfHt4/)
 
-* **[星星启蒙英语 | 百章 | Douyin](https://v.douyin.com/Dr1xpKbfij0/)**
+* **[星星启蒙英语 | 佰章 | Douyin](https://v.douyin.com/Dr1xpKbfij0/)**
 
 ---
 * **[漫子今天学废了嘛 | 00后Tour Guide 一枚(中英) | 旅游 | 养成 | 英语 | 自学share | 哑巴英语重度患者，突破英语口语中ing | 山高路远 看世界 也找自己 | 五十章 | Douyin](https://v.douyin.com/tlIOW4Xs86Y/)**
@@ -1282,7 +1259,7 @@
   - **[Learn English with This Vlog 推荐几本让你变有钱的书籍；坚持可理解性输入听英语磨耳朵，量变引起质变](https://v.douyin.com/lirrEoSJcfk/)**
 
 ---
-* **[TED 演讲 | 每日更新英语演讲视频，畅学英语，聆听哲学 | 逐渐偏离轨道 | 百章 | 抖音](https://v.douyin.com/5cdjEoS3jxQ/)**
+* **[TED 演讲 | 每日更新英语演讲视频，畅学英语，聆听哲学 | 逐渐偏离轨道 | 佰章 | 抖音](https://v.douyin.com/5cdjEoS3jxQ/)**
   - **[马云在莫斯科大学的全英文演讲完整版](https://v.douyin.com/RsFseqixvMk/)**
   - **[扎克伯格人生mvp结算画面，在哈佛大学毕业典礼的激情演讲，曾经中途退学得少年如今成为毕业典礼讲师。](https://v.douyin.com/vJpIkTa83B8/)**
   - **[马云莫斯科大学英文演讲](https://v.douyin.com/edLf0AjLe50/)**
@@ -1291,7 +1268,7 @@
   * **[韩国国父李承晚 被称为半岛的罪人，死后被韩国民众拒绝归国，始终在民调中位列最不受欢迎的总统之一 | 李承晚](https://v.douyin.com/ZdNSoGB1Tgo/)**
 
 ---
-* **[每天半小时英语跟读练习 | You want to learn English in an easy and interesting way? I use simple stories to help you learn new vocabulay and improve you listening skills. you'll learn english while having fun! Subscribe to start your learning journey. | 百章 | Douyin](https://v.douyin.com/4MX9E6sqlws/)**
+* **[每天半小时英语跟读练习 | You want to learn English in an easy and interesting way? I use simple stories to help you learn new vocabulay and improve you listening skills. you'll learn english while having fun! Subscribe to start your learning journey. | 佰章 | Douyin](https://v.douyin.com/4MX9E6sqlws/)**
   - **[查看抖音 | AI笔记- 英语播客13th - 50 useful phases](https://v.douyin.com/3ZokdAudJz0/)**
   - **[This is how I started speaking](https://v.douyin.com/ntFnGnDBU6g/)**
   - **[英语播客 10.1th ](https://v.douyin.com/bY0Nk9_HqZU/)**
@@ -1300,7 +1277,7 @@
   - **[英语播客 8th](https://v.douyin.com/qZpmVDWI8co/)**
 
 ---
-* **[欢快葫芦丝 | 没更新的日子都在微博上 | Chin Town | Hoolucy | ig: Hoolusi | 百章 | Douyin](https://v.douyin.com/xoH42qn_ptw/)**
+* **[欢快葫芦丝 | 没更新的日子都在微博上 | Chin Town | Hoolucy | ig: Hoolusi | 佰章 | Douyin](https://v.douyin.com/xoH42qn_ptw/)**
   - [我总是装作钝感力很强的样子 但其实哪个伤害我的话和事我都记得很清楚](https://v.douyin.com/qMj-d2UQ3e8/)
   - **[如何阅读外刊｜适用雅思托福考研四六级](https://v.douyin.com/XpIhVLK0SiI/)**
   - **[1天背1000个单词](https://v.douyin.com/e34w7XBZLsw/)**
@@ -1309,7 +1286,7 @@
   - **[如何通过美剧练口语- 以怪奇物语第五季第一集为例](https://v.douyin.com/1XDwOsnvsCU/)**
 
 ---
-* **[imleafsun | Welcome to my English Corner | 雅思8.0没出过国 | 学英语秘诀 | 英文VLOG | 百章 | Douyin](https://v.douyin.com/pit85miP5xg/)**
+* **[imleafsun | Welcome to my English Corner | 雅思8.0没出过国 | 学英语秘诀 | 英文VLOG | 佰章 | Douyin](https://v.douyin.com/pit85miP5xg/)**
   - [享受孤独🪐是自我提升的必要条件](https://v.douyin.com/UGcPX8EKgLk/)
   - [轻松学地道口语，看这3个博主就够啦](https://v.douyin.com/Ib-qlTyWzTI/)
   - [11绩点第一英专卷王，是怎么练阅读和听力的](https://v.douyin.com/VZVyl6_hmKc/)
@@ -1359,7 +1336,7 @@
   - [what is wasted time](https://v.douyin.com/SMyH1iygFnY/)
 
 ---
-* **[老李撩英语 | 前新东方教师 | 公立学校英语教师 | 英语短剧 | 五百章 | Douyin](https://v.douyin.com/p4pyAnZgIs4/)**
+* **[老李撩英语 | 前新东方教师 | 公立学校英语教师 | 英语短剧 | 伍佰章 | Douyin](https://v.douyin.com/p4pyAnZgIs4/)**
   - [英语短剧 | shortdrama | micro-drama | 丈夫空中"表演",落地如何受到惩罚？Min: 06:26](https://v.douyin.com/sIghTyvn9PY/)
 
 ---
@@ -1376,7 +1353,7 @@
 ---
 ### 0005. English 绘本
 **[松鼠联盟]{s}**
-* **[松鼠联盟 | 英文绘本原创作者 | 愿每个故事都是跨越时空的握手 | 百章 | Douyin](https://v.douyin.com/DJJPyBRIkvs/)**
+* **[松鼠联盟 | 英文绘本原创作者 | 愿每个故事都是跨越时空的握手 | 佰章 | Douyin](https://v.douyin.com/DJJPyBRIkvs/)**
   - [书和玫瑰 每天五分钟英语绘本 原创英语绘本动画 英语磨耳朵 | 看动画学英语  | 英语绘本  | 英语没那么难](https://v.douyin.com/HXRwmvhjQ4E/)
   - [卖火柴的小女孩 每天五分钟英语绘本 原创英语绘本动画 英语磨耳朵 | 看动画学英语  | 英语绘本](https://v.douyin.com/1ucbgFGNCfE/)
   - [英语原创绘本，磨耳朵每天五分钟 | 英语启蒙  | 亲子英语  | 治愈动画  | 每日英语](https://v.douyin.com/lqk3hDAjbhI/)
@@ -1471,7 +1448,7 @@
 
 ---
 **[Emily英文绘本故事]{e}**
-* **[Emily英文绘本故事 | 北大本硕 | 15年 + 教育人 | 俩娃妈妈 | 把教育经验熬成原创英语绘本故事 | 用妈妈的视角, 讲孩子能听懂的英文内容, 每天5分钟磨耳朵,陪娃轻松爱上英语 | 百章 | Douyin](https://v.douyin.com/jkP_utJS_p8/)**
+* **[Emily英文绘本故事 | 北大本硕 | 15年 + 教育人 | 俩娃妈妈 | 把教育经验熬成原创英语绘本故事 | 用妈妈的视角, 讲孩子能听懂的英文内容, 每天5分钟磨耳朵,陪娃轻松爱上英语 | 佰章 | Douyin](https://v.douyin.com/jkP_utJS_p8/)**
   - [守株待兔英文版](https://v.douyin.com/o-1mfFfzW4M/)
   - **[狮子王](https://v.douyin.com/erRH2wGf7ss/)**
     * **[狮子王 | 1994](https://www.libvio.mov/play/167-1-1.html)**
@@ -1482,7 +1459,7 @@
 
 ---
 **[Socialtalk]{s}**
-* **[Socialtalk | 英语领域创作者，内容包含雅思口语，商务英语口语，日常生活口语. 英语词汇专栏 | 五百章 | Douyin](https://v.douyin.com/7OwkBb0SUBY/)**
+* **[Socialtalk | 英语领域创作者，内容包含雅思口语，商务英语口语，日常生活口语. 英语词汇专栏 | 伍佰章 | Douyin](https://v.douyin.com/7OwkBb0SUBY/)**
 
   ---
   **[001. 商务必备vs外贸英语]{g}**
@@ -1491,7 +1468,7 @@
 
 ---
 **[老李撩英语]{s}**
-* **[老李撩英语 | 前新东方教师 | 公立学校英语教师 | 英语短剧 | 五百章 | Douyin](https://v.douyin.com/p4pyAnZgIs4/)**
+* **[老李撩英语 | 前新东方教师 | 公立学校英语教师 | 英语短剧 | 伍佰章 | Douyin](https://v.douyin.com/p4pyAnZgIs4/)**
   - [英语短剧 | shortdrama | micro-drama | 丈夫空中"表演",落地如何受到惩罚？Min: 06:26](https://v.douyin.com/sIghTyvn9PY/)
 
 ---
@@ -1542,7 +1519,7 @@
   - [Knowledge is power](https://v.douyin.com/-Pd_6z_IXxM/)
 
 ---
-* **[贝拉剑桥英语伴学社 | 剑桥英语KET/PET伴学 | 原版教材Unlock | 美国地理Re | 牛津书虫系列陪读 | 原版畅销书Ted博客分享 | 百章 | Douyin](https://v.douyin.com/kNeRLuW06Hc/)**
+* **[贝拉剑桥英语伴学社 | 剑桥英语KET/PET伴学 | 原版教材Unlock | 美国地理Re | 牛津书虫系列陪读 | 原版畅销书Ted博客分享 | 佰章 | Douyin](https://v.douyin.com/kNeRLuW06Hc/)**
   - [My dear mum](https://v.douyin.com/6NPa7BrHQo0/)
   - [Communication is very important in our life](https://v.douyin.com/qk0Kw1x21Pw/)
   - [语言的力量 | 语言塑造能量的体现](https://v.douyin.com/Y4a_N1lATW4/)
@@ -1605,7 +1582,7 @@
 
 ---
 **[英语大剧场]{s}**
-* **[英语大剧场 | 掌握一种语言，就是掌握一种看世界的方式 | 三百章 | Douyin](https://v.douyin.com/Sto8yPpvKCM/)**
+* **[英语大剧场 | 掌握一种语言，就是掌握一种看世界的方式 | 叁佰章 | Douyin](https://v.douyin.com/Sto8yPpvKCM/)**
   - [8岁的孩子一夜之间成为亿万富翁 | 短剧 | 原声 | 英语 | 英语没那么难 | 每天学习一点点]()
   - [Conversation for You丨 本期是朋友引荐初次见面的英文对话跟练，温柔语速，跟着开口，轻松搞定社交英语，告别初见尴尬](https://v.douyin.com/gqsmTK0Jmng/)
   - [走进色彩斑斓的印度洒红节（Holi）丨分级听读 本期带你穿越印度千年的历史长河。我们从古老的吠陀传说出发，见证善良如何战胜邪恶，色彩如何打破社会的隔阂；再跟随全球化的脚步，看这个节日如何演变为连接世界的精神符号](https://v.douyin.com/dqQOWlZjMN4/)
@@ -1653,19 +1630,19 @@
     - [生活化英语,原来家里这些东西，英文是这么说 | 035](https://v.douyin.com/MJCFAbOKBAI/)
 
 ---
-**[Mr.D标准美语频道]{p}**
+**[Mr.D标准美语频道]{s}**
 * **[Mr.D标准美语频道 | 标准美式发音领航者，敢说，会说，说的标准！| 五十章 | Douyin](https://v.douyin.com/DDC6bqfvd70/)**
   - [用简单的英语描述一天的生活，帮你轻松学会用英文介绍自己的日常。 | **Youtuber: LISTENING PRATICE**](https://v.douyin.com/anyxrtbstk4/)
 
 ---
 ### 0008. 4K电子书籍
-**[姜姜的英语书屋]{p}**
-* **[姜姜的英语书屋 | 电子书籍 | 4K电子书籍阅读 |  天文学科普 | 科技改变生活 | 艺术科普 | 古代古代历史 | 商业启蒙 | 金融如何运转 | 五百章 | Douyin](https://v.douyin.com/ZyctINMF2NQ/)**
+**[姜姜的英语书屋]{s}**
+* **[姜姜的英语书屋 | 电子书籍 | 4K电子书籍阅读 |  天文学科普 | 科技改变生活 | 艺术科普 | 古代古代历史 | 商业启蒙 | 金融如何运转 | 伍佰章 | Douyin](https://v.douyin.com/ZyctINMF2NQ/)**
   - [揭秘发电站](https://v.douyin.com/vLXDtN5i648/)
 
 ---
 ### 0009. 英语纪录片
-**[BBC英语纪录频道]{p}**
+**[BBC英语纪录频道]{s}**
 * **[BBC英语纪录频道 | 4K纪录片 | 贰佰章 | Douyin](https://v.douyin.com/mot89bKXk8A/)**
   - [神奇的动物 第一篇 ADVENTURE 1 神奇的动物 第一篇](https://v.douyin.com/FbF_buesFZw/)
   - [神奇的动物 第二篇 RAISING A FAMILY 4](https://v.douyin.com/04FGqYPj8is/)
@@ -1676,7 +1653,7 @@
 ---
 ### 0010. 手记
 **[一叶手记]{s}**
-* **[一叶手记 | 手写生活缝隙里的光 - 记录温暖，也治愈慌张。日子有烟火，笔下有远方。问绕前行，步履不停。百章 | Douyin](https://v.douyin.com/NjsN49u1frA/)**
+* **[一叶手记 | 手写生活缝隙里的光 - 记录温暖，也治愈慌张。日子有烟火，笔下有远方。问绕前行，步履不停。佰章 | Douyin](https://v.douyin.com/NjsN49u1frA/)**
   - [一切都是最好的安排，加油！| 人生感悟](https://v.douyin.com/3WwtO15sgTM/)
   - [只要我们持之以恒，我们追求的东西都会一一到来，二月，加油！ | **持之以恒**](https://v.douyin.com/I1H3DZH04sg/)
   - [千里之行，始于足下](https://v.douyin.com/lAGKKCuI15E/)
@@ -1685,7 +1662,7 @@
 ---
 ### 0011. 听力
 **[听语英语研习社]{s}**
-* **[听语英语研习社 | 听力 | 嗨，我是星晴 🌷【听语英语研习社】知识星球主理人 | 多年英语翻译经验，分享点滴英语知识，伴你成长 | 五百章 | Douyin](https://v.douyin.com/paNb0F2Vl0U/)**
+* **[听语英语研习社 | 听力 | 嗨，我是星晴 🌷【听语英语研习社】知识星球主理人 | 多年英语翻译经验，分享点滴英语知识，伴你成长 | 伍佰章 | Douyin](https://v.douyin.com/paNb0F2Vl0U/)**
   - [Important Terms and Ideas for Describing Artificial Intelligence](https://v.douyin.com/xGszsdPynX8/)
   - [Five Things to Know about Notre Dame Cathedral](https://v.douyin.com/aEQBD38i-fk/)
   - [冰山对南大西洋企鹅等动物产生的影响 | Min: 06:04](https://v.douyin.com/gtDPXriWtHo/)
@@ -1694,21 +1671,21 @@
 ---
 ### 0012. 新鲜事 | 猎奇
 **[列国漫游]{s}**
-* **[列国漫游 | 全世界的新鲜事 由于平台规则变更，中英双语视频在其他平台更新 | 二仟章 | Douyin](https://v.douyin.com/qauh3aXv8CY/)**
+* **[列国漫游 | 全世界的新鲜事 由于平台规则变更，中英双语视频在其他平台更新 | 贰仟章 | Douyin](https://v.douyin.com/qauh3aXv8CY/)**
   - [川普调侃富豪朋友 失去财富老婆分分钟会跑](https://v.douyin.com/Pd9wVcfB2cc/)
   - [特朗普：鸦片曾经摧毁了中国 美国可不能犯同样的错误](https://v.douyin.com/0GQKHqpPVVI/)
 
 ---
 ### 0013. 英语启蒙动画
 **[快乐学英语]{s}**
-* **[快乐学英语 | 英语启蒙动画 | 听先行，读相伴🍀 持续更新原创少儿英语启蒙动画 | 百章 | Douyin](https://v.douyin.com/HhWVTPYMkuw/)**
+* **[快乐学英语 | 英语启蒙动画 | 听先行，读相伴🍀 持续更新原创少儿英语启蒙动画 | 佰章 | Douyin](https://v.douyin.com/HhWVTPYMkuw/)**
   - [学会拒绝的小象](https://v.douyin.com/hDeQbrUmUxI/)
   - [小鸭子的怪物乌龙](https://v.douyin.com/VDFmLCQnau0/)
   - [小狐狸的彩虹尾巴](https://v.douyin.com/IsrQ0SHI-Aw/)
 
 ---
 **[搬运工小莯]{e}**
-* **[搬运工小莯 | 分享动画片合集 不定期更新哦 | 三百章 | Douyin](https://v.douyin.com/mSgSsHWc-PQ/)**
+* **[搬运工小莯 | 分享动画片合集 不定期更新哦 | 叁佰章 | Douyin](https://v.douyin.com/mSgSsHWc-PQ/)**
 
   ---
   **[001. 布鲁伊第一季英文版]{g}**
@@ -1741,7 +1718,7 @@
 ---
 ### 0015. 自动化工具屋
 **[Mia英语精读自动化工具屋]{s}**
-* **[Mia英语精读自动化工具屋 | 五百章 | Douyin](https://v.douyin.com/rrvuP1Vk04s/)**
+* **[Mia英语精读自动化工具屋 | 伍佰章 | Douyin](https://v.douyin.com/rrvuP1Vk04s/)**
   - [1分钟教你制作爆款单词速记视频](https://v.douyin.com/HxvOJ5y6BTI/)
   - [跟央视主持人邹韵学英语｜英语笔记精读](https://v.douyin.com/CbPGAONY3SA/)
   - [英语老师英语副业备课工具教程](https://v.douyin.com/a9TQL8cpdWs/)
@@ -1777,7 +1754,7 @@
 
 ---
 **[颗星星]{s}**
-* **[颗星星 | 一名专注AI动画制作的个人玩家 | 寓教于乐 | 一直被抄袭, 从未被超越 | 坚持初心, 以质量回报粉丝 | 百章 | Douyin](https://v.douyin.com/jV_6t-XSSQw/)**
+* **[颗星星 | 一名专注AI动画制作的个人玩家 | 寓教于乐 | 一直被抄袭, 从未被超越 | 坚持初心, 以质量回报粉丝 | 佰章 | Douyin](https://v.douyin.com/jV_6t-XSSQw/)**
 
   ---
   **[001. New Concept English 01]{g}**
@@ -1822,7 +1799,7 @@
 
 ---
 **[Yuki的英语世界]{s}**
-* **[Yuki的英语世界 | 英语语言文学硕士|专业八级 | 十年一线教龄 | 新概念英语1-4册电影版持续更新中... | 百章 | Douyin](https://v.douyin.com/0M-_4IujMEU/)**
+* **[Yuki的英语世界 | 英语语言文学硕士|专业八级 | 十年一线教龄 | 新概念英语1-4册电影版持续更新中... | 佰章 | Douyin](https://v.douyin.com/0M-_4IujMEU/)**
 
   ---
   **[001. New Concept English]{g}**
@@ -1831,7 +1808,7 @@
 
 ---
 **[佘一鸣]{s}**
-* **[佘一鸣 | 发布原创短视频，欢迎关注。| 百章 | Douyin](https://v.douyin.com/xiKQE7P7iKU/)**
+* **[佘一鸣 | 发布原创短视频，欢迎关注。| 佰章 | Douyin](https://v.douyin.com/xiKQE7P7iKU/)**
 
   ---
   **[001. New Concept English 01·三国版]{g}**
@@ -1850,7 +1827,7 @@
 
 ---
 **[柒柒学英语]{s}**
-* **[柒柒学英语 | 985大学生 | 百章 | Douyin](https://v.douyin.com/VBesR-lD3yA/)**
+* **[柒柒学英语 | 985大学生 | 佰章 | Douyin](https://v.douyin.com/VBesR-lD3yA/)**
 
   **[001. New Concept English 01]{s}**
     - **[New Concept English 01 | Lesson-001](https://v.douyin.com/tw_MbOzNz4E/)**
@@ -1915,7 +1892,7 @@
 ---
 ### 0021. AI animation
 **[豆豆双语岛]{s}**
-* **[豆豆双语岛 | 原创英语故事视频 看寓言故事学英语 小故事大道理 | 三百章 | Douyin](https://v.douyin.com/s86SA_SrYFw/)**
+* **[豆豆双语岛 | 原创英语故事视频 看寓言故事学英语 小故事大道理 | 叁佰章 | Douyin](https://v.douyin.com/s86SA_SrYFw/)**
 
   ---
   **[001. 英语童话小故事]{g}**
@@ -1955,7 +1932,7 @@
 
 ---
 ### 0023. 心理学 | English字幕
-**[治愈果（kakki在说啥）]{p}**
+**[治愈果（kakki在说啥）]{s}**
 * **[治愈果（kakki在说啥）| 🐳90万粉丝心理创作者｜心理师 🐳累计500+小时个案 | 亲密关系终身成长](https://v.douyin.com/KcHp3-7eID4/)**
   - **[啥样的人是不可错过的好伴侣？心理学的角度揭秘好伴侣的三个特质](https://v.douyin.com/gb-EP3_R0ZQ/)**
   - **[学会显化我们都会过上想要的人生，成为理想的自己](https://v.douyin.com/DVEOKxF3et4/)**
@@ -2231,7 +2208,7 @@
 ---
 ### 0034. 美剧 | 拆析
 **[BigShot英语]{s}**
-* **[BigShot英语 | 五百章 | Douyin](https://v.douyin.com/6Oo1jTjwdM0/)**
+* **[BigShot英语 | 伍佰章 | Douyin](https://v.douyin.com/6Oo1jTjwdM0/)**
 
   ---
   **[001. Easy-初学者友好]{g}**
