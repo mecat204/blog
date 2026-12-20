@@ -235,25 +235,32 @@
 
 ---
 ### 0024. 教育·教材
+**[英语学习资源导航 | 全网最全]{s}**
 * **[英语学习资源导航 | 全网最全](https://en.knowledgefxg.com/)**
 
 ---
+**[教材 | 教科书 | 人教版]{s}**
 * **[教材 | 教科书 | 人教版](https://jc.pep.com.cn/)**
 
 ---
+**[教科书 | 课本]{s}**
 * **[教科书 | 课本](https://textbook.synaiv.com/)**
 
 ---
+**[学爸加加油 - 教育学习资源分享]{s}**
 * **[学爸加加油 - 教育学习资源分享](https://xuebajiajiayou.com/)**
-  - **[国家中小学智慧教育平台电子教材全套 | quark](https://pan.quark.cn/s/44869c420044#/list/share)**
+  - [国家中小学智慧教育平台电子教材全套 | quark](https://pan.quark.cn/s/44869c420044#/list/share)
 
 ---
+**[ahhhhfs - A姐分享]{s}**
 * **[ahhhhfs - A姐分享](https://www.ahhhhfs.com/)**
 
 ---
+**[Free AI Engineering Course]{s}**
 * **[AI Engineering from Scratch | Free AI Engineering Course](https://aiengineeringfromscratch.com/)**
 
 ---
+**[AI-Xue]{s}**
 * **[AI-Xue](https://aporiafox.github.io/AI-Xue/)**
 
 ---

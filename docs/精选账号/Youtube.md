@@ -316,6 +316,27 @@
   - **[Autumn in the mountains | Slow Travel In Scottish Highlands & Edinburgh | Cozy October Cabin Living | 山中的秋天 |慢速旅行 在苏格兰高地和爱丁堡 |温馨的十月小屋生活](https://www.youtube.com/watch?v=6rMFhIgBAn4)**
 
 ---
+### 0003. TheCottageFairy
+**[TheCottageFairy]{e}**
+* **[TheCottageFairy | 乡村小屋 | 分享书籍 | 1.62M subscribers | YTB](https://www.youtube.com/@TheCottageFairy/videos)**
+
+  - [Salutations!]{s}
+  - [问候！]{g}
+
+  ---
+  - [Welcome to my little country cottage.]{s}
+  - [欢迎来到我的小乡村小屋。]{g}
+
+  ---
+  - [Here I share little artistic vignettes from my world living as an artist in rural Washington State.]{s}
+  - [在这里，我分享了一些来自华盛顿州乡村艺术生活的小插曲。]{g}
+
+  ---
+  - [I Bought a Bookstore](https://www.youtube.com/watch?v=-IO3rAurptA)
+  - [the books that changed my life (so far) - an eclectic list | 迄今为止改变我人生的书籍——一份多元的书单](https://www.youtube.com/watch?v=nxXj3O5ZxVQ)
+  - [Let's answer your questions (because I'm snowed in) - money, bullying, moving on from youtube | 让我们来回答你的问题（因为我被大雪困住了）——钱、欺凌、离开YouTube](https://www.youtube.com/watch?v=zJ2uPZfkYMk)
+
+---
 ### 0004. Miss Jean Teaches
 **[Miss Jean Teaches]{e}**
 * **[Miss Jean Teaches | 127K subscribers | YTB](https://www.youtube.com/@missjeanteaches/videos)**
@@ -1432,28 +1453,6 @@
 ---
 **[Volka English]{s}**
 * **[Volka English | 0基础 | 初阶 | 内容风格非常一致，画质很好 | 1.37M subscribers |  YTB](https://www.youtube.com/@VolkaEnglish)**
-
-
-
----
-**[TheCottageFairy]{e}**
-* **[TheCottageFairy | 乡村小屋 | 分享书籍 | 1.61M subscribers | YTB](https://www.youtube.com/@TheCottageFairy)**
-
-  - [Salutations!]{s}
-  - [问候！]{g}
-
-  ---
-  - [Welcome to my little country cottage.]{s}
-  - [欢迎来到我的小乡村小屋。]{g}
-
-  ---
-  - [Here I share little artistic vignettes from my world living as an artist in rural Washington State.]{s}
-  - [在这里，我分享了一些来自华盛顿州乡村艺术生活的小插曲。]{g}
-
-  ---
-  - [I Bought a Bookstore](https://www.youtube.com/watch?v=-IO3rAurptA)
-  - [the books that changed my life (so far) - an eclectic list | 迄今为止改变我人生的书籍——一份多元的书单](https://www.youtube.com/watch?v=nxXj3O5ZxVQ)
-  - [Let's answer your questions (because I'm snowed in) - money, bullying, moving on from youtube | 让我们来回答你的问题（因为我被大雪困住了）——钱、欺凌、离开YouTube](https://www.youtube.com/watch?v=zJ2uPZfkYMk)
 
 ---
 **[Miki Rai]{e}**
