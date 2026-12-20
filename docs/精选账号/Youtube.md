@@ -1880,12 +1880,12 @@
 ---
 ### 0016. Veritasium
 **[Veritasium]{s}**
-* **[Veritasium | 科普 | 2040万 |  YTB](https://www.youtube.com/@veritasium)**
+* **[Veritasium | 科普 | 21.5M subscribers |  YTB](https://www.youtube.com/@veritasium)**
   - [An element of truth - videos about science, education, and anything else we find interesting.]{s}
   - [真理元素——关于科学、教育以及我们感兴趣的任何内容的视频。]{g}
 
   ---
-  - **[The Ridiculous Engineering Of The World's Most Important Machine | 世界上最重要机器的荒谬工程 | 光刻机](https://www.youtube.com/watch?v=MiUHjLxm3V0)**
+  - [The Ridiculous Engineering Of The World's Most Important Machine | 世界上最重要机器的荒谬工程 | 光刻机](https://www.youtube.com/watch?v=MiUHjLxm3V0)
   - [The Future of Veritasium](https://www.youtube.com/watch?v=MiUHjLxm3V0)
   - [There Is Something Faster Than Light | 有东西比光速还快](https://www.youtube.com/watch?v=NIk_0AW5hFU)
   - [The Man Who Accidentally Discovered Antimatter | 意外发现反物质的人](https://www.youtube.com/watch?v=Y-W-w8yNiKU)
@@ -2399,6 +2399,7 @@
 | 苍天        | **the heavens**         | 古典、宗教 |
 
 ---
+### 0018. NASA
 **[NASA]{s}**
 * **[NASA | 15.1M subscribers | YTB](https://www.youtube.com/@NASA/featured)**
 
@@ -2423,6 +2424,12 @@
   - [Moonbound 第二集 For All Humanity 为了全人类 | Bilibili](https://www.bilibili.com/video/BV1yH6eBqEMh/?spm_id_from=333.337.search-card.all.click)
   - [Agencywide Town Hall with NASA Administrator Jared Isaacman, Friday, Dec. 19, 2025](https://www.youtube.com/watch?v=WdQiPJ6KmRc)
   - [The Europa Concept (Full Documentary),欧罗巴概念（完整纪录片）| Min: 01:02:46 | 2026.12.05](https://www.youtube.com/watch?v=Lbnb_HZP9io)
+
+---
+### 0018. NASA Johnson
+**[NASA Johnson]{s}**
+* **[NASA Johnson | 775K | YTB](https://www.youtube.com/@ReelNASA/videos)**
+  - [Go, Flight: Zebulon Scoville, 出发，飞行：泽布伦·斯科维尔](https://www.youtube.com/watch?v=ANNs0Z8LEYE)
 
 ---
 ### 0019. Books | YTB
