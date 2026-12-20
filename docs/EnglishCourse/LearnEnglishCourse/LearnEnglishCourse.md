@@ -363,7 +363,7 @@
   - [欧美外教英语课一对一网课](https://v.douyin.com/cNQsa9vj7nQ/)
   - [在线英语外教一对一英语口语 外教：记忆单词的最佳方式是多读。|英语流利说](https://v.douyin.com/S_WuSgv0SEM/)
 
----
+  ---
   **[001. 51talk英语外教一对一]{g}**
     - [51talk外教一对一，外教一对一，母语者教你如何正确高效的学英语 | 001](https://v.douyin.com/sa-SjAcZloQ/)
     - [51talk英语外教一对一 在线授课，英语是用来说的，一定的语言环境对于英语的学成有非常帮助 | 011](https://v.douyin.com/flgq6-R01PM/)
@@ -639,7 +639,7 @@
 
 ---
 **[FreeMdict Foru]{s}**
-* **[FreeMdict Foru - 自由 无门槛 免费](https://forum.freemdict.com/t/topic/9657)**
+* **[FreeMdict Foru - 自由 无门槛 免费](https://freemdict.com/)**
 
 ---
 **[FreeMdict Forum]{s}**
@@ -682,11 +682,12 @@
 
 ---
 **[Steve Kaufmann]{s}**
-* **[Steve Kaufmann | 五十章 | Douyin](https://v.douyin.com/TxLEBUqeOUw/)**
+* **[Steve Kaufmann | 佰章 | Douyin](https://v.douyin.com/TxLEBUqeOUw/)**
   - [跨过心理障碍](https://v.douyin.com/MBMVC1WAaBI/)
   - [学语言害怕开口？这招帮你轻松跨过心理障碍 很多人把说错一句话看得太严重，结果越想避免错误，心理负担就越重。反而，那些敢于多听、多读、多试的学习者，更快突破了心理障碍。 这也印证了心理语言学里的一个理论： 📖 Affective Filter Hypothesis（情感过滤假说） —— 当我们焦虑、紧张时，大脑对语言的吸收效率会下降；而在放松、愉快的状态下，我们更容易习得语言。]{lb}
 
 ---
+### 0003. TED 视频精选
 **[TED 视频精选]{s}**
 * **[TED 视频精选 | 仟章 | Douyin](https://v.douyin.com/ww6tnRMHqKM/)**
   - [6个科学学习法](https://v.douyin.com/fVrslOuU-lQ/)

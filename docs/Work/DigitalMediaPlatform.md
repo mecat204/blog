@@ -279,9 +279,9 @@
 **[Game]{s}**
 * **[Online ESL Games](https://www.gamestolearnenglish.com/)**
 ---
-### 0025. 天气 地质活动 mapped.earth
+### 0025. 天气 地质活动 Mapped.earth
 **[Ventusky]{s}**
-* **[Ventusky | Ventusky - Weather Forecast, Radar and Wind Maps](https://www.ventusky.com/)**
+* **[Ventusky - Weather Forecast, Radar and Wind Maps](https://www.ventusky.com/)**
   - [CalculatorSoup](https://www.calculatorsoup.com/calculators/conversions/fahrenheit-to-celsius.php)
 
 ---
