@@ -59,9 +59,9 @@
 
 ---
 * **[孔夫子旧书网](https://www.kongfz.com/)**
-  - [淘宝二手书]
-  - [当当二手]
-  - [京东二手]
+  - [淘宝二手书]{lb}
+  - [当当二手]{lb}
+  - [京东二手]{lb}
 
 ---
 * **[qBittorrent-Enhanced-Edition](https://github.com/c0re100/qBittorrent-Enhanced-Edition/releases)**

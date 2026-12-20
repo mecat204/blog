@@ -4,12 +4,12 @@
 
 ---
 **[dlpanda]{s}**
-* **[dlpanda](https://www.dlpanda.com)**
+* **[dlpanda | TikTok Video & Photo Downloader](https://www.dlpanda.com)**
 
 ---
 **[EngLearner]{s}**
 * **[EngLearner | 英语学习工具导航网站 - 学英语不求人](https://www.englearner.site)**
-  - [americanliterature](https://americanliterature.com/)
+  - [American Literature — Short Stories, Novels &amp; Poems for Readers &amp; Teachers](https://americanliterature.com/)
 
 ---
 **[TrickyBird]{s}**
@@ -17,35 +17,38 @@
 
 ---
 ### 0001. AI小宝
-**[AI小宝]{s}**
-* **[AI小宝 | 小宝带你穿越千年 · 直击历史名场面现场 | AI短剧导演 | 历史复原研究者 | 学术交流· AI造梦师小宝 | 百章 | 小宝](https://v.douyin.com/G82OlqoQzHc/)**
+**[AI小宝]{e}**
+* **[AI小宝 | 小宝带你穿越千年 · 直击历史名场面现场 | AI短剧导演 | 历史复原研究者 | 学术交流· AI造梦师小宝 | 佰章 | 小宝](https://v.douyin.com/G82OlqoQzHc/)**
   - [AI复原张择端《清明上河图》](https://v.douyin.com/-V300tIKciY/)
   - [AI穿越实录｜重返北宋，亲历苏轼《承天寺夜游》现场](https://v.douyin.com/Bz3lQ6o6FZo/)
   - [AI还原林徽因的一生](https://v.douyin.com/SJv-GuR3KH4/)
 
   ---
   **[001. 林徽因]{g}**
-    - [**AI还原林徽因的一生** | AI | **林徽因**](https://v.douyin.com/fxBFSDy1KYM/)
-    - [AI还原1924林徽因徐志摩陪同泰戈尔游览法源寺历史影像 | 林徽因 | 徐志摩 | **即梦AI新影像**](https://v.douyin.com/LoblfCdGZtc/)
-    - [**林徽因跨越一个世纪的早餐瞬间** | AI纪实还原影像 | 林徽因 | 林长民 | 老照片](https://v.douyin.com/BsrLJG5VwVU/)
-    - [假如把老照片拍成电影 | **林徽因・英伦旧梦**](https://v.douyin.com/t3QYiBAZzLk/)
-    - [AI还原16岁林徽因的伦敦少女日常vlog | **可灵AI动作控制3**](https://v.douyin.com/4THNWqcRd50/)
+    - [AI还原林徽因的一生 | AI | 林徽因](https://v.douyin.com/fxBFSDy1KYM/)
+    - [AI还原1924林徽因徐志摩陪同泰戈尔游览法源寺历史影像 | 林徽因 | 徐志摩 | 即梦AI新影像](https://v.douyin.com/LoblfCdGZtc/)
+    - [林徽因跨越一个世纪的早餐瞬间 | AI纪实还原影像 | 林徽因 | 林长民 | 老照片](https://v.douyin.com/BsrLJG5VwVU/)
+    - [假如把老照片拍成电影 | 林徽因・英伦旧梦](https://v.douyin.com/t3QYiBAZzLk/)
+    - [AI还原16岁林徽因的伦敦少女日常vlog | 可灵AI动作控制3](https://v.douyin.com/4THNWqcRd50/)
 
   ---
-  - [桃花源记现场vlog第1集：武陵渔夫即将发现惊天秘密 | **桃花源记 | 陶渊明**](https://v.douyin.com/f4qMfH29N1U/)
-  - [李白鲜为人知的第二故乡 | **云梦故乡 | 李白**](https://v.douyin.com/L0xUeUMisGs/)
-  - [邹忌讽齐王纳谏 | **Ai短剧**](https://v.douyin.com/Ls7FkGpwu5Y/)
-  - [谁才是晚清第一美女 | **王敏彤（完颜立童记）** |**完颜童记**](https://v.douyin.com/fng3xhyRMk8/)
+  - [桃花源记现场vlog第1集：武陵渔夫即将发现惊天秘密 | 桃花源记 | 陶渊明](https://v.douyin.com/f4qMfH29N1U/)
+  - [李白鲜为人知的第二故乡 | 云梦故乡 | 李白](https://v.douyin.com/L0xUeUMisGs/)
+  - [邹忌讽齐王纳谏 | Ai短剧](https://v.douyin.com/Ls7FkGpwu5Y/)
+
+  ---
+  - [谁才是晚清第一美女 | 王敏彤（完颜立童记） |**完颜童记**](https://v.douyin.com/fng3xhyRMk8/)
 
 ---
-**[AI造梦师小宝]{s}**
-* **[AI造梦师小宝 | 小宝带你穿越千年 · 直击历史名场面现场 | 5130位 | Youtube](https://www.youtube.com/@aixiaobao/videos)**
-  - **[邹忌讽齐王纳谏](https://www.youtube.com/watch?v=DCBw5KolJh4)**
-  - **[AI还原林徽因的一生](https://www.youtube.com/watch?v=TjkyyI4U2Lk)**
+**[AI造梦师小宝]{e}**
+* **[AI造梦师小宝 | 小宝带你穿越千年·直击历史名场面现场 | 5130位 | YTB](https://www.youtube.com/@aixiaobao/videos)**
+  - [邹忌讽齐王纳谏](https://www.youtube.com/watch?v=DCBw5KolJh4)
+  - [AI还原林徽因的一生](https://www.youtube.com/watch?v=TjkyyI4U2Lk)
 
 ---
+### 0001. ✨青儿✨
 **[✨青儿✨]{s}**
-* **[✨青儿✨ | 简单快乐，爱美、爱生活的北京姐姐💃😊🌹 | 仟章 | Douyin](https://v.douyin.com/pchA6wAENUo/)**
+* **[✨青儿✨ | 简单快乐，爱美、爱生活的北京姐姐💃😊🌹 | 贰仟章 | Douyin](https://v.douyin.com/pchA6wAENUo/)**
   - [说我们🐱不笑了呢😂😂😂](https://v.douyin.com/dCe75FAohS0/)
   - [随变ai随便玩 妈呀，看着好痛😂😂😂 | 猫AI](https://v.douyin.com/_SiyuI6xpIc/)
   - [哈哈哈，病治好了该出去打工挣钱啦😂😂😂](https://v.douyin.com/95HNwppvaY8/)
@@ -55,122 +58,50 @@
   - [这是一个不一样的春节，我们陪伴老妈出行，看到她开心的笑容，超出她年龄极好的状态，我们很欣慰](https://v.douyin.com/blsh1Vg0mVU/)
 
 ---
-**[盛仓漫剧]{s}**
-* **[盛仓漫剧 | 🎊以知见微🤝 💝每天学点人物故事💖 🎉一个故事一段传奇人生 | 佰章 | Douyin](https://v.douyin.com/6NsOmz-QHV4/)**
-  - [二十年前，你是否救过一只狐狸 | Ai搞笑动画 ](https://v.douyin.com/gV6EDOvWRcA/)
-  - [1961年3月 | **段永平**的商业传奇故事 | **重头再来·刘欢**](https://v.douyin.com/kL0HDl4evQM/)
-  - [2000年工作 | **童文红**的传奇创业故事，从小小前台逆袭成为过亿身家的总裁 | **阿里总裁·童文红**](https://v.douyin.com/XjlVa2mxT3s/)
-  - [1970年10月 | 周鸿祎的传奇创业故事 | **周鸿祎** | **360集团**](https://v.douyin.com/vQ1ZYW620es/)
-  - [1950年10月 | 郭台铭传奇创业故事 | **郭台铭**](https://v.douyin.com/87QdKefUcW0/)
-  - [1973年5月 | 陈天桥 | 盛大网络 | **中国首富·陈天桥**](https://v.douyin.com/9H9pZI9102g/)
-  - [1941年4月 | 陈丽华白手起家的传奇创业故事 | **陈丽华迟重瑞**](https://v.douyin.com/1UPanu9RKvs/)
-  - [1967年 | 王春来的传奇创业故事，从富士康打工妹，到千亿总裁的励志人生](https://v.douyin.com/C5zn8on0u-E/)
-  - [1982年 | 宗馥莉人生奋斗史 | 宗馥莉](https://v.douyin.com/ZMvF6Yq_lcU/)
-  - [1923年 | 霍英东传奇创业故事 | 霍英东](https://v.douyin.com/LM1efIFlZ2I/)
-  - [1968年 | 百度创始人李彦宏的传奇故事 | 李彦宏](https://v.douyin.com/Y8jLaRmBRVY/)
-  - [1971年 | 马化腾的创奇创业史 | 马化腾](https://v.douyin.com/ffJCUK6msFs/)
-  - [1974年 | 刘强东彪悍的一生 | 刘强东](https://v.douyin.com/v3bPvR68K2w/)
-
----
-**[叫我懒洋洋]{s}**
-* **[叫我懒洋洋 | 每天欢乐多一点 | 港剧 | 五十章 | ](https://v.douyin.com/uMEGe0AWxeY/)**
-  - [证人之霆锋哥训懒人](https://v.douyin.com/6unx0rfIF0s/)
-  - [喋血双雄之发哥感慨人生](https://v.douyin.com/e4SJYp45Vkc/)
-  - [旺角卡门之华哥催婚 | 旺角卡门](https://v.douyin.com/SKo4NlDFeow/)
-  - [旺角卡门之华哥借钱租房吃饭](https://v.douyin.com/ju-aNIS9apU/)
-  - [以和为贵之加钱哥挡酒](https://v.douyin.com/NJnyy-wHGdc/)
-  - [旺角卡门之华哥坐庄](https://v.douyin.com/COmwKUGrYe4/)
-  - [烈火战车之嘉乐过年坐庄](https://v.douyin.com/fupVViql260/)
-  - [赌神之高进赔鸡蛋给仇笑痴](https://v.douyin.com/KhZieqOcsaM/)
-  - [赶紧艾特你那喜欢顺打火机的朋友](https://v.douyin.com/d_FfWItELmc/)
-  - [笑傲江湖之左冷禅今年要做庄](https://v.douyin.com/lKF4IROxxRo/)
-  - [门徒之昨晚洗脚不喊我](https://v.douyin.com/6Ge0alBhXbo/)
-  - [赌神之高进卖土豆](https://v.douyin.com/bjlI51E2JtY/)
-  - [赌神之高进养猪](https://v.douyin.com/L90sTcdeug0/)
-  - [寒战之刘杰辉租车娶媳妇](https://v.douyin.com/Aszr8EbCROo/)
-  - [扫毒之天哥顺火机](https://v.douyin.com/Y1VJA9QpjW0/)
-  - [我陈浩南出来混全凭三样狠活](https://v.douyin.com/_CrUsjhNTSo/)
-  - [赶紧艾特你的好朋友，不要再喝了](https://v.douyin.com/k9yTlOz24f4/)
-  - [戒酒岁月之串爆上月球](https://v.douyin.com/DZf-e7y7NKM/)
-  - [杀破狼之马军还车贷](https://v.douyin.com/0vmE9EFW5Rc/)
-  - [赶紧艾特你那不会喝的朋友一起来看](https://v.douyin.com/FHmAKIjCjJU/)
-  - [怒火老赖，赶紧艾特你那不还钱的朋友](https://v.douyin.com/BZWUbXbRBxk/)
-  - [黑金之红塔山风云](https://v.douyin.com/B3ncY0pSU7M/)
-
----
+### 0001. 星尘旅馆·Canada
 **[星尘旅馆]{s}**
 * **[星尘旅馆 | Never stop dreaming. | 4K | 原创AI视频 - 科幻/巨物/视听美学 | 伍佰章 | Douyin](https://v.douyin.com/ZDZ4y4ZENfA/)**
-  - [深渊代谢体的觉醒](https://v.douyin.com/0tAjAT04xBo/)
-
-  - [深渊代谢体的觉醒 在第47个实验宇宙中，地球的演化轨迹被极端地篡改。其被称为"Terra-47"，一个被高维文明设定为行星生态实验场的版本。 这颗行星的构造层异常活跃，地幔中的能量密度远超常规地球。某种被称为深渊熵化体的实体，数百万年来沉睡于一处稳定热泉深渊中。直到一次未知的行星引力扰动，引发该地区的地热异常，它被唤醒。与地核或某种能量场的同步，使它无数的"眼睛"具备精神同频能力，吸引地球上的智慧生命。直视它的眼睛的人会感到意识在它眼中被剖开，然后被主动吸引过去。 它冲破海面，向最近的活火山岛移动。进入火山内部后，它迅速与岩浆产生共生反应，开始吸收硅基矿物质与热能，并使山体结构失衡坍塌。数小时后，它在火山岛的另一侧破土而出，体型暴涨，几乎覆盖整个岛屿。 在随后的数周内，深渊熵化体不断释放子体前往其他火山点，如细胞繁殖般扩张。每当其核心吞噬新的火山能量，它的结构就会演化一轮。最终，吸收地核上亿吨岩浆后，它的体积膨胀至覆盖大半个Terra-47的地壳，成为一个活的地幔上层结构，控制着行星的热能流动与构造板块的迁移。 但这只是它"代谢进化"的初期阶段。它并不只是一个巨型生物体，而可能是某种高维生态调控机制的载体，一个旨在吞并、重构整个星球生态与物理规律的"行星重启器"]{g}
-
   ---
-  - [机械星环与行星级战舰重组](https://v.douyin.com/KICyO_X4Z3M/)
-  - [机械星环与行星级战舰重组 位于某个遥远星系中的文明，他们制造了一种以暗物质反应堆驱动的动态戴森构造与模块化星际战舰的结合体——和平时维持文明运转与繁荣的巨大机械星环环绕其母星，在特殊时刻或战争来临时拆解并重组为行星级战舰——化身为强大的战争单位或执行深空任务。任务结束后以星环的状态重新停泊于母星]{g}
+  **[list]{g}**
+    - [深渊代谢体的觉醒](https://v.douyin.com/0tAjAT04xBo/)
+    - [深渊代谢体的觉醒 在第47个实验宇宙中，地球的演化轨迹被极端地篡改。其被称为"Terra-47"，一个被高维文明设定为行星生态实验场的版本。 这颗行星的构造层异常活跃，地幔中的能量密度远超常规地球。某种被称为深渊熵化体的实体，数百万年来沉睡于一处稳定热泉深渊中。直到一次未知的行星引力扰动，引发该地区的地热异常，它被唤醒。与地核或某种能量场的同步，使它无数的"眼睛"具备精神同频能力，吸引地球上的智慧生命。直视它的眼睛的人会感到意识在它眼中被剖开，然后被主动吸引过去。 它冲破海面，向最近的活火山岛移动。进入火山内部后，它迅速与岩浆产生共生反应，开始吸收硅基矿物质与热能，并使山体结构失衡坍塌。数小时后，它在火山岛的另一侧破土而出，体型暴涨，几乎覆盖整个岛屿。 在随后的数周内，深渊熵化体不断释放子体前往其他火山点，如细胞繁殖般扩张。每当其核心吞噬新的火山能量，它的结构就会演化一轮。最终，吸收地核上亿吨岩浆后，它的体积膨胀至覆盖大半个Terra-47的地壳，成为一个活的地幔上层结构，控制着行星的热能流动与构造板块的迁移。 但这只是它"代谢进化"的初期阶段。它并不只是一个巨型生物体，而可能是某种高维生态调控机制的载体，一个旨在吞并、重构整个星球生态与物理规律的"行星重启器"]{lb}
 
-  ---
-  - [星核意识](https://v.douyin.com/u3VRbpdd48o/)
-  - [故事背景：这个已经迈入卡尔达舍夫2.5级的生物机械文明，已经掌握了操控高维能量与时间加速技术，热衷于跳跃式演化实验。他们选中了一颗刚刚孕育出原始智慧的处于技术萌芽阶段的年轻行星，通过Ω穿维界仪连接到该星球的未来时间线，将一个20,000年后的可能性实体化。这不仅是一种时间加速，而是从无数未来中剪切出一个最具开发价值的版本。该星球在几小时内被重塑为一个机械生命融合体，整颗行星拥有意识，拥有自我修复和逻辑演化能力。为了控制能量过载，他们将星球一分为二，也用于研究"星核意识"的觉醒可能性.]{g}
+    ---
+    - [机械星环与行星级战舰重组](https://v.douyin.com/KICyO_X4Z3M/)
+    - [机械星环与行星级战舰重组 位于某个遥远星系中的文明，他们制造了一种以暗物质反应堆驱动的动态戴森构造与模块化星际战舰的结合体——和平时维持文明运转与繁荣的巨大机械星环环绕其母星，在特殊时刻或战争来临时拆解并重组为行星级战舰——化身为强大的战争单位或执行深空任务。任务结束后以星环的状态重新停泊于母星]{lb}
 
-  - [**实验宇宙47** - 维哲尔星召集备战 在维哲尔星(Vigil)的主卫星Astrix上，备战的进程悄然展开。而被召集的并不仅仅是人员](https://v.douyin.com/xwrHqqtHGqQ/)
-  - [实验宇宙47: 宇宙结构日志](https://v.douyin.com/CMB_4NoohSg/)
+    ---
+    - [星核意识](https://v.douyin.com/u3VRbpdd48o/)
+    - [故事背景：这个已经迈入卡尔达舍夫2.5级的生物机械文明，已经掌握了操控高维能量与时间加速技术，热衷于跳跃式演化实验。他们选中了一颗刚刚孕育出原始智慧的处于技术萌芽阶段的年轻行星，通过Ω穿维界仪连接到该星球的未来时间线，将一个20,000年后的可能性实体化。这不仅是一种时间加速，而是从无数未来中剪切出一个最具开发价值的版本。该星球在几小时内被重塑为一个机械生命融合体，整颗行星拥有意识，拥有自我修复和逻辑演化能力。为了控制能量过载，他们将星球一分为二，也用于研究"星核意识"的觉醒可能性.]{lb}
+
+    ---
+    - [**实验宇宙47** - 维哲尔星召集备战 在维哲尔星(Vigil)的主卫星Astrix上，备战的进程悄然展开。而被召集的并不仅仅是人员](https://v.douyin.com/xwrHqqtHGqQ/)
+    - [实验宇宙47: 宇宙结构日志](https://v.douyin.com/CMB_4NoohSg/)
 
 ---
-**[动漫人物壁纸丶KK]{s}**
-* **[动漫人物壁纸丶KK | 不定期更新动漫壁纸和视频，本人也是一名电商美工有需要作图的也可联系,喜欢的点关注 | 仟章 | Douyin](https://v.douyin.com/1GLykkFGBhE/)**
-  - [AI邵氏风农夫防扰记](https://v.douyin.com/sXv9MF0NM9o/)
-
----
+### 0001. Also
 **[Also]{s}**
-* **[Also | 绘梦 | 百章 | Douyin](https://v.douyin.com/ImjTwLpQbNE/)**
-  - [云山之间，仿佛有人在悄悄**绘梦** | midjourney | ai视频 | 审美积累 | mj | 治愈系风景](https://v.douyin.com/F7LCYbgH5Po/)
-    * **[剑与魔法的世界]()**
-    * **[铃芽之旅]()**
-    * **[你的名字]()**
-    * **[天气之子]()**
-  - [云山之间，仿佛有人在悄悄绘梦  | midjourney | ai视频 | 审美积累 | mj | 治愈系风景](https://v.douyin.com/dtOVCaucTzk/)
-  - [当引力成为原罪，漂浮者与沉沦者共同书写忏悔录 | **midjourney** | 科幻 | 在天眼开开眼 | 和宇宙聊聊天](https://v.douyin.com/Rj0db3o5Mzs/)
-  - [这个世界像是走错了一步，却刚好](https://v.douyin.com/RwnMlFH8y14/)
+* **[Also | 绘梦 | 佰章 | Douyin](https://v.douyin.com/ImjTwLpQbNE/)**
+
+  ---
+  **[list]{g}**
+    - [云山之间，仿佛有人在悄悄**绘梦** | midjourney | ai视频 | 审美积累 | mj | 治愈系风景](https://v.douyin.com/F7LCYbgH5Po/)
+      * [剑与魔法的世界]{lb}
+      * [铃芽之旅]{lb}
+      * [你的名字]{lb}
+      * [天气之子]{lb}
+
+    ---
+    - [云山之间，仿佛有人在悄悄绘梦  | midjourney | ai视频 | 审美积累 | mj | 治愈系风景](https://v.douyin.com/dtOVCaucTzk/)
+    - [当引力成为原罪，漂浮者与沉沦者共同书写忏悔录 | **midjourney** | 科幻 | 在天眼开开眼 | 和宇宙聊聊天](https://v.douyin.com/Rj0db3o5Mzs/)
+    - [这个世界像是走错了一步，却刚好](https://v.douyin.com/RwnMlFH8y14/)
 
 ---
-**[ai老韩]{s}**
-* **[ai老韩 | aigc创作者，有凡人官方授权 | 百章 | Douyin](https://v.douyin.com/2Y3LdWQthZM/)**
-  - [仓坤上人副本 | 凡人修仙传 | AI创作浪潮计划 | 海艺AI | 韩立 | 南陇侯](https://v.douyin.com/zhIuD4WxtiY/)
-  - **[韩立结婴 炼虚大妖你见过吗 | 凡人修仙传 | 海艺AI](https://v.douyin.com/1reQ9vr_yyM/)**
-
----
-**[思维交锋]{s}**
-* **[思维交锋 | 书籍是一盏灯 | 伍佰章](https://v.douyin.com/2veRImZBsVE/)**
-  - [**吉尔·泰勒** | **哈佛大学脑神经科学家**](https://v.douyin.com/acIaZ-P7uMA/)
-  - [1996年12月的一天，37岁的哈佛大学脑神经科学家吉尔·泰勒站在卫生间的镜子前，正准备开始新一天的工作。突然，一阵剧烈的疼痛在她左眼后方炸开。看见镜子里的左眼瞳孔正慢慢放大，作为一名顶尖脑科学家，她立刻明白这是左脑血管破裂的信号。吉尔比任何人都清楚这意味着什么。她知道，大脑不会在一瞬间崩塌，而是会像一座逐区断电的城市：语言、逻辑、时间感知、空间定位……一个功能区接着一个功能区熄灭。更残酷的是，她的意识还清醒着，将以一个神经科学家的视角，全程目睹自己"人格"的消亡]{g}
-
----
-**[月生国漫社]{s}**
-* **[月生国漫社 | 每天更新精彩动画短片 | 叁佰章 | Douyin](https://v.douyin.com/xNfVq_epcwA/)**
+### 0001. 月生国漫
+**[月生国漫]{s}**
+* **[月生国漫 | 每天更新精彩动画短片 | 叁佰章 | Douyin](https://v.douyin.com/xNfVq_epcwA/)**
   - [你怎么跟我比，我崩溃过，你崩溃过吗](https://v.douyin.com/tJTE9FEEqog/)
 
----
-**[听禅]{s}**
-* **[听禅 | 喜欢听禅，用影像表达东方觉悟。| 五十章 | Douyin](https://v.douyin.com/lS_g76BQUOM/)**
-  - [他早就放下了，你呢](https://v.douyin.com/OvNVgSAhEkw/)
-  - [无心之过不是罪，罪不在行为，而在起心动念](https://v.douyin.com/rZDtDmQ6VaI/)
-  - [欲成大事者，皆修白骨观](https://v.douyin.com/2TZtKXQUASI/)
-  - [山寺清晨，一问一答之间，没有大道理，只有挑水、砍柴、做饭。但也许答案，就在这些最普通的事情里。](https://v.douyin.com/RaPsVsWLh78/)
-  - **[她真的输了吗？手握生死，你怎么选？| 看故事悟人生](https://v.douyin.com/REnRls_E0tk/)**
-
----
-**[小布布]{s}**
-* **[小布布 | AI 探索者｜在智能时代慢慢成长 AI 学习博主｜分享干货与思考 | 五十章 | Douyin](https://v.douyin.com/JBJ7TgOyzcI/)**
-  - [一箭破长空](https://v.douyin.com/bm1dreBssXs/)
-  - [Seedance2.0 提示词: 一箭破长空（附提示词） 15 秒 4K 60 帧 好莱坞级游戏 CG 技能动画，女帝，冷色调，极致冰霜特效，冰焰环绕，FPV 第一人称运镜极度丝滑，无穿模，无文字 0-3 秒： FPV 从女帝身后低空掠过，视角旋转跟随女帝缓步走向前方悬浮的寒冰长弓。 空间暗黑空灵，寒冰粒子在地面缓缓流动，镜头紧贴女帝，营造第一人称压迫感。 3-6 秒： FPV 快速绕射至女帝正面，定格于女帝伸出的单手，稳稳握住悬浮的寒冰长弓。 弓身瞬间被幽蓝冰焰轻柔缠绕，冰纹流动发光，寒气粒子在镜头前蒸腾。 （此时镜头贴弓，近距离展示质感） 6-10 秒： FPV 迅速拉远成为中景，切入女帝全身发力动作。 女帝单手持弓，重心后移，强力拉满弓弦。 镜头随动作轻微平移，保持第一人称稳定感。 箭尖寒芒闪烁，冰焰暴涨，风压吹动镜头视角的发丝光晕。 10-13 秒： 放箭瞬间 → FPV 第一人称慢镜头特写 女帝单手释放冰箭，FPV 视角直接跟随冰箭冲出。 冰箭带着幽蓝冰焰划破空间，FPV 顶着箭尾冲刺，镜头高速俯冲，带来极强速度感。 箭身拉出超长粒子湍流轨迹，视觉冲击力拉满。 13-15 秒： FPV 急停，缓缓拉升，俯瞰远方爆发的寒气能量圈。 漫天寒冰粒子与冰晶柔和扩散，冰雾翻涌，体积光穿透镜头。 画面残留淡蓝微光，第一人称视角慢慢虚化收束。]{g}
-
-  ---
-  - [千机伞 | 银发古风赛博义体少女](https://v.douyin.com/C2s1PZ_djYg/)
-  - [提示词: 千机伞 银发古风赛博义体少女，15秒古风赛博战斗视频，分镜脚本：0:00-0:02 低角度推进，定格主角持闭合千机伞背影，背景全息广告"古风义体改造"，雨声+能量轻嗡。0:02-0:04 环绕急转，主角转身眼神锐利，千机伞能量核心亮起，古风云纹与赛博光效交织，机械摩擦声+能量激活声。0:04-0:07 快速跟拍，千机伞重组为脉冲刃，主角挥刃劈中敌人，火花与霓虹交织，精准变形声+脉冲嗡鸣。0:07-0:10 侧滑特写，千机伞变能量弩，主角瞄准发射击中楼顶敌人，爆炸+装甲车轰鸣。0:10-0:13 低空急掠，千机伞变等离子重炮，主角开炮炸毁装甲车，厚重变形声+巨型爆炸声。0:13-0:15 环绕拉升，千机伞变能量盾+刃阵，挡住攻击并歼灭敌人，能量嗡鸣+刃阵旋转声，最后恢复初始形态，主角轻抚伞身定格收尾。]{g}
-
-  ---
-  - [冰龙特效](https://v.douyin.com/ZiuGy7Tjthw/)
-  - [Seedance2.0 冰龙特效，附提示词 奇幻大片质感，冰蓝、纯白与墨黑色调，氛围凛冽，动态感强，视觉冲击力足。运镜流畅，特写与大场景切换自然，动态跟拍与环绕运镜结合，镜头叙事感强，贴合大招气势。 核心画面: 雪神女帝立于冰封王座，衣袂覆霜，眼神从平静转为决绝，指尖凝出冰晶，衣袂被冰雾吹动。她双手结印高举，王座基座冰棱亮起，与指尖光晕呼应，冰雾翻涌。随指尖发力，一道冰蓝色光柱从王座基座喷涌而出，光柱中，一条庞大的中国冰龙破壁而生——龙首独角、吻长须密，龙身覆冰鳞，龙尾修长，周身缠绕冰纹与冰雾，身躯堪比山岳，龙角如冰柱。冰龙俯身，将龙头停在王座前，雪神女帝足尖轻点王座扶手，跃至龙头上方稳稳伫立，抬手轻按龙头独角，指尖冰光与龙角寒光交融，周身萦绕淡蓝色帝者光晕，神态凛然，气场慑人。冰龙龙吟震彻苍穹，环绕王座盘旋，龙头托举神女帝，周身冰屑与寒气弥漫，欲冰封天地。 镜头运镜: 镜头从雪神女帝结印的指尖拉远，捕捉她的眼神与冰雾流动，随后环绕神女帝推进，跟随冰蓝色光柱直冲天际，定格冰龙破柱而出的瞬间（重点捕捉龙身无翼的磅礴线条）。紧接着镜头下移，捕捉冰龙俯身、神女帝跃至龙头上方的动作，慢镜头特写足尖轻点、衣袂动作，同时定格她抬手按向龙角的瞬间，凸显气场。随后镜头环绕龙头与神女帝，展现冰龙无翼的厚重压迫感与神女帝的帝者气场；再切换跟拍镜头，跟随冰龙俯冲、盘旋，低空跟拍冰龙扫过地面的冰痕，高空俯拍冰龙托举神女帝席卷天地的画面，捕捉龙首摆动、龙尾横扫的动作，特写神女帝伫立龙头、从容结印的模样，最终镜头定格在神女帝伫立龙头、抬手驭龙，冰龙咆哮、天地冰封的画面，凸显女帝威严与冰龙压迫感。 细节强化: 粒子特效丰富，中国冰龙鳞甲通透、龙角反光、冰雾流动清晰，龙鳞纹理可见，龙身冰纹交错，须髯、独角细节明显。模型精度高，冰龙龙爪如冰刃、龙尾带冰棱，龙头冰质光滑，可稳稳托举神女帝；周身冰屑、冰雾层次分明。冰龙盘旋时，气流掀起积雪，冰雾碰撞产生碎冰颗粒。神女帝伫立龙头，身姿挺拔，衣袂飘动、发丝覆霜，指尖有冰蓝色光晕，龙头冰光映在衣摆上，周身帝者光晕与冰龙冰雾交融，抬手按龙角时，冰光顺着龙角蔓延，牵引冰龙寒气。微观细节：神女帝指尖有冰粒凝结脱落，伫立龙头时稳定从容；冰龙飞行时，龙爪留冰雾轨迹，龙髯飘动、龙尾带起冰屑，轨迹消散成冰粒。龙身与神女帝形成视觉对比，视觉冲击力强。]{g}
 
 ---
 ### 0002. AI裂变 | 哈哈~
@@ -203,61 +134,66 @@
   - [一开口就是童年，一转眼就是半生](https://v.douyin.com/F70GThn0jfs/)
 
 ---
-### 0004. New Concept English 01 | AI
+### 0004. 枫娇鹤
 **[枫娇鹤]{s}**
-* **[枫娇鹤 | 寓教于乐，融学于趣，化教于心 | 二十章 | Douyin](https://v.douyin.com/J9KB5QS99lM/)**
-  - [New Concept English 01 | 第一册 | 01](https://v.douyin.com/-51n4SOiw_M/)
-  - [New Concept English 01 | 第一册 | 19](https://v.douyin.com/RGol_7XQQSI/)
+* **[枫娇鹤 | 寓教于乐，融学于趣，化教于心 | 佰章 | Douyin](https://v.douyin.com/J9KB5QS99lM/)**
+
+  ---
+  **[New Concept English]{s}**
+    - [New Concept English 01 | 第一册 | 01](https://v.douyin.com/-51n4SOiw_M/)
+    - [New Concept English 01 | 第一册 | 19](https://v.douyin.com/RGol_7XQQSI/)
 
 ---
+### 0004. 颗星星
 **[颗星星]{s}**
-* **[颗星星 | 一名专注AI动画制作的个人玩家 | 寓教于乐 | 一直被抄袭, 从未被超越 | 坚持初心, 以质量回报粉丝 | 百章 | Douyin](https://v.douyin.com/jV_6t-XSSQw/)**
+* **[颗星星 | 一名专注AI动画制作的个人玩家 | 寓教于乐 | 一直被抄袭, 从未被超越 | 坚持初心, 以质量回报粉丝 | 佰章 | Douyin](https://v.douyin.com/jV_6t-XSSQw/)**
+
+  ---
+  **[颗星星语言 App Store]{s}**
+    - [颗星星语言 App Store](https://apps.apple.com/cn/app/id6823557285
 
   ---
   **[New Concept English 01]{g}**
-     * **[New Concept English 01 | Lesson-001](https://v.douyin.com/sHfdwT_Xp8E/)**
-     * **[New Concept English 01 | Lesson-020](https://v.douyin.com/ObtSflmNgps/)**
-     * **[New Concept English 01 | Lesson-022](https://v.douyin.com/9indtu0nFOo/)**
-     * **[New Concept English 01 | Lesson-027](https://v.douyin.com/AxiDncRagf8/)**
-     * **[New Concept English 01 | Lesson-028](https://v.douyin.com/WPmf54M67dk/)**
+     - [New Concept English 01 | Lesson-001](https://v.douyin.com/sHfdwT_Xp8E/)
+     - [New Concept English 01 | Lesson-020](https://v.douyin.com/ObtSflmNgps/)
+     - [New Concept English 01 | Lesson-022](https://v.douyin.com/9indtu0nFOo/)
+     - [New Concept English 01 | Lesson-027](https://v.douyin.com/AxiDncRagf8/)
+     - [New Concept English 01 | Lesson-028](https://v.douyin.com/WPmf54M67dk/)
 
   ---
   - **[中华寓言故事]{g}**
     * [守株待兔·改 | Veo](https://v.douyin.com/6TmtUqRncec/)
-    * [小白归来 小白进化成了棉花糖，和Elara（主人）的故事 | **我的花园世界**](https://v.douyin.com/PJtRhJ35Q6k/)
+    * [小白归来 小白进化成了棉花糖，和Elara（主人）的故事 | 我的花园世界](https://v.douyin.com/PJtRhJ35Q6k/)
 
 ---
-**[AI造梦者]{s}**
-* **[AI造梦者 | AI续更狂徒 原创产品 | 4K | 新概念电影版 | 二十章 | Douyin ](https://v.douyin.com/jGev-2Po9mE/)**
-  - **[New Concept English 01 | Lesson-001](https://v.douyin.com/3XIUw3HIGrc/)**
-  - **[New Concept English 01 | Lesson-002](https://v.douyin.com/FCjqDn34dyA/)**
-  - **[New Concept English 01 | Lesson-003](https://v.douyin.com/RP9eToxmWJQ/)**
-  - **[New Concept English 01 | Lesson-004](https://v.douyin.com/HKQDnFkzz-0/)**
-
----
-**[英语橙子老师]{s}**
-* **[英语橙子老师 | 初中英语教师资格证，心理教师资格证 | 叁佰章 | Douyin](https://v.douyin.com/xQnItp_2Uy8/)**
-  - **[New Concept English 01]{g}**
-    * **[New Concept English 01 | Lesson-001](https://v.douyin.com/bLpKj_X6yzQ/)**
-    * **[New Concept English 01 | Lesson-043](https://v.douyin.com/ZSy14MhMSBQ/)**
+### 0004. JINJIN AI英语
+**[JINJIN AI英语]{s}**
+* **[JINJIN AI英语 | 成人从零学习英语，如果有小朋友需要学习可以搜索儿童动画版本 | 佰章 | Douyin](https://v.douyin.com/jGev-2Po9mE/)**
 
   ---
-  - **[New Concept English 02]{g}**
-    * **[New Concept English 02 | Lesson-001](https://v.douyin.com/DNoSvIFZuxs/)**
-    * **[New Concept English 02 | Lesson-009](https://v.douyin.com/piasxBj00lM/)**
+  **[AI重塑新概念：西装暴徒拉丝版]{g}**
+    - [New Concept English 01 | Lesson-001](https://v.douyin.com/3XIUw3HIGrc/)
+    - [New Concept English 01 | Lesson-002](https://v.douyin.com/FCjqDn34dyA/)
+    - [New Concept English 01 | Lesson-003](https://v.douyin.com/RP9eToxmWJQ/)
+    - [New Concept English 01 | Lesson-004](https://v.douyin.com/HKQDnFkzz-0/)
 
 ---
+### 0004. Yuki的英语世界
 **[Yuki的英语世界]{s}**
-* **[Yuki的英语世界 | 英语语言文学硕士|专业八级|十年一线教龄 | 新概念英语1-4册电影版持续更新中... | 百章 | Douyin](https://v.douyin.com/0M-_4IujMEU/)**
-  - **[New Concept English 01 | Lesson-001](https://v.douyin.com/bC9qQDSJFkI/)**
-  - **[New Concept English 19 | Lesson-057](https://v.douyin.com/PrpuVIoCXKg/)**
-
----
-**[佘一鸣]{s}**
-* **[佘一鸣 | 发布原创短视频，欢迎关注。| 百章 | Douyin](https://v.douyin.com/xiKQE7P7iKU/)**
+* **[Yuki的英语世界 | 英语语言文学硕士 |专业八级 | 十年一线教龄 | 新概念英语1-4册电影版持续更新中... | 佰章 | Douyin](https://v.douyin.com/0M-_4IujMEU/)**
 
   ---
-  **[001. New Concept English 01·三国版]{g}**
+  **[新概念英语第二版电影版]{g}**
+    - [New Concept English 01 | Lesson-001](https://v.douyin.com/bC9qQDSJFkI/)
+    - [New Concept English 19 | Lesson-057](https://v.douyin.com/PrpuVIoCXKg/)
+
+---
+### 0004. 佘一鸣
+**[佘一鸣]{s}**
+* **[佘一鸣 | 发布原创短视频，欢迎关注。| 贰佰章 | Douyin](https://v.douyin.com/xiKQE7P7iKU/)**
+
+  ---
+  **[001. New Concept English·三国版]{g}**
     - [001](https://v.douyin.com/ED_hh-uhlc4/)
     - [002](https://v.douyin.com/hjTzkaFkDhg/)
     - [功夫 | 003](https://v.douyin.com/evamg363dKY/)
@@ -268,22 +204,23 @@
 
   ---
   **[002. 荒岛迷案]{g}**
-    - **[第01集 |  荒岛空难现场，年轻的女子离奇死亡，心脏被人剜走，尸检发现重要线索。](https://v.douyin.com/LKia1i_24WQ/)**
-    - **[第13集 | 大结局 荒岛空难现场发生离奇命案，幸存者与世隔绝，救援遥遥无期。](https://v.douyin.com/g8fy0kzle9s/)**
+    - [第01集 |  荒岛空难现场，年轻的女子离奇死亡，心脏被人剜走，尸检发现重要线索。](https://v.douyin.com/LKia1i_24WQ/)
+    - [第13集 | 大结局 荒岛空难现场发生离奇命案，幸存者与世隔绝，救援遥遥无期。](https://v.douyin.com/g8fy0kzle9s/)
 
 ---
+### 0004. 柒柒学英语
 **[柒柒学英语]{s}**
-* **[柒柒学英语 | 985大学生 | 百章 | Douyin](https://v.douyin.com/VBesR-lD3yA/)**
+* **[柒柒学英语 | 985大学生 英语爱好者  | 贰佰章 | Douyin](https://v.douyin.com/VBesR-lD3yA/)**
 
-  **[New Concept English 01]{s}**
+  **[New Concept English]{g}**
     - **[New Concept English 01 | Lesson-001](https://v.douyin.com/tw_MbOzNz4E/)**
     - **[New Concept English 01 | Lesson-018](https://v.douyin.com/xX1el4soG1o/)**
     - **[New Concept English 01 | Lesson-019](https://v.douyin.com/vKSbKD8JHqQ/)**
 
 ---
 ### 0005. Yuri尤栗
-**[Yuri尤栗]{s}**
-* **[Yuri尤栗 | 生成式歌手｜"现实，你好。" | 百章 | Douyin](https://v.douyin.com/F6V0H7cCdhU/)**
+**[Yuri尤栗]{e}**
+* **[Yuri尤栗 | 生成式歌手｜"现实，你好。" | 佰章 | Douyin](https://v.douyin.com/F6V0H7cCdhU/)**
   - [AI能理解美吗？ "什么是美？是外在的光鲜，还是内心的温暖？" 作为小美公益的探索官，我有了全新的答案。 我和小美公益一起，去探索那些真正能改变世界的小小行动：不是华丽的展示，而是默默地去接住他人的无助，给予力量。 从「心灵疗愈」到「盲童钢琴」，从「长城保护」到「野朋友」，每一份看似不起眼的付出，都是对"美"最深刻的诠释。 它不是单纯的被看见，而是看见了谁的脆弱，伸出手去接住。 希望大家也能从这段影片中，感受到那份温暖的力量，并把它传递下去。小美公益 | 一起SSV | Yuri | **Yuri尤栗** | aitalk](https://v.douyin.com/HKu15KarUbQ/)
 
   ---
@@ -301,10 +238,11 @@
     - [祝你今晚有月亮看 | Min: 02:50 | 003](https://v.douyin.com/Y6_LDVSF510/)
 
 ---
-### 0006. 动画 | Ai
+### 0006. 豆豆双语岛
 **[豆豆双语岛]{s}**
 * **[豆豆双语岛 | 原创英语故事视频 看寓言故事学英语 小故事大道理 | 叁佰章 | Douyin](https://v.douyin.com/s86SA_SrYFw/)**
 
+  ---
   **[001. 英语童话小故事]{g}**
     - [英语童话故事，小学英语阅读 | 001](https://v.douyin.com/O8FDWuicu9M/)
 
@@ -447,7 +385,7 @@ f
 ---
 ### 0009. 虚妄
 **[虚妄]{s}**
-* **[虚妄 | AIGC 探索。风格不定。| 百章4K | Douyin](https://v.douyin.com/Bk_h29FDK8M/)**
+* **[虚妄 | AIGC 探索。风格不定。| 佰章4K | Douyin](https://v.douyin.com/Bk_h29FDK8M/)**
 
   ---
   **[001. 小师妹]{g}**
@@ -1022,7 +960,7 @@ f
 ---
 ### 0032. 栖光
 **[栖光]{s}**
-* **[栖光 | 视频均为AI生成，Midjourney出图 | 百章 | Douyin](https://v.douyin.com/Fw6DOdVGfN8/)**
+* **[栖光 | 视频均为AI生成，Midjourney出图 | 佰章 | Douyin](https://v.douyin.com/Fw6DOdVGfN8/)**
   - [仙之巅傲世间 | 国风古韵  | 修仙者  | 古风摄影  | 太空步教学  | 仙侠](https://v.douyin.com/OgM-q7dlIKA/)
   - [所有遇见，皆是注定 | 古装电视剧 | 古风清冷佳人 | 东方美 | 古风摄影 | 国风古韵](https://v.douyin.com/ZKSL8jnY21M/)
   - [他日故里定逢春，你我山巅自相逢 | 仙境  | 古风  | 震撼开场  | AI创作浪潮计划  | 修仙](https://v.douyin.com/JQ_iL7nDax0/)
@@ -1087,7 +1025,7 @@ f
 ---
 ### 0034. 大圆镜科普
 **[大圆镜科普]{s}**
-* **[大圆镜科普 | 百章 | Douyin](https://v.douyin.com/Rj2OPR_kCj0/)**
+* **[大圆镜科普 | 佰章 | Douyin](https://v.douyin.com/Rj2OPR_kCj0/)**
 - [科普·痛风](https://v.douyin.com/XfqEpxB4qzs/)
   - [能让生物至死方休的快乐按钮，究竟是什么？](https://v.douyin.com/9ErfXea01Qg/)
   - [第一个选项为100%%稳拿100万； 第二个选项为10%%得500万，89%%得100万，1%%一无所获；](https://v.douyin.com/EZ5-xSDbr7k/)
@@ -1538,7 +1476,7 @@ f
 ---
 ### 0055. huang
 **[huang]{s}**
-* **[huang | 武侠 | 百章 | Douyin](https://v.douyin.com/lklWx3j8gRo/)**
+* **[huang | 武侠 | 佰章 | Douyin](https://v.douyin.com/lklWx3j8gRo/)**
 
   ---
   **[001. 武侠江湖]{g}**
@@ -1766,6 +1704,9 @@ f
 
     ---
     - [当世界在窗外｜冬夜的宁静航行 | 069](https://v.douyin.com/7LBxCyxgyMQ/)
+
+    ---
+    - [当世界在窗外｜末日夜航的钢琴曲 | 105 | 2026.12.20](https://v.douyin.com/YKtN1pf13to/)
 
 ---
 ### 0063. 旧梦留声机
@@ -4746,13 +4687,28 @@ f
   - [二创剧情｜白凝与韩立的羁绊 白凝实力超强！大庚精奉上](https://v.douyin.com/pgQFL3vcX_8/)
 
 ---
+### 4005. ai老韩
+**[ai老韩]{s}**
+* **[ai老韩 | aigc创作者，有凡人官方授权 | 佰章 | Douyin](https://v.douyin.com/2Y3LdWQthZM/)**
+  - [仓坤上人副本 | 凡人修仙传 | AI创作浪潮计划 | 海艺AI | 韩立 | 南陇侯](https://v.douyin.com/zhIuD4WxtiY/)
+  - [韩立结婴 炼虚大妖你见过吗 | 凡人修仙传 | 海艺AI](https://v.douyin.com/1reQ9vr_yyM/)
+  - [天南无间道](https://v.douyin.com/n6zwakoES88/)
+
+---
+### 4006. 动漫人物壁纸丶KK
+**[动漫人物壁纸丶KK]{s}**
+* **[动漫人物壁纸丶KK | 不定期更新动漫壁纸和视频，本人也是一名电商美工有需要作图的也可联系,喜欢的点关注 | 仟章 | Douyin](https://v.douyin.com/1GLykkFGBhE/)**
+  - [AI邵氏风农夫防扰记](https://v.douyin.com/sXv9MF0NM9o/)
+  - [AI古宅要子趣事](https://v.douyin.com/BmmWpTgS7UA/)
+
+---
 ### 9999. Download
 **[必应]{s}**
 * **[必应 | bing.com](https://cn.bing.com/)**
 
 ---
 **[dlpanda]{s}**
-* **[dlpanda](https://www.dlpanda.com)**
+* **[dlpanda | TikTok Video & Photo Downloader](https://www.dlpanda.com)**
 
 ---
 **[EngLearner]{s}**
