@@ -1683,6 +1683,23 @@ f
     - [原创AI武侠剧丨隐姝 第四集 无生阴谋初浮现，隐姝远赴华山巅 | Min: 13:58 | 2026.12.08 | 004](https://v.douyin.com/M47NoO0wzbM/)
 
 ---
+**[AAAAAIGC]{g}**
+* **[AAAAAIGC | 愛在家折騰各種東西，發布 4A 級 aigc 作品 | YTB](https://www.youtube.com/@CNAI%E6%98%A0%E7%94%BB/videos)**
+  - [Hidden Beauty Chapter 1 + Side Story World Setting](https://www.youtube.com/watch?v=xDvqqhXyZlI)
+  - [Hidden Beauty Chapter 2](https://www.youtube.com/watch?v=UgfNu1HXbz4)
+  - [Hidden Beauty Chapter 3](https://www.youtube.com/watch?v=PRuh8-HXdtg)
+  - [Hidden Beauty Chapter 4](https://www.youtube.com/watch?v=ztDltV5KeK4)
+
+---
+**[myvids]{g}**
+* **[myvids | 624subscribers | YTB](https://www.youtube.com/@myvids4620/videos)**
+
+  ---
+  **[红楼梦之太虚幻境]{g}**
+    - [第1集：红楼梦之太虚幻境第一集正片](https://www.youtube.com/watch?v=KoPA1PobkEk)
+    - [第8集：红楼梦之太虚幻境第八集正片](https://www.youtube.com/watch?v=-GM-y8b5Uf8)
+
+---
 ### 0061. 深维-AIGC
 **[深维-AIGC]{s}**
 * **[深维-AIGC | 💻AIGC设计师 抖音独家 I 爱好随便画画 随意摄影 | 叁佰章 | Douyin](https://v.douyin.com/jzhQx_V62WQ/)**
