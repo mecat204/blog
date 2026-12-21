@@ -30,7 +30,9 @@
   - **[How to edit like Natalie Lynn](https://www.youtube.com/watch?v=HAWUnGAUalc)**
   - **[These 3 Rules Reinvented the Vlog | Ft. LifeOfRiza](https://www.youtube.com/watch?v=zO9AuCxV4Jg)**
 
+
 ---
+### 0001. Isabel Paige
 **[Isabel Paige]{e}**
 * **[Isabel Paige | 953K subscribers |  YTB](https://www.youtube.com/@isabel_paige)**
   - [The Hardest Days of Winter](https://www.youtube.com/watch?v=jNqhUIYZM8Q)
@@ -46,11 +48,13 @@
   - [雪花轻吻山巅，咖啡暖手 炉火旁，冬日的仙境悄然绽放 踏雪觅果，阳光洒落心间 这十一月的清晨，藏着治愈的温柔](https://v.douyin.com/PokajBVenxU/)
 
 ---
+### 0001. Natalie Lynn
 **[Natalie Lynn]{e}**
-* **[Natalie Lynn | making movies out of my life experiences | 863K subscribers | YTB](https://www.youtube.com/@nataliexlynn/videos)**
+* **[Natalie Lynn | making movies out of my life experiences | 862K subscribers | YTB](https://www.youtube.com/@nataliexlynn/videos)**
   - [I Was Free In This Moment.](https://www.youtube.com/watch?v=XLItXCpBJvQ)
 
 ---
+### 0001. Life Of Riza
 **[Life Of Riza]{e}**
 * **[Life Of Riza | 中阶 | Life lessons | 1.05M subscribers | YTB](https://www.youtube.com/@LifeOfRiza)**
   - [For those feeling behind in life](https://www.youtube.com/watch?v=4M6Ykqw26TI)
