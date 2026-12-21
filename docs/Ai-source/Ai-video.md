@@ -61,6 +61,7 @@
 ### 0001. 星尘旅馆·Canada
 **[星尘旅馆]{s}**
 * **[星尘旅馆 | Never stop dreaming. | 4K | 原创AI视频 - 科幻/巨物/视听美学 | 伍佰章 | Douyin](https://v.douyin.com/ZDZ4y4ZENfA/)**
+
   ---
   **[list]{g}**
     - [深渊代谢体的觉醒](https://v.douyin.com/0tAjAT04xBo/)
@@ -424,6 +425,7 @@ f
 ### 0011. 幻月阁
 **[༺幻月阁༻]{s}**
 * **[༺幻月阁༻ | AI原创修仙短剧，以数字技术重构仙侠想象。| 伍佰章 | Douyin](https://v.douyin.com/6k2EO7q0soU/)**
+  - [韩立修仙来时路。](https://v.douyin.com/GsmkwLFjF4M/)
 
   ---
   **[001. 仙子的科技仙途]{g}**
@@ -3530,6 +3532,7 @@ f
   - [桂花落满钱庄日，她没嫁进京城，却换来城外一城炊烟](https://v.douyin.com/Qjr9zoAiqRs/)
   - [小青一心护姐姐，偏遇上个不肯放过她的倔和尚](https://v.douyin.com/E-j5Nr_2XoY/)
   - [他奉命下山收妖，却为女妖成了师门逃犯？](https://v.douyin.com/uzjJPLK_V0k/)
+  - [他等了她整整五十年，可她真的穿着嫁衣来了，他却不敢娶了…](https://v.douyin.com/5vmTETQaL44/)
 
 ---
 ### 0176. 眉川伊芙琳
@@ -3659,9 +3662,14 @@ f
 
   ---
   **[001.侠客江湖]{g}**
+    - [剑修阿蕾奇诺 | 005](https://v.douyin.com/CceCOjtrqIA/)
     - [成女武侠 | 申鹤 阿蕾奇诺 丝柯克 | 038](https://v.douyin.com/gN9ciiFJ-hQ/)
     - [这是谁家的小师妹 | 芙宁娜 胡桃 甘雨| 039](https://v.douyin.com/DBSysWO4fRs/)
     - [这是谁家的小师弟 | 魈 温迪 枫原万叶 | 040](https://v.douyin.com/yp0Y_cnGqdQ/)
+
+  ---
+  **[002.王小美]{g}**
+    - [出门当然要有家长陪伴 | 026](https://v.douyin.com/agHglURqouw/)
 
 ---
 ### 0188. 光遇AIGC
@@ -4005,6 +4013,7 @@ f
   - [陈巧倩, 回忆韩师弟](https://v.douyin.com/ckslqddYx8E/)
   - [红拂, 云露：我不信你心里没我](https://v.douyin.com/PVv-7KCRMbc/)
   - [董萱儿：或许这次可以放下了 | Min: 04:24](https://v.douyin.com/h6WNO10mk-M/)
+  - [慕沛灵婚礼 心魔劫彩蛋](https://v.douyin.com/BeNCxky1eEk/)
 
 ---
 ### 0218. MJ的脑洞世界
@@ -4199,6 +4208,55 @@ f
 
     ---
     - [我走过山时，山不说话。 我路过海时，海不说话。| 05:44 | 036](https://v.douyin.com/w4OcioOu9aM/)
+
+---
+### 0232. 陌筱晨·凡人二创
+**[陌筱晨-AI二创]{s}**
+* **[陌筱晨-AI二创 | 二创小作坊🔥 | YTB](https://v.douyin.com/jJFcZqQbYg0/)**
+
+  ---
+  **[001.豆姐修仙传]{g}**
+    - [起猛了！豆包大战claude！所谓AI第一人，也不过…… | Min: 01:06 | 001](https://v.douyin.com/oNnf82Y7YEg/)
+
+    ---
+    - [豆包大战Claude丨②：克劳德小姐居然扬言要蒸馏豆包 | Min:02:22 | 002](https://v.douyin.com/MozHCXPyGCk/)
+
+    ---
+    - [豆包大战Claude丨③：这就是馏姬蒸馍功 | 003](https://v.douyin.com/ttsRzOi9xfs/)
+
+    ---
+    - [大肥鱼的劝导：豆姐，你有见过哪个大模型靠蒸馏登上榜首的 | 004](https://v.douyin.com/jTQmKQRdEPM/)
+
+---
+### 0234. 落了白
+**[落了白]{s}**
+* **[落了白 | AI原创短片 三国耗尽英雄气 你见过人类群星闪耀吗 没见过, 那不妨看看三国](https://v.douyin.com/liDI5-Fa5bU/)**
+
+  ---
+  **[落了白]{g}**
+    - [刘禅的成长都有谁为他撑过伞](https://v.douyin.com/VlcjRrzNLQM/)
+
+---
+### 0235. 若为_修仙录·凡人二创
+**[若为_修仙录]{s}**
+* **[若为_修仙录 | 执笔述凡修烟火，煮茶待同路知己。| 佰章 | Douyin](https://v.douyin.com/xANouDv4FL4/)**
+
+  ---
+  **[001.凡人烟火]{g}**
+    - [宋玉减肥记2: 全宗躺平我最卷 | Min: 04:54 | 001](https://v.douyin.com/TgQ6ThpN7ZI/)
+
+    ---
+    - [梅凝浮生记 第一集【凡人修仙传】 孤栖南土寻仙路，一步尘霜一步难。 千山独行无归处，一身风雪压残骨。 韩立离开，紫灵告别；孑然一身的梅凝终究还是要面对修仙世界的浮沉。然而仙途也并非康庄大道。| Min: 05:37 | 002](https://v.douyin.com/joCrVhkVkBA/)
+
+---
+### 0236. 是李李呀
+**[是李李呀]{s}**
+* **[是李李呀 | 佰章 | Douyin](https://v.douyin.com/aQMp3iDFi-M/)**
+
+  ---
+  **[001.道士下山]{g}**
+     - [身披道袍，心守家国](https://v.douyin.com/MIXUvpK_HY8/)
+     - [玄门修士，从不负三清，亦不负苍生]{lb}
 
 ---
 ### 0300. YTB-Ai漫剧
