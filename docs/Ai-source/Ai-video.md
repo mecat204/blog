@@ -1684,7 +1684,7 @@ f
 
 ---
 **[AAAAAIGC]{g}**
-* **[AAAAAIGC | 愛在家折騰各種東西，發布 4A 級 aigc 作品 | YTB](https://www.youtube.com/@AAAAAIGC/videos)**
+* **[AAAAAIGC | 愛在家折騰各種東西，發布 4A 級 aigc 作品 | 44.7K | YTB](https://www.youtube.com/@AAAAAIGC/videos)**
   - [Hidden Beauty Chapter 1 + Side Story World Setting](https://www.youtube.com/watch?v=xDvqqhXyZlI)
   - [Hidden Beauty Chapter 2](https://www.youtube.com/watch?v=UgfNu1HXbz4)
   - [Hidden Beauty Chapter 3](https://www.youtube.com/watch?v=PRuh8-HXdtg)
