@@ -27,9 +27,10 @@
   - [GPT推荐站点](技术栈/0007.GPT推荐站点)
 
 ---
-* **科普·财经**
-  - [科普](科普·财经/科普)
-  - [财经](科普·财经/财经)
+* **科普·政经**
+  - [科普](科普·政经/科普)
+  - [财经](科普·政经/财经)
+  - [时政](科普·政经/时政)
 
 ---
 * **X.com**
@@ -280,7 +281,6 @@
   - [readme](Collection/readme)
   - [Todaytask](Collection/Todaytask)
   - [时政](Collection/时政)
-  - [信息财经](Collection/信息财经)
   - [tips](Collection/tips)
   - [问小白](Collection/问小白)
   - [古今文学](Collection/古今文学)
