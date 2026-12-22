@@ -2399,6 +2399,22 @@ f
     - [江湖 I 难念的经 江湖，是刀光剑影的人间，也是烟火浮沉的俗世。有快意恩仇的侠客，有诡谲难测的人心，有相逢时把酒言欢，也有离别后山河远隔。这里既有一诺千金的信义，也有尔虞我诈的算计；既有仗剑天涯的潇洒，也有身不由己的苦楚。快意与遗憾交织，热血与沧桑并存，世人踏遍千山万水，终在这滚滚红尘里，书写属于自己的爱恨与浮沉。| 003](https://v.douyin.com/KAKrGDEHvtc/)
 
 ---
+### 0094. 诗里千行
+**[诗里千行]{s}**
+* **[诗里千行 | Ai梦幻演绎 与君共赏诗中世界 泽无水，困，君子以致命隧志 | 伍佰章 | Douyin](https://v.douyin.com/cIQUl31MZMo/)**
+  - [李煜 VS 李清照，千古愁思巅峰对决](https://v.douyin.com/pH62a5KhWSo/)
+
+  ---
+  **[001.为什么说少年的心气是不可再生之物]{g}**
+    - [哪句诗，在多年后正中你的眉心 | 001](https://v.douyin.com/nl7PgJbuHrU/)
+    - [韶华不为少年留，恨悠悠，几时休 | 002](https://v.douyin.com/8V_vn7gT87U/)
+    - [终不似，少年游 | 003](https://v.douyin.com/5es-DGhn07g/)
+    - [劝君莫惜金缕衣，劝君惜取少年时 | 004](https://v.douyin.com/pZUR6LIN47g/)
+    - [终不似，少年游 | 005](https://v.douyin.com/Q77Uaj-vEOQ/)
+    - [春风若有怜花意，可否许我再少年 | 006](https://v.douyin.com/MLl7v75yyJc/)
+    - [花有重开日，人无再少年 | 007](https://v.douyin.com/K0NTHDJd9KI/)
+
+---
 ### 0095. 小小小瀛·凡人二创
 **[小小小瀛]{s}**
 * **[小小小瀛 | 栏目｜凡人修仙传写实风格二创 | 佰章 | Douyin](https://v.douyin.com/S_x2ZqiLXqI/)**
@@ -4053,6 +4069,10 @@ f
   - [红拂, 云露：我不信你心里没我](https://v.douyin.com/PVv-7KCRMbc/)
   - [董萱儿：或许这次可以放下了 | Min: 04:24](https://v.douyin.com/h6WNO10mk-M/)
   - [慕沛灵婚礼 心魔劫彩蛋](https://v.douyin.com/BeNCxky1eEk/)
+
+  ---
+  - [慕沛灵心魔劫]{g}
+     * [慕沛灵心魔劫 爱若卑微，不要也罢。| Min: 06:30 | 001](https://v.douyin.com/C1K-MhCkMoY/)
 
 ---
 ### 0218. MJ的脑洞世界

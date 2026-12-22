@@ -1246,9 +1246,16 @@
   - [故人何曾归 萍末 归终7.4](https://v.douyin.com/jLv0LJdgenM/)
 
 ---
+### 1005. 杏之干·GenshinImpact
+**[杏之干]{e}**
+* **[杏之干·Cosplay| 伍佰章 | Douyin](https://v.douyin.com/old4fKr0Ogo/)**
+  - [丝柯克](https://v.douyin.com/j87lTVewqiM/)
+  - [原神木偶 桑多涅](https://v.douyin.com/ML8_TvtiKdQ/)
+
+---
 ### 9999. Download
 **[dlpanda]{s}**
-* **[dlpanda](https://www.dlpanda.com)**
+* **[dlpanda | TikTok Video & Photo Downloader](https://www.dlpanda.com)**
 
 ---
 ![alt text](https://upload-bbs.miyoushe.com/upload/2022/11/01/266607709/6cc988d046df34315681e50f9c9f299c_1259576169906078498.PNG?x-oss-process=image//resize,s_600/quality,q_80/auto-orient,0/interlace,1/format,png)

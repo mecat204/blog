@@ -53,9 +53,11 @@
   - [原神空月之歌 · 尼可](https://v.douyin.com/gF9sl3JrgJw/)
 
 ---
+### 0002. 杏之干·GenshinImpact
 **[杏之干]{e}**
-* **[杏之干 · Cosplay| 贰佰章 | Douyin](https://v.douyin.com/old4fKr0Ogo/)**
+* **[杏之干·Cosplay| 伍佰章 | Douyin](https://v.douyin.com/old4fKr0Ogo/)**
   - [丝柯克](https://v.douyin.com/j87lTVewqiM/)
+  - [原神木偶 桑多涅](https://v.douyin.com/ML8_TvtiKdQ/)
 
 ---
 **[鸿紫本草文化]{e}**
