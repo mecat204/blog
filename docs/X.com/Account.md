@@ -313,6 +313,11 @@
     - [Sip 细品 — macOS 原生全模态 AI 信息学习与创作工作台](https://sip.qiaomu.ai)
 
 ---
+### 0015. Zach Yang
+**[Zach Yang]{s}**
+* **[Zach Yang | Building global partnerships in service robotics, smart hotels, and AI automation | 云迹科技在服务机器人、智慧酒店和人工智能自动化领域建立全球合作伙伴关系](https://x.com/YangzThu)**
+
+---
 ### 0016. Romain Simon
 **[Romain Simon]{s}**
 * **[Romain](https://x.com/romainsimon)**
