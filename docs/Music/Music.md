@@ -2128,6 +2128,12 @@
   - [在人海之中找到了你 一切都变得有了意义 | 001](https://v.douyin.com/smv55wLLd0o/)
 
 ---
+### 3006. 祝酒
+**[祝酒]{e}**
+* **[祝酒 啦啦啦～ 直播 | 19:30](https://v.douyin.com/Y169YarButA/)**
+  - [龙人当兴！ | 虞美人](https://v.douyin.com/QaSEMOwoyyQ/)
+
+---
 ### 9999. Music·Course
 **[AlgerMusicPlayer]{s}**
 * **[AlgerMusicPlayer | music | software](https://github.com/algerkong/AlgerMusicPlayer)**

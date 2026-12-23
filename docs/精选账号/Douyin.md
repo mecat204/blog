@@ -492,6 +492,7 @@
   - [依旧驯服上嘴唇 | 有何不可 | 明日方舟终末地 | 终末地三测](https://v.douyin.com/xpW2_7KUOuk/)
 
 ---
+### 2025. 失眠看月亮
 **[失眠看月亮]{e}**
 * **[失眠看月亮 | 陕西甜妹  | 佰章 | Douyin](https://v.douyin.com/LpVKslT8CFY/)**
   - [我将拥护西安为"mó dū"](https://v.douyin.com/OaSPxZObmMo/)
@@ -504,6 +505,7 @@
   - [你恋爱不跟西安女娃谈有撒意思 安？](https://v.douyin.com/m7cEta6WDog/)
   - [信我是甜妹还是信钟楼能发射 | 我是真没招了](https://v.douyin.com/stghsxvKtfY/)
   - [我们陕西人就是这么有意思](https://v.douyin.com/fbLA6kf8Jrc/)
+  - [TAT crush这辈子收不chuó这报备视频](https://v.douyin.com/SXOZGtpgD5I/)
 
 ---
 **[奶思兔咪鱿]{e}**
@@ -670,10 +672,22 @@
   - ["渡人，渡己" | 摄影 | 胶片 | 拍出电影感](https://v.douyin.com/c62IgYUdKRk/)
 
 ---
+### 2025. 和平猫猫¹²¹⁴·搞怪
 **[和平猫猫¹²¹⁴]{e}**
 * **[和平猫猫¹²¹⁴ | 佰章 | Douyin](https://v.douyin.com/BcAaclPxPA4/)**
   - [原来只有男生才能get到这种...你有没有可乐喝](https://v.douyin.com/BozWiRGiQqE/)
   - [想给她个惊喜的... | 2026.11.25](https://v.douyin.com/DL-lahd1iFo/)
+
+---
+**[小猫爪子啊¹²¹⁴·搞怪]{e}**
+* **[小猫爪子啊¹²¹⁴ | 爱播@和平猫猫¹²¹⁴ | 佰章 | Douyin](https://v.douyin.com/kmpLqSIevSs/)**
+  - [给你们表演个绝活](https://v.douyin.com/MNQjtaobOFk/)
+
+---
+### 2025. 妍子吖·搞怪
+**[妍子吖]{e}**
+* **[妍子吖 | 爱生活 爱音乐， 对口型唱歌， 谢谢优秀的你还关注了我 | 仟章 | Douyin](https://v.douyin.com/ArG0GK9Ba-A/)**
+  - [诵经念佛原来是这么个意思哈、明白了明白了](https://v.douyin.com/n4lCWmvYXUs/)
 
 ---
 **[九才小白]{e}**
