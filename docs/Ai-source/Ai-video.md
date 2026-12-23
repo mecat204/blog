@@ -239,6 +239,15 @@
     - [祝你今晚有月亮看 | Min: 02:50 | 003](https://v.douyin.com/Y6_LDVSF510/)
 
 ---
+### 0005. AI Talk
+**[AI Talk]{s}**
+* **[AI Talk | I'm HQ, the founder of AI.TALK — a media brand dedicated to creating IP and interactive storytelling using AIGC. 我是 HQ，AI.TALK 的创始人，AI.TALK 是一个致力于使用 AIGC 创造 IP 和互动故事讲述的媒体品牌。We're based in Japan and open to all brand and commercial collaborations: 我们的总部位于日本，对所有品牌和商业合作开放](https://www.youtube.com/@AITalk4/videos)**
+  - [Another storyWeave | YURI's First AI Opera — Frankenstein Reimagined, 另一个故事编织 |尤里的第一部人工智能歌剧——重新想象的弗兰肯斯坦](https://www.youtube.com/watch?v=0YN7c6YmLR8)
+
+  ---
+  - [我喜欢我 “I Like Me” — YURI x vivo Collaboration Single](https://www.youtube.com/watch?v=8Rp2eyYCFqE)
+
+---
 ### 0006. 豆豆双语岛
 **[豆豆双语岛]{s}**
 * **[豆豆双语岛 | 原创英语故事视频 看寓言故事学英语 小故事大道理 | 叁佰章 | Douyin](https://v.douyin.com/s86SA_SrYFw/)**

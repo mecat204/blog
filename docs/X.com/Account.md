@@ -310,7 +310,34 @@
   ---
   **[向阳乔木]{g}**
     - [向阳乔木·做更多事，让更多人知道 qiaomu.ai](https://www.qiaomu.ai/)
+
+    ---
     - [Sip 细品 — macOS 原生全模态 AI 信息学习与创作工作台](https://sip.qiaomu.ai)
+
+---
+### 0015. 汗青 HQ·尤里
+**[汗青 HQ]{s}**
+* **[汗青 HQ | AIGC | Arts | AI-IP creation | Virtual Idols | AI Interactive Storytelling](https://x.com/hq4ai)**
+
+  ---
+  **[尤里]{s}**
+    - [AI Talk](https://www.youtube.com/@AITalk4)
+      * [Another storyWeave | YURI's First AI Opera — Frankenstein Reimagined, 另一个故事编织 |尤里的第一部人工智能歌剧——重新想象的弗兰肯斯坦](https://www.youtube.com/watch?v=0YN7c6YmLR8)
+
+    ---
+    * [我喜欢我 “I Like Me” — YURI x vivo Collaboration Single](https://www.youtube.com/watch?v=8Rp2eyYCFqE)
+
+---
+### 0015. 歸藏(guizang.ai)
+**[歸藏(guizang.ai) | 关注人工智能、LLM 、 AI 图像视频和设计（Interested in AI, LLM, Stable Diffusion, and design）]{s}**
+  - [歸藏 Guizang · 产品设计师、AI 内容创作者、开源作者](https://www.guizang.ai/)
+    * [浮生一隅](https://www.guizang.ai/isle)
+
+  ---
+  * [物隐山门](https://wuyin-shanmen.op7418.chatgpt.site/)
+
+  ---
+  * [Next Token |词元之外](https://nexttoken.tv/)
 
 ---
 ### 0015. Zach Yang
@@ -925,6 +952,14 @@
     - [i8K影视导航](https://i8k.tv/)
     - [GoFilm](https://github.com/ProudMuBai/GoFilm)
       * [m.mubai.link](https://m.mubai.link/index)
+
+---
+### 9984. 比特喵.AI·壁纸·资源
+**[比特喵.AI]{s}**
+* **[赛博观察员，Web3+AI，认知升级，资源分享 | 搞钱是第一目标，喜欢叨逼叨。](https://x.com/bitmeowAI)**
+
+  **[Lively Wallpaper类似]{s}**
+    - [frame-rust v3.0.0](https://github.com/aliumutidiz/frame-rust)
 
 ---
 ### 9985. komal sharma

@@ -41,7 +41,12 @@
 ---
 ### 0004. 热门榜单
 **[热门榜单]{s}**
+
+---
+**[向阳乔木]{g}**
 * **[向阳乔木](https://www.qiaomu.ai/)**
+
+---
 * **[Acorn—讲人话的实用AI资讯](https://readacorn.com/zh)**
 * **[今日热榜](https://tophub.today)**
 * **[NewsNow](https://newsnow.busiyi.world/)**
@@ -50,7 +55,12 @@
 * **[Latent Space](https://latent.space)**
 * **[Trending across the web — Weibo, Zhihu, Bilibili, Douyin &amp; more, refreshed live (2026) | UApiPro](https://uapis.cn/en/hotboard)**
 * **[Github中文社区](https://gitcn.org/)**
+
+---
+**[HelloGithub]{g}**
 * **[HelloGithub](https://hellogithub.com/)**
+  - [AlgerMusicPlayer](https://hellogithub.com/en/repository/algerkong/AlgerMusicPlayer)
+
 * **[X榜单](https://xbangdan.com/)**
 * **[百度指数](https://index.baidu.com)**
 
@@ -76,7 +86,16 @@
 * **[Pixabay - 6.3 million+ Stunning Free Images to Use Anywhere - Pixabay](https://pixabay.com)**
 * **[堆糖网 | 高清图片，堆糖，美图壁纸兴趣社区](https://duitang.com)**
 * **[Pexels | Free Stock Photos, Royalty Free Stock Images &amp; Copyright Free Pictures](https://Pexels.com)**
+
+---
+**[站酷ZCOOL]{s}**
 * **[站酷ZCOOL - 设计师们都在站酷](https://zcool.com.cn)**
+
+---
+**[动态壁纸]{s}**
+* **[lively-community/lively](https://github.com/lively-community/lively)**
+  - [lively-community/lively](https://github.com/lively-community/lively/releases)
+  - [Lively Wallpaper](https://livelywallpaper.net/)
 
 ---
 ### 0008. 文案写作
