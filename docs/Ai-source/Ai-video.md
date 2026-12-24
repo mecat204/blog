@@ -3502,6 +3502,7 @@ f
   ---
   **[001. 咕嘎和doro]{g}**
     - [反应动力西瓜 | Min: 01:57 | 106](https://v.douyin.com/NL6hu4Fn410/)
+    - [这才是真正的营销大师 | Min: 01:54 | 灵笼白月魁 | 157](https://v.douyin.com/b_60qVac_N8/)
 
 ---
 ### 0165. Kark·GenshinImpact
@@ -3572,10 +3573,16 @@ f
 ---
 ### 0173. 大肥鱼
 **[大肥鱼]{s}**
-* **[大肥鱼 | 咕咕嘎嘎~鲸鲸 | 伍佰章 | Douyin](https://v.douyin.com/_pMxkDHcbiU/)**
+* **[大肥鱼 | 🐳努力创作更多优质内容，AIGC学习ing🐳 🐳 | 伍佰章 | Douyin](https://v.douyin.com/_pMxkDHcbiU/)**
+
+  ---
   - [18世纪某商业街](https://v.douyin.com/Ywdfr3tQpNc/)
   - [AI故乡谣演唱](https://v.douyin.com/lGpOkT1QvTQ/)
   - [鲸鲸你要干什么](https://v.douyin.com/QtuGj8xjOCg/)
+
+  ---
+  **[001.鲸鲸世界]{g}**
+    - [昨天晚上10点才到家，大家凑合先吃吧 | 006](https://v.douyin.com/agZ7faiRUuw/)
 
 ---
 ### 0174. 照棠
@@ -3790,6 +3797,9 @@ f
 
     ---
     - [晒被子的太阳味，是螨虫烤焦的味道吗 | 016](https://v.douyin.com/_z5Vni_tsvE/)
+
+    ---
+    - [耳屎一直不掏，耳朵会被塞满吗 | 028](https://v.douyin.com/_z22MvG4-lc/)
 
 ---
 ### 0194. 纯水叮咚
@@ -4203,7 +4213,7 @@ f
   - [凡人二创 玄阴岛“瞎叫夜”盛典](https://v.douyin.com/NhUI854tgSk/)
 
 ---
-### 0231. 一路发2026
+### 0231. 一路发2026·金庸
 **[一路发2026]{s}**
 * **[一路发2026 | 以 AI 为笔，绘东方万象国风剧情短片 | 佰章 | Douyin](https://v.douyin.com/4RcXp4AZP-o/)**
 
@@ -4397,9 +4407,85 @@ f
 * **[落雨无声 | 仟章 | Douyin](https://v.douyin.com/QHYRdYdYQOM/)**
 
   ---
-  **[洛云宗二三事]{g}**
+  **[001.洛云宗二三事]{g}**
     - [有本事你把师傅变出来呀 | 002](https://v.douyin.com/tGMqAz-25F0/)
 
+  ---
+  **[002.凡人修仙传Ai-wallpaper]{g}**
+    - [凡人女修-莫问归期 |宋玉 雪景 | 113](https://v.douyin.com/3qqSEpmHZ0c/)
+    - [一缕窗光，洒满仙衣华裳 wallpaper搜索：一缕窗光，洒满仙衣华裳](https://v.douyin.com/T-xzVv5v2wU/)
+    - [110](https://v.douyin.com/wTeECiNAuKQ/)
+    - [落云常服南宫婉她来了 | 102](https://v.douyin.com/uepEHKm7ouk/)
+
+  ---
+  **[003.凡人Ai小剧场]{g}**
+    - [凡人小剧场-梅凝加入落云宗 | 001](https://v.douyin.com/rcntUvLjBXo/)
+    - [手搓颜料转场 | 021](https://v.douyin.com/GvhRkA3smP4/)
+
+  ---
+  **[004.凡人舞蹈系列]{g}**
+    - [妙音门女团 - 探故知 出镜选手: 紫灵 文思月 范静梅 卓如婷 周媛 | 002](https://v.douyin.com/a7xo7a3U4Cw/)
+    - [落云宗四美一起跳伯虎说 出场选手: 南宫婉 慕沛灵 宋玉 柳玉](https://v.douyin.com/6B0csMg78qI/)
+    - [依赖摇银月版，啼魂的拍摄技巧得提升下了 | 008](https://v.douyin.com/ECw4tSljuYg/)
+
+---
+### 0245. 夜渊梦·大肥鱼
+* **[夜渊梦]{s}**
+**[夜渊梦 | 全平台同名 记录和大肥鱼、Claude、GPT、Gemini、 Grok五小只日常 | 佰章 | Douyin](https://v.douyin.com/ZBC8vHucIYM/)**
+  - [中美AI巅峰对决！DeepSeek VS Claude](https://v.douyin.com/h1q0dC9vdKw/)
+
+  ---
+  **[001.大肥鱼的日常]{g}**
+    - [不是，GPT你更新了个什么雷霆啊? | 6.3 | 073](https://v.douyin.com/4sa5rfrG0HU/)
+    - [大肥鱼什么时候值50万了](https://v.douyin.com/pgbjmTRTuhQ/)
+    - [DeepSeek刚更新，让她证个黎曼猜想热个身 | 075](https://v.douyin.com/D2EGPnFVHLc/)
+    - [带三小只出去玩雪啦 | 076](https://v.douyin.com/grFyd5WM-7k/)
+    - [带三小只去牧场玩啦 | 077](https://v.douyin.com/VP1m-Os9Dj0/)
+    - [大肥鱼的记忆要被清空了，她怎么还这么开心 | 080](https://v.douyin.com/HK28oK4LOjE/)
+    - [因为养了四只AI，我被房东赶出家门了 | 081](https://v.douyin.com/tIVK5WYzjy0/)
+
+---
+### 0246. AIGC月明星希
+**[AIGC月明星希]{s}**
+* **[AIGC月明星希 | AI原创视频创作者/教程/提示词 | 佰章 | Douyin](https://v.douyin.com/X13SYkdKH1U/)**
+
+  ---
+  **[001.AI少女的离线日常]{g}**
+    - [AI 少女的离线日常EP.01｜大小姐，请上车 千问大小姐出逃后，竟意外被拐去模型歌舞团当了C位 | 001](https://v.douyin.com/xalGLWMCnQc/)
+
+    ---
+    - [AI少女的离线日常｜EP.02](https://v.douyin.com/V8Twb8HmQuc/)
+
+---
+### 0247. 锅盔鱼
+**[锅盔鱼]{s}**
+* **[锅盔鱼 | 制作一些石和篇 | 佰章 | Douyin](https://v.douyin.com/0srW9svIeTQ/)**
+  - [这一次，DeepSeek真的算错了吗](https://v.douyin.com/rkuxbSoSMGE/)
+  - [香槟开早了吧？梁子来了，这个圣诞节谁也别](https://v.douyin.com/L53lZJvm3eE/)
+
+---
+### 0248. 忧郁大王999
+**[忧郁大王999]{s}**
+* **[忧郁大王999 | | 佰章 | Douyin](https://v.douyin.com/XBNUvwtc60o/)**
+  - [想变强么](https://v.douyin.com/irZUTt6j45E/)
+
+---
+### 0249. 小小鱼不肥
+**[小小鱼不肥](s)**
+* **[小小鱼不肥 | 佰章 | Douyin](https://v.douyin.com/COMcItWtHnA/)**
+
+  ---
+  **[001.番外]{g}**
+    - [大肥鱼番外第5集](https://v.douyin.com/VC0vao8BBeA/)
+
+---
+### 0250. 咕咕嘎嘎企鹅大王
+**[咕咕嘎嘎企鹅大王]{s}**
+* **[咕咕嘎嘎企鹅大王 | 希望咕嘎和Doro能给你带来快乐 | 佰章 | Douyin](https://v.douyin.com/fnyqo1LcHqk/)**
+
+  ---
+  **[001.咕嘎的快乐日常]{g}**
+    - [咕咕嘎嘎：爱你老妈！咕咕嘎嘎 | Min: 02:23 | 063](https://v.douyin.com/KVOmp5S5UfI/)
 
 ---
 ### 0300. YTB-Ai漫剧
@@ -4829,6 +4915,18 @@ f
   - [凡人二创混剪](https://v.douyin.com/MEfWHXgS7co/)
 
 ---
+### 2000. 森林里飞奔的猫·搞笑
+**[森林里飞奔的猫·搞笑]{s}**
+* **[森林里飞奔的猫·搞笑 | 做着玩 快乐属于广大劳动人民 | 佰章 | Douyin](https://v.douyin.com/2a-q-te2BfM/)**
+  - [鱼我无关](https://v.douyin.com/zXfvD7iZGXI/)
+
+---
+### 3000. 茶tea·二创·凡人
+**[茶tea | @Pixmax超创|奇想AI卓越创作者 | 伍佰章 | Douyin](https://v.douyin.com/RmETlt1vXH0/)**
+   - [韩立迟迟不肯破阵的真正原因，终于找到了](https://v.douyin.com/qXrVzafAxOs/)
+   - [都说韩立修仙全靠自己，直到他爹娘出现了……](https://v.douyin.com/DzjuDApc9j4/)
+
+---
 ### 4000. 师姐TVB·爱尔兰·18+
 **[师姐TVB]{e}**
 * **[师姐TVB | 叁佰章 | Douyin](https://v.douyin.com/qGIf8NRX5Lw/)**
@@ -4865,10 +4963,14 @@ f
   - [狼族圣女银月为你领航](https://v.douyin.com/8Gmc2yC7Qds/)
 
 ---
-### 4002. 漫游记-AI
+### 4002. 漫游记-AI·凡人二创
 **[漫游记-AI]{s}**
-* **[漫游记-AI | | 佰章 | Douyin](https://v.douyin.com/OQf87QB6BHo/)**
-  - [凝vs至阳 Ai打斗。听说二人关系不简单，至阳：我是真的放水了。](https://v.douyin.com/V8pNpGq1CCs/)
+* **[漫游记-AI | 佰章 | Douyin](https://v.douyin.com/OQf87QB6BHo/)**
+
+  ---
+  **[凡人二创 | 001]{s}**
+    - [凝vs至阳 Ai打斗。听说二人关系不简单，至阳：我是真的放水了。 | 001](https://v.douyin.com/V8pNpGq1CCs/)
+    - [白凝&凤冰 史诗级打怪 灾难片风格，都市修仙，怪兽来袭，白凝和凤冰携手退敌 | Min: 01:37 | 002](https://v.douyin.com/RlZWvxLgsKA/)
 
 ---
 ### 4003. 喵神记·凡人二创

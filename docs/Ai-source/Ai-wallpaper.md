@@ -17,9 +17,15 @@
   - **[站酷插画师](https://www.zcool.com.cn/search/image?album=ZMjM4MDU1OTA4_2)**
 
 ---
+**[动态壁纸]{s}**
+* **[lively-community/lively](https://github.com/lively-community/lively)**
+  - [lively-community/lively](https://github.com/lively-community/lively/releases)
+  - [Lively Wallpaper](https://livelywallpaper.net/)
+
+---
 ### 0001. MosaicEcho马赛回声
 **[MosaicEcho马赛回声]{s}**
-* **[MosaicEcho马赛回声 | AI-Images | 复古未来主义 |先锋视角 | 多元融合 | 时间以及 | 深度传播 | 五百章 | Douyin](https://v.douyin.com/NC-kYJUf7HA/)**
+* **[MosaicEcho马赛回声 | AI-Images | 复古未来主义 |先锋视角 | 多元融合 | 时间以及 | 深度传播 | 伍佰章 | Douyin](https://v.douyin.com/NC-kYJUf7HA/)**
   - [大梦初醒：东方美学最极致的压迫感。](https://v.douyin.com/w1cUnK4oTPk/)
   - [失重的东方美学。| **复古未来主义**](https://v.douyin.com/WzWPPzz37aY/)
   - [你是龙，为何甘愿为马](https://v.douyin.com/RAp8Id9tpG4/)
@@ -31,7 +37,12 @@
 ---
 ### 0002. 落雨无声
 **[落雨无声]{s}**
-* **[落雨无声 | 4K | 凡人 |日常分享自己的AI绘画壁纸和动画 | 二百章 | Douyin](https://v.douyin.com/ZZ4DOVwC8Kg/)**
+* **[落雨无声 | 4K | 凡人 |日常分享自己的AI绘画壁纸和动画 | 仟章 | Douyin](https://v.douyin.com/ZZ4DOVwC8Kg/)**
+
+  ---
+  **[LUOYU AI | Seedance2.0 Painting]{lb}**
+
+  ---
   - [水墨思君-慕沛灵 凡人修仙传动态壁纸 | 凡人修仙传 | 慕沛灵 | 水墨 | 4k60帧 | 动态壁纸](https://v.douyin.com/Y-rmbEfBChs/)
   - [雪夜孤巷另一个音乐版本 其实我更喜欢这个BGM多一点 | 国风古韵 | 凡人修仙传 | 汉服雪景 | 超清壁纸 壁纸 | 慕沛灵](https://v.douyin.com/xlcVPZmGvTk/)
   - [沧海飞尘-凡人修仙传女角色AI图集第二期 全网最全凡人修仙传女角色AI图集，认不全没关系，答案在最后 | 凡人修仙传 | 沧海飞尘 | 紫灵 | 手机壁纸 | 即梦AI](https://v.douyin.com/CcKNv7UzJpU/ )
@@ -43,56 +54,38 @@
   - [青裙倚白马，曦光漫林梢 梅凝水墨风动态壁纸](https://v.douyin.com/M7MvzzX3824/)
   - [这些场景，是否曾在你的梦境中出现](https://v.douyin.com/fVJFcrNcPgw/)
 
-  **LUOYU AI | Seedance2.0 Painting**
-
   ---
   **[001. 凡人修仙传静态图文壁纸]{g}**
     - [即梦5.0极致画质下的凡人中登们 | 001](https://v.douyin.com/TyRAX6NpNXM/)
     - [当色彩划过屏幕图文版 | 022](https://v.douyin.com/vLlUs6sIi6E/)
 
   ---
-  **[002. 凡人舞蹈系列]{g}**
-    - [妙音门女团 - 探故知 出镜选手: 紫灵 文思月 范静梅 卓如婷 周媛 | 002](https://v.douyin.com/a7xo7a3U4Cw/)
-    - [落云宗四美一起跳伯虎说 出场选手: 南宫婉 慕沛灵 宋玉 柳玉](https://v.douyin.com/6B0csMg78qI/)
-    - [依赖摇银月版，啼魂的拍摄技巧得提升下了 | 008](https://v.douyin.com/ECw4tSljuYg/)
-
-  ---
-  **[003. 凡人Ai小剧场]{g}**
-    - [凡人小剧场-梅凝加入落云宗 | 001](https://v.douyin.com/rcntUvLjBXo/)
-    - [手搓颜料转场 | 021](https://v.douyin.com/GvhRkA3smP4/)
-
-  ---
-  **[004. 凡人修仙传音乐Ai系列图合集]{g}**
-    - [落英-凡人修仙传 | Music: 落英](https://v.douyin.com/wHibjJzJ-S8/)
-    - [归期-凡人修仙传 | Music: 归期](https://v.douyin.com/5ToJ2xy6M-o/)
-    - [归潮-凡人女角色 | Music: 归潮](https://v.douyin.com/sxWLKsS9RUY/)
-    - [沧海飞尘-凡人修仙传 | Music: 沧海飞尘](https://v.douyin.com/LT9XrcZqEOo/)
-    - [少年不凡-韩立AI情侣图鉴 | Music: 少年不凡](https://v.douyin.com/FKg2BvQpl-E/)
-    - [旅人-韩立服饰套装合集AI写实版 | Music: 旅人-王铮亮](https://v.douyin.com/8kz8YZo39xo/)
-    - [Music: 旅人-王铮亮](https://v.douyin.com/SP0wBxyuPZQ/)
-    - [Music: 不凡-王铮亮](https://v.douyin.com/asOJqYUq5r4/)
-
-  ---
-  **[005. 凡人修仙传高清AI动态壁纸合集]{g}**
+  **[005.凡人修仙传Ai-wallpaper]{g}**
     - [凡人女修4k壁纸合集 | 001](https://v.douyin.com/Ipq2Ds6UTPE/)
     - [将凡人世界重启色彩 | 079](https://v.douyin.com/MJnlKusnYx8/)
     - [将凡人世界重启色彩第二期 | 080](https://v.douyin.com/8wiMqFq0Rww/)
     - [梅凝4K横版循环动态壁纸 | 086](https://v.douyin.com/Hs6HvlFZMAU/)
-
-  ---
-  **[006. 凡人修仙传Ai手办合集]{g}**
-    - [韩立头号小迷妹宋玉手办 | 001](https://v.douyin.com/xOYHQkwGJfg/)
-    - [慕沛灵终究没能过了韩立这个心魔 | 038](https://v.douyin.com/boGRqOLjzN8/)
+    - [凡人女修-莫问归期 |宋玉 雪景 | 113](https://v.douyin.com/3qqSEpmHZ0c/)
+    - [一缕窗光，洒满仙衣华裳 wallpaper搜索：一缕窗光，洒满仙衣华裳](https://v.douyin.com/T-xzVv5v2wU/)
+    - [110](https://v.douyin.com/wTeECiNAuKQ/)
+    - [落云常服南宫婉她来了 | 102](https://v.douyin.com/uepEHKm7ouk/)
 
 ---
 ### 0003. 小婷婷
 **[小婷婷 | 原神]{s}**
-* **[原神 | 雷电将军 | 玛薇卡 | 纳西妲 | 300章](https://v.douyin.com/n2GN6zWIX_Y/)**
+* **[小婷婷✨ | 定制图 | 伍佰章 | Douyin](https://v.douyin.com/VIGlxtExe6Q/)**
+
+  ---
+  **[GenshinImpact]{g}**
+    - [原神 | 雷电将军 | 玛薇卡 | 纳西妲](https://v.douyin.com/n2GN6zWIX_Y/)
 
 ---
 ### 0004. 春夏秋冬都很想你
 **[春夏秋冬都很想你]{s}**
-* **[春夏秋冬都很想你 | AI创作｜4k超清壁纸 百章 | Douyin](https://v.douyin.com/aG2XqDV_QTc/)**
+* **[春夏秋冬都很想你 | AI创作｜4k超清壁纸 | 佰章 | Douyin](https://v.douyin.com/aG2XqDV_QTc/)**
+
+  ---
+  **[LUOYU AI | Seedance2.0 Painting]{lb}**
   - [奇幻美学](https://v.douyin.com/eUQYwDh2FBc/)
   - [视觉震撼 | 梦中的世界 | 心灵奇旅 | 异世界探秘 | ios26壁纸](https://v.douyin.com/mTeNNY2E8RY/)
   - [科幻美学](https://v.douyin.com/fw7g9-k8nAQ/)
@@ -102,7 +95,7 @@
   - [当星云与云海相拥，宇宙的浪漫在人间破晓。这一刻，我们都是银河的拾光者🌌 每一块砖石都刻着岁月的史诗]{g}
 
 ---
-### 0005. 金刚离去 | 国风
+### 0005. 金刚离去·国风
 **[金刚离去]{g}**
 * **[金刚离去 | 脑洞大开 | 五十章 | Douyin](https://v.douyin.com/R1Yy_Cq7Txw/)**
 
@@ -504,7 +497,7 @@
 
 ---
 **[dlpanda]{s}**
-* **[dlpanda](https://www.dlpanda.com)**
+* **[dlpanda | TikTok Video & Photo Downloader](https://www.dlpanda.com)**
 
 ---
 **[EngLearner]{s}**

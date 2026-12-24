@@ -2134,6 +2134,66 @@
   - [龙人当兴！ | 虞美人](https://v.douyin.com/QaSEMOwoyyQ/)
 
 ---
+### 3007. 落雨无声
+**[落雨无声]{s}**
+* **[落雨无声 | 4K | 凡人 |日常分享自己的AI绘画壁纸和动画 | 仟章 | Douyin](https://v.douyin.com/ZZ4DOVwC8Kg/)**
+
+  ---
+  **[001. 凡人修仙传音乐Ai系列图合集]{g}**
+    - [落英-凡人修仙传 | Music: 落英](https://v.douyin.com/wHibjJzJ-S8/)
+    - [归期-凡人修仙传 | Music: 归期](https://v.douyin.com/5ToJ2xy6M-o/)
+    - [归潮-凡人女角色 | Music: 归潮](https://v.douyin.com/sxWLKsS9RUY/)
+    - [沧海飞尘-凡人修仙传 | Music: 沧海飞尘](https://v.douyin.com/LT9XrcZqEOo/)
+    - [少年不凡-韩立AI情侣图鉴 | Music: 少年不凡](https://v.douyin.com/FKg2BvQpl-E/)
+    - [旅人-韩立服饰套装合集AI写实版 | Music: 旅人-王铮亮](https://v.douyin.com/8kz8YZo39xo/)
+    - [Music: 旅人-王铮亮](https://v.douyin.com/SP0wBxyuPZQ/)
+    - [Music: 不凡-王铮亮](https://v.douyin.com/asOJqYUq5r4/)
+
+  ---
+  **[002.凡人修仙传Ai-wallpaper]{g}**
+    - [凡人女修4k壁纸合集 | 001](https://v.douyin.com/Ipq2Ds6UTPE/)
+    - [将凡人世界重启色彩 | 079](https://v.douyin.com/MJnlKusnYx8/)
+    - [将凡人世界重启色彩第二期 | 080](https://v.douyin.com/8wiMqFq0Rww/)
+    - [梅凝4K横版循环动态壁纸 | 086](https://v.douyin.com/Hs6HvlFZMAU/)
+    - [凡人女修-莫问归期 |宋玉 雪景 | 113](https://v.douyin.com/3qqSEpmHZ0c/)
+    - [一缕窗光，洒满仙衣华裳 wallpaper搜索：一缕窗光，洒满仙衣华裳](https://v.douyin.com/T-xzVv5v2wU/)
+    - [110](https://v.douyin.com/wTeECiNAuKQ/)
+    - [落云常服南宫婉她来了 | 102](https://v.douyin.com/uepEHKm7ouk/)
+
+---
+### 6000. 周星星同学
+**[周星星同学]{s}**
+* **[周星星同学 | 摄影纯属个人业余爱好 | 叁佰章 | Douyin](https://v.douyin.com/DNteLegdsJY/)**
+
+  ---
+  **[鲜花和植物]{s}**
+    - [何以解忧 唯有山水 | 妙音鸟 | 070](https://v.douyin.com/jBNS7gGeGPQ/)
+
+    ---
+    - [岁月不及念，一晃又一秋。有人再见，有人再也不见。 这世间总是事事遗憾，但也事事值得 一辈子很短，短到来不及细算 暮然回首，风景依旧在，人已非少年！ 接下来的日子 渐寒，添衣，无病，安好 | 082](https://v.douyin.com/TSXAXz8pLt4/)
+
+---
+### 6001. S.E.N.S.
+**[S.E.N.S.]**
+* **[S.E.N.S. - Topic | 10.4K subscribers | YTB](https://www.youtube.com/channel/UCI8K-zUvQcG60KKk0WeYc4g)**
+
+  ---
+  **[S.E.N.S. 「Palace Memories」OFFICIAL Image Cli]{s}**
+    - [S.E.N.S. 「Palace Memories」OFFICIAL Image Cli](https://www.youtube.com/watch?v=ziZysT49jQc&list=OLAK5uy_m41OLyxXElbkTtgBLB_YbUmDQgnnrd9aM&index=10)
+
+---
+### 6002. Leysin’s bgm world
+**[Leysin’s bgm world]{s}**
+* **[Leysin’s bgm world | Classic BGM Creative Mixed Cut！Focus on the soundtrack | 经典BGM创意混剪！专注配乐](https://www.youtube.com/@leysinsbgmworld2982/videos)**
+  - [天地醉 黃霑 东方不败](https://www.youtube.com/watch?v=d2fWSqPCS0k)
+
+---
+### 6003. DORIS LAU
+**[DORIS LAU]{e}**
+* **[DORIS LAU | 1 subscribers | YTB](https://www.youtube.com/@dorislau8279)**
+  - [【故宮的記憶】從繁華到落幕，三首歌讓你從震撼到淚目](https://www.youtube.com/watch?v=O841ttgdWfA)
+
+---
 ### 9999. Music·Course
 **[AlgerMusicPlayer]{s}**
 * **[AlgerMusicPlayer | music | software](https://github.com/algerkong/AlgerMusicPlayer)**
