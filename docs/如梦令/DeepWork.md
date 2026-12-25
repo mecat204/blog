@@ -379,6 +379,12 @@
   - [02:26:50 114 - Wandering Flight]{lb}
 
 ---
+### 0100. Flow Trigger.
+**[Flow Trigger.]{s}**
+* **[Flow Trigger. | 9.69K subscribers | YTB](https://www.youtube.com/@Flow-Trigger/videos)**
+  - [Fantasy Music for Studying | playlist, 学习幻想音乐|播放列表](https://www.youtube.com/watch?v=d8sLNlVAuxE)
+
+---
 ### 9999. Download
 **[dlpanda]{s}**
 * **[dlpanda](https://www.dlpanda.com)**
