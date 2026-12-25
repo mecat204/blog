@@ -1974,6 +1974,9 @@ f
     - [拿破芙宇宙:火烧至冬堡 | Min: 02:23 | 005](https://v.douyin.com/7AtGVN2lnYY/)
     - [拿破芙宇宙:至冬的抉择 | Min: 02:01 | 006](https://v.douyin.com/SCRxEWN24KI/)
     - [拿破芙宇宙:金桥大撤退 | Min: 02:25 | 007](https://v.douyin.com/nf1Az8LbNtM/)
+    - [拿破芙宇宙:蒙德的复仇 | Min: 02:07 | 008](https://v.douyin.com/XKXnVnM2ozA/)
+    - [拿破芙宇宙:帝国的黄昏 | Min: 02:50 | 009](https://v.douyin.com/88tqlCpj1RE/)
+    - [拿破芙宇宙:陛下归来 | Min: 02:24 | 010](https://v.douyin.com/aFV4flX2kJ0/)
 
 ---
 ### 0074. 拾柒旧事
@@ -3610,6 +3613,20 @@ f
   - [小青一心护姐姐，偏遇上个不肯放过她的倔和尚](https://v.douyin.com/E-j5Nr_2XoY/)
   - [他奉命下山收妖，却为女妖成了师门逃犯？](https://v.douyin.com/uzjJPLK_V0k/)
   - [他等了她整整五十年，可她真的穿着嫁衣来了，他却不敢娶了…](https://v.douyin.com/5vmTETQaL44/)
+
+---
+### 0175. 魔术师Amber·诗词
+**[魔术师Amber]{e}**
+* **[魔术师Amber | AIGC数字艺术、AIGC造梦小能手 | 佰章 | Douyin](https://v.douyin.com/iFN71vcbdIo/)**
+  - [小青VS法海](https://v.douyin.com/A5acexURfI0/)
+  - [清波门氛围MV](https://v.douyin.com/DtbZIu0g9YU/)
+  - [兰若寺到了，一起去看日出吧](https://v.douyin.com/n9Nr95hUifk/)
+  - [李白召来天上黄河，苏轼抬手大江东去！ 李贺黑云压城，陆游万骑出征！ 岑参冰封万里，辛弃疾一箭破空！ 杜甫唤来无边落木，李清照竟祭出九万里狂风](https://v.douyin.com/JT-8SRUUK3Y/)
+  - [云间星梦✨ 行走在云端星海， 云雾漫卷，星河流转。 遥望仙宫浮天际， 仿佛人间之外，真藏着一个梦里的世界。 且让我取云霞为衫，敛星辉作裙， 将整片星海，穿在身上入梦。](https://v.douyin.com/OnngwS75Amo/)
+
+  ---
+  **[TapNow制作]{s}**
+    - [拾一卷仙境旧事 记几段云外清梦 喂养云鹿：云鹿，灵宠，身形似云，喜食灵芝。时常躲在云里。 点亮星灯：傍晚时分，仙子们逐一点亮夜空繁星。 采摘蟠桃：蟠桃由七仙女奉王母娘娘之命采摘，仙界的蟠桃不同于人间，是圆形的。 天河寻星：有时候星星会自己溜走变成流星，守夜仙子负责寻回。 仙子起舞：仙子们强身健体的活动之一。 云上闲闻：仙家无事，也爱看热闹。 仙子制香：仙子们修身养性的雅事之一。| 001](https://v.douyin.com/wYZYgAPPhOE/)
 
 ---
 ### 0176. 眉川伊芙琳
