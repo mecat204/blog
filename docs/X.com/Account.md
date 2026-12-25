@@ -314,6 +314,9 @@
     ---
     - [Sip 细品 — macOS 原生全模态 AI 信息学习与创作工作台](https://sip.qiaomu.ai)
 
+    ---
+    - [灵录 Capwise · 免费开源的跨平台录屏与视频剪辑工具](https://capwise.qiaomu.ai/)
+
 ---
 ### 0015. 汗青 HQ·尤里
 **[汗青 HQ]{s}**
