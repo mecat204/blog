@@ -885,6 +885,13 @@
     * [Working as Intended (Official Original)](https://www.youtube.com/watch?v=Z6_ENp_fO_Y)
 
 ---
+### 1001. Andrew McCarthy
+**[Andrew McCarthy]{s}**
+* **[Andrew McCarthy | Current Earth-based Moon photographer, future Moon-based Earth photographer. | 当前的地球月球摄影师，未来的月球地球摄影师。](https://x.com/AJamesMcCarthy)**
+  - [Dream Bigger](https://cosmicbackground.io/pages/dream-bigger?utm_campaign=dream-bigger&utm_source=x-post-day-3&utm_medium=custom&utm_content=custom-x-post-day-3-4877)
+
+
+---
 ### 1200. Hailey
 **[Hailey]{e}**
 * **[Hailey | AI Video Creator · 3D Builder · Founder@BranvoOffici 专注 AI 视频、3D 动画专业创作，3D作品曾获大厂收购](https://x.com/HaileyAILabs)**
@@ -955,6 +962,15 @@
     - [i8K影视导航](https://i8k.tv/)
     - [GoFilm](https://github.com/ProudMuBai/GoFilm)
       * [m.mubai.link](https://m.mubai.link/index)
+
+---
+### 9979. Haziq·大神
+**[Haziq]{s}**
+* **[Haziq | Content creator | Cybersecurity Analyst | Ai & Tech](https://x.com/0xhaziq)**
+  - [Haziq (@0xhaziq) — AI Brand Collaborations](https://haziq.xyz)
+  - [NetMirror – Watch Free Movies &amp; TV Series in HD (Official)](https://netmirror.ltd/)
+  - [AI Tools Directory, List of Best Free AI by Category | AIxploria](https://www.aixploria.com/en/)
+
 
 ---
 ### 9980. leaf_sanren
