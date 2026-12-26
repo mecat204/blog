@@ -957,6 +957,39 @@
       * [m.mubai.link](https://m.mubai.link/index)
 
 ---
+### 9980. leaf_sanren
+**[leaf_sanren]{s}**
+* **[leaf_sanren | 🧘‍♂️哲学｜独立开发｜抖音万粉🤖Claude 舔狗，Antigravity / DSH / Grok Bot 重度用户🤫AIGC不难，核心是和AI对齐审美✍️开源：SeeCut、easy-jianying、talk-to-fengge](https://x.com/leaf_sanren)**
+
+---
+### 9981. momoai·EnglishCourse
+**[momoai]{s}**
+* **[momoai | 🕹️ 04 央企裸辞｜一个爱玩 AI 的英语博主🌍 雅思7.5 · 日语 N2｜持续分享 AI +语言学习干货 | 💻 偶尔抽象｜所有内容纯小白友好、文科生友好](https://x.com/momoai_daily)**
+
+  ---
+  **[list]{s}**
+    - [听力](http://elllo.org)
+    - [口语](http://sesame.com)
+    - [语法](http://engvid.com)
+    - [写作](http://ielts-simon.com)
+    - [电影](http://playphrase.me)
+    - [歌曲](http://lyricstraining.com)
+    - [播客](http://bbc.co.uk/learningenglish)
+    - [剑桥](http://cambridgeenglish.org)
+    - [模考](http://takeielts.britishcouncil.org)
+
+---
+### 9982. Jarviss·AI日报·EnglishCourse
+**[Jarviss·AI日报]{s}**
+* **[Jarviss·AI日报🔴 每日分享 AI 前沿工具🟣 理想乌托邦社区 http://discord.gg/dFvpTpP6w🟢 GitHub 日榜 · Agent Skills · Hermes/Pi 生态 🟡 每天 7 更，只挑值得收藏的👇](https://x.com/JarvissRadar)**
+
+  ---
+  **[list]{s}**
+    - [查: neverbiasu/awesome-research-skills | 01](https://github.com/neverbiasu/awesome-research-skills)
+    - [译: deusyu/translate-book | 02](https://github.com/deusyu/translate-book)
+    - [写: AminBlg/SimpleEnglish | 03](https://github.com/AminBlg/SimpleEnglish)
+
+---
 ### 9983. forecho
 **[forecho]{s}**
 * **[9 年美股投资者](https://x.com/forecho)**
