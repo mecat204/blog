@@ -5194,15 +5194,6 @@
   - se = jiao
   - moc = fang + sung
   - vt = avple
-  x =
-
----
-**[hichuv]{g}**
-* **[hichuv](https://github.com/hichuv)**
-
----
-**[yfantasy]{s}**
-* **[yfantasy](https://yfantasy.me/)**
 
 ---
 **[藍芽みずき🐑🌱サブ🎮]{e}**
