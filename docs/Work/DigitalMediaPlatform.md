@@ -303,6 +303,10 @@
 * **[VOYD·Solar System](https://voydspace-git.pages.dev/explore/)**
 
 ---
+**[Papermorph: the animated bookshelf]{s}**
+* **[Papermorph: the animated bookshelf](http://papermorph.diamonddoge.org/)**
+
+---
 ### 0025. 天气 地质活动 Mapped.earth
 **[Ventusky]{s}**
 * **[Ventusky - Weather Forecast, Radar and Wind Maps](https://www.ventusky.com/)**

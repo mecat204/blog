@@ -995,6 +995,37 @@
 
 
 ---
+### 7000. 知序
+**[知序]{s}**
+* **[知序 | 专挖全网最狠的 AI 猛料、开源神器和大厂白嫖羊毛｜只发能立刻用上或看完拍大腿的硬货](https://x.com/ziyouzhixu)**
+  - [POSE & CHARACTER](https://ai-pose-gallery.anhao.app/portraits)
+  - [ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh)
+
+---
+### 7001. 刘小杰
+**[刘小杰]{s}**
+* **[刘小杰 | 意想不到冷知识 ｜ 猎奇故事](https://x.com/jiege2288)**
+
+  ---
+  **[Movie]{g}**
+    - [sim.video | Movie](http://sim.video)
+
+  ---
+  **[github]{s}**
+    - [stickman-video-director](https://github.com/doorlessai/stickman-video-director)
+      * [doorlessai, stickman-video-director](https://doorlessai.github.io/stickman-video-director/)
+
+---
+### 7002. 陈小浩
+**[陈小浩]{s}**
+* **[陈小浩 | AI探索 ｜分享AI碎碎念 ｜价值自辨 ](https://x.com/haoge6699)**
+
+  ---
+  **[github]{g}**
+    - [DozenTwelve, Papermorph](https://github.com/DozenTwelve/Papermorph)
+      * [Book](https://papermorph.diamonddoge.org/)
+
+---
 ### 8000. lumxss
 **[lumxss]{s}**
 * **[lumxss, web3撸毛，日常分享，Cryptox AI重度用户AI工具分享](https://x.com/bkdgiffug)**

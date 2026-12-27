@@ -5194,6 +5194,7 @@
   - se = jiao
   - moc = fang + sung
   - vt = avple
+  x =
 
 ---
 **[hichuv]{g}**
@@ -5211,6 +5212,10 @@
 ---
 **[duanju]{s}**
 * **[duanju](one.duanju)**
+
+---
+**[x]{s}**
+* **[dj](baikandj)**
 
 ---
 ### 4001. Jinnytty 企鵝妹 지니티
