@@ -507,6 +507,11 @@
 * **[lauren](https://x.com/poteto)**
   - [@poteto's GitHub Wrapped 2026: 29,272 commits, 256-day streak](https://git-wrapped.com/profiles/poteto?theme=3)
 
+  ---
+  **[list]{g}**
+  - [SpaceX AI工程师1小时](https://x.com/huxlab/status/2132497692970598434/video/1)
+  - [去看这个SpaceX AI工程师1小时的课程。 这是我见过最清晰、端到端讲透GrokBot到底该怎么真正用起来的课。 从单agent开始，一路到loop、graph、多智能体协作、verification和agent-friendly架构。 不管你是从没认真跑过agent，还是已经天天在用GrokBot，看完都会把很多“原来如此”的点一次打通。 真正核心就这几层： 1. 99%的人只用1个agent，没用loop和graph，只发挥了1%实力 2. 真正的新stack是Chief of Staff + PM + 20+ workers全自主团队 3. 怎么用高质量skills让agent像真工程师一样干活（pstack） 4. 怎么把代码和架构改成agent-friendly（Dune、contract、CI） 5. 怎么用verification让自己真正敢把活交给它们，而不是一直盯着 大多数人花好几个月才拼出的全景图，这节课直接给你画完。 把时间空出来，这可能是你这个月最值的一堂课。]{lb}
+
 ---
 ### 0104. Shikhar·顶峰
 **[Shikhar]{s}**
@@ -670,7 +675,7 @@
     * [FluxDown — The Download Manager, Rebuilt in Rust](https://fluxdown.com/)
 
 ---
-### 0120. 资源收集
+### 0120. GK·资源收集
 **[GK]{s}**
 * **[GK 资深玩家](https://x.com/0xGky)**
 
@@ -685,20 +690,37 @@
     - [AI Engineering from Scratch | Free AI Engineering Course](https://aiengineeringfromscratch.com/)
 
 ---
-**[余小财]{s}**
+### 0120. 余小财·资源收集
 * **[余小财, 专注AI、宝藏工具与资源 、开源工具](https://x.com/Huahuazo)**
 
   ---
   **[001.Ai资源搜集]{s}**
      - [Artificial Intelligence](https://arxiv.org/list/cs.AI/recent)
+
+     ---
      - [Daily Papers - Hugging Face](https://huggingface.co/papers/date/2026-09-18)
+
+     ---
      - [Explore | alphaXiv](https://www.alphaxiv.org/)
+
+     ---
      - [The Batch | DeepLearning.AI | AI News &amp; Insights](https://www.deeplearning.ai/the-batch)
+
+     ---
      - [Latent Space](https://latent.space)
+
+     ---
      - [AI Model &amp; API Providers Analysis | Artificial Analysis](https://artificialanalysis.ai/)
+
+     ---
      - [Arena AI: The Official AI Ranking &amp; LLM Leaderboard](https://arena.ai/)
+
+     ---
      - [peach-mitao](https://github.com/peach-mitao/peach)
      - [LIBVIO](https://www.libvio.lat/)
+
+     ---
+     - [GitHub 开源软件商店](https://git.hiwiki.org/zh-CN)
 
 ---
 ### 0121. 洛克船长
@@ -915,6 +937,34 @@
 **[keshi]{e}**
 * **[keshi | Niji journey. mid journey. Vidu. See dance.](https://x.com/keshiAIart)**
   - [keshiAIart-youtube](https://www.youtube.com/@keshiaiart-youtube)
+
+---
+### 3000. Hux
+**[Hux]{s}**
+* **[Hux | 👨‍💻 前阿里技术专家 x 8年大厂技术管理 | AI Builder🎯 注重Taste，分享AI高质量实践和深度认知](https://x.com/huxlab)**
+
+  ---
+  **[比尔·盖茨]{lb}**
+  - [比尔·盖茨刚给大半个职场按下了倒计时，而且罕见地把话说死了：“我保证我是对的。” • 未来 2 年：编程、会计、客服、理赔等白领岗位迎正面重 • 未来 4 年：蓝领工作全面跟 • 未来 20 年：抵达“丰裕时代”前，整整一代人要硬扛的动荡期, 更窒息的是他摊开的底牌：社会至今是零预案，连“制定预案的计划”都没有。别再指望谁来踩刹车了。一年前 AI 编程就超过了盖茨的个人巅峰，现在资本和地缘竞争早就把油门焊死。20 年动荡听起来像宏观词汇，落到普通人头上，就是整整半辈子的职业生涯。连这位靠效率起家的创始人，最后都只能开出极其“反效率”的药方：对 AI Token 征税，并强行划定“人类保留岗位”，哪怕 AI 做得更便宜、更好，也不许机器碰。他没把下半句说出口：当人类要靠人为划定“保留岗位”才能工作时，我们早就被踢出效率体系了，接下来的身份，和自然保护区里的动物没什么区别。]{lb}
+
+---
+### 3001. Numex
+**[Numex]{s}**
+* **[Numex | Big Tech. Big money. Small print. Real numbers from the people who made them.](https://x.com/0numex)**
+
+---
+### 3002. virgilxbt
+**[virgilxbt]{s}**
+* **[virgilxbt | AI engineer in progress | agents, graphs, & the lectures worth your time](http://x.com/virgilxbt)**
+
+  ---
+  **[list]{s}**
+    - [FreeFilms- Movies & TV Shows](https://freefilms.app/)
+
+---
+### 3003. LeoChenX
+**[LeoChenX]{s}**
+* **[Observer & creator in the AI era. Advocating for AI that benefits everyone. AI 时代的观察者与创作者，致力于传播全民普惠的 AI 价值观。](https://x.com/leo114119)**
 
 ---
 ### 6000. Jenny Why
