@@ -14,7 +14,7 @@
 * **[阿酷导航](https://a.cool/)**
 * **[anyongki](https://github.com/anyongki/guannav)**
 * **[imsyy](https://github.com/imsyy?tab=repositories)**
-* **[青禾导航](https://www.xn--fet750e3yf5yw.cn/)**
+* **[青禾导航](https://www.qinghedaohang.com/)**
 
 ---
 **[UApiPro · 全网热搜]{s}**
@@ -76,25 +76,6 @@
 ---
 **[听一小时英语 (熊熊英语)]{s}**
 * **[听一小时英语 (熊熊英语)](https://www.onehourlisten.com/)**
-
----
-### 0001. X share
-**[morphicons]{s}**
-* **[guillermolg00](https://github.com/guillermolg00/morphicons)**
-  - [morphicons — SVG icon morphing library for React, Vue &amp; Svelte](https://www.morphicons.com/)
-
----
-**[Echo-Loop]{s}**
-* **[Echo-Loop](https://github.com/echo-loop/Echo-Loop)**
-  - [Echo Loop — Build Your Listen-to-Speak Training Loop | Echo Loop](https://www.echo-loop.top/)
-  - [需要Mail登录]{g}
-
----
-**[Disney]{s}**
-* **[Disney Movies | The Official Disney Films from Disney | Disney Singapore](https://www.disney.sg/movies)**
-  - [Hoppers](https://www.disney.sg/movies/hoppers)
-  - [Cine Play](https://www.cineplay.to/)
-  - [Subtitle Cat – Download and translate subtitles in 100+ languages](https://www.subtitlecat.com/)
 
 ---
 **[walkinglabs.learn-harness-engineering]{s}**
@@ -173,6 +154,32 @@
   - [blog.archive.org](https://blog.archive.org/)
 
 ---
+### 0001. Guillermo López
+**[Guillermo López]{s}**
+* **[Sr Software Engineer | 高级软件工程师；资深软件工程师](https://x.com/guillermolg00)**
+
+---
+**[list]{s}**
+* **[guillermolg00](https://github.com/guillermolg00/morphicons)**
+  - [morphicons — SVG icon morphing library for React, Vue &amp; Svelte](https://www.morphicons.com/)
+
+---
+### 0001. Echo-Loop
+**[Echo-Loop]{s}**
+* **[Echo-Loop](https://github.com/echo-loop/Echo-Loop)**
+  - [Echo Loop — Build Your Listen-to-Speak Training Loop | Echo Loop](https://www.echo-loop.top/)
+  - [需要Mail登录]{g}
+
+---
+### 0001. Disney
+**[Disney]{s}**
+* **[Disney Movies | The Official Disney Films from Disney | Disney Singapore](https://www.disney.sg/movies)**
+  - [Hoppers](https://www.disney.sg/movies/hoppers)
+  - [Cine Play](https://www.cineplay.to/)
+  - [Subtitle Cat – Download and translate subtitles in 100+ languages](https://www.subtitlecat.com/)
+
+---
+### 0001. 远方青木
 **[远方青木]{s}**
 * **[远方青木](https://x.com/jglcn1991)**
   - [hotspot-monitor-skill](https://github.com/jiangxu1024/hotspot-monitor-skill)
@@ -181,47 +188,43 @@
     * [诗泉](https://poetry.palemoky.com/)
 
 ---
-**[火山哥]{s}**
-* **[火山哥](https://x.com/huoshan007)**
-  - [OpenMontage 蒙太奇; 剪辑](https://github.com/calesthio/OpenMontage)
-  - [雪洛影视](https://www.xlys02.com/)
-
----
-**[Techartist 技术艺术家；科技艺术家]{s}**
-* **[Techartist](https://x.com/techartist_)**
-  - [Threejs-3D-Webpage](https://github.com/iamtechartist/Threejs-3D-Webpage)
-  - [Threejs-3D-Webpage](https://iamtechartist.github.io/Threejs-3D-Webpage/)
-  - [The Life of a Singularity 奇点的一生](https://codepen.io/VoXelo/full/VYKMNwE)
-
----
-### 0002. Translate
+### 0002. Handre
 **[Handre]{s}**
 * **[Handre | Free market pamphleteer.  自由市场传单作家。](https://x.com/Handre)**
 
-  - [En: Rome handed out free grain to 40,000 citizens in 73 BC. By 46 BC, Julius Caesar found 320,000 people lining up for their monthly ration. That eight-fold expansion happened in under three decades, and it shows you how welfare states actually grow.]{s}
-  - [Cn: 罗马在公元前73年向4万名公民发放免费粮食。到公元前46年，朱利叶斯·凯撒发现有32万人排队领取每月配给。这种八倍的增长发生在不到三十年的时间里，这说明福利国家实际上是如何扩张的。]{g}
+  - [Rome handed out free grain to 40,000 citizens in 73 BC. By 46 BC, Julius Caesar found 320,000 people lining up for their monthly ration. That eight-fold expansion happened in under three decades, and it shows you how welfare states actually grow.]{s}
+  - [罗马在公元前73年向4万名公民发放免费粮食。到公元前46年，朱利叶斯·凯撒发现有32万人排队领取每月配给。这种八倍的增长发生在不到三十年的时间里，这说明福利国家实际上是如何扩张的。]{g}
 
-  - [En: No Roman senator stood up and announced a plan to addict a third of the city to government bread. It happened incrementally, through political competition. Each magistrate who wanted votes expanded eligibility. Each expansion normalized the next one. The citizen who once considered the dole shameful eventually expected it, then demanded it, then organized politically to protect it.]{s}
-  - [Cn: 没有罗马元老院的议员站起来宣布一个计划，让城市中三分之一的人沉迷于政府发放的面包。这一切是逐步发生的，通过政治竞争。每一位想要获得选票的地方官都扩大了资格范围。每一次扩大都使下一次的扩大变得正常。曾经认为领取救济是耻辱的市民，最终开始期待它，然后要求它，最后组织政治力量来保护它。]{g}
+  - [No Roman senator stood up and announced a plan to addict a third of the city to government bread. It happened incrementally, through political competition. Each magistrate who wanted votes expanded eligibility. Each expansion normalized the next one. The citizen who once considered the dole shameful eventually expected it, then demanded it, then organized politically to protect it.]{s}
+  - [没有罗马元老院的议员站起来宣布一个计划，让城市中三分之一的人沉迷于政府发放的面包。这一切是逐步发生的，通过政治竞争。每一位想要获得选票的地方官都扩大了资格范围。每一次扩大都使下一次的扩大变得正常。曾经认为领取救济是耻辱的市民，最终开始期待它，然后要求它，最后组织政治力量来保护它。]{g}
 
-  - [En: This is the core mechanism free market thinkers have identified across every era: once you create a transfer program, you create a constituency for that program. Recipients vote. Administrators build careers. Grain merchants who supply the state develop a stake in keeping the contracts flowing. The political economy locks in.]{s}
-  - [Cn: 这是自由市场思想家在每个时代都识别出的核心机制：一旦你创建了一个转移计划，你就为这个计划建立了支持群体。接受者会投票。管理者则会建立职业发展路径。向国家提供粮食的商人会因合同的持续运转而产生利益关联。政治经济体系因此被锁定。]{g}
+  - [This is the core mechanism free market thinkers have identified across every era: once you create a transfer program, you create a constituency for that program. Recipients vote. Administrators build careers. Grain merchants who supply the state develop a stake in keeping the contracts flowing. The political economy locks in.]{s}
+  - [这是自由市场思想家在每个时代都识别出的核心机制：一旦你创建了一个转移计划，你就为这个计划建立了支持群体。接受者会投票。管理者则会建立职业发展路径。向国家提供粮食的商人会因合同的持续运转而产生利益关联。政治经济体系因此被锁定。]{g}
 
-  - [En: Caesar, to his credit, actually cut the rolls back to 150,000 through verification audits. It was one of his more economically coherent moves, though the Senate still murdered him. His successors quietly let the numbers climb again.]{s}
-  - [Cn: 凯撒值得称赞的是，他通过核实审计实际上将数量削减到了15万。这是他较为经济合理的举措之一，尽管参议院最终还是将他处死了。他的继任者们则悄悄地让数字再次上升。]{g}
+  - [Caesar, to his credit, actually cut the rolls back to 150,000 through verification audits. It was one of his more economically coherent moves, though the Senate still murdered him. His successors quietly let the numbers climb again.]{s}
+  - [凯撒值得称赞的是，他通过核实审计实际上将数量削减到了15万。这是他较为经济合理的举措之一，尽管参议院最终还是将他处死了。他的继任者们则悄悄地让数字再次上升。]{g}
 
-  - [En: What did the dole require? Massive grain imports from Sicily, Sardinia, and Egypt, organized through state logistics at state expense, funded by taxation and conquest. When the conquest revenue dried up, the obligation remained. Rome had written a check against future military success, and future military success eventually failed to arrive.]{s}
-  - [Cn: 失业救济需要什么？从西西里、撒丁尼亚和埃及大规模进口粮食，通过国家物流体系以国家开支来组织，资金来源于税收和征服。当征服所得减少时，这项义务依然存在。罗马在未来的军事胜利上签了一张支票，而未来的军事胜利最终未能兑现。]{g}
+  - [What did the dole require? Massive grain imports from Sicily, Sardinia, and Egypt, organized through state logistics at state expense, funded by taxation and conquest. When the conquest revenue dried up, the obligation remained. Rome had written a check against future military success, and future military success eventually failed to arrive.]{s}
+  - [失业救济需要什么？从西西里、撒丁尼亚和埃及大规模进口粮食，通过国家物流体系以国家开支来组织，资金来源于税收和征服。当征服所得减少时，这项义务依然存在。罗马在未来的军事胜利上签了一张支票，而未来的军事胜利最终未能兑现。]{g}
 
-  - [En: The lesson is not complicated. Distribute a benefit and you distribute dependency. Distribute dependency and you distribute political power to whoever controls the distribution. The grain dole didn't weaken Rome overnight, but it made every subsequent reform politically impossible.]{s}
-  - [Cn: 这个教训并不复杂。提供一种恩惠，就会产生依赖；提供依赖，就会把政治权力分配给控制这种分配的人。谷物配给制并没有在一夜之间削弱罗马，但它让之后的每一次改革都变得政治上不可能。]{g}
+  - [The lesson is not complicated. Distribute a benefit and you distribute dependency. Distribute dependency and you distribute political power to whoever controls the distribution. The grain dole didn't weaken Rome overnight, but it made every subsequent reform politically impossible.]{s}
+  - [这个教训并不复杂。提供一种恩惠，就会产生依赖；提供依赖，就会把政治权力分配给控制这种分配的人。谷物配给制并没有在一夜之间削弱罗马，但它让之后的每一次改革都变得政治上不可能。]{g}
 
 ---
-### 0003. Andrej Karpathy
+### 0003. Andrej Karpathy·大神
 **[Andrej Karpathy]{s}**
 * **[Andrej Karpathy](https://x.com/karpathy)**
   - [HuckerTube](https://hackertube.org/)
   - [usaciv — the United States as a strategy game](https://karpathy.ai/usaciv/)
+
+---
+### 0003. OpenMontage·大神
+**[OpenMontage]{s}**
+* **[Democratizing content creation. Describe your idea, direct every change in chat. Awesome videos, not AI slop. Open source, plus Studio for Windows and Mac.内容创作民主化。描述你的想法，指导聊天中的每一个变化。很棒的视频，不是人工智能的废话。开源，以及适用于 Windows 和 Mac 的 Studio](https://x.com/openmontageinc)**
+
+  ---
+  **[list]{s}**
+    - [OpenMontage Studio — make video with AI agents](https://openmontage.video/)
 
 ---
 ### 0004. Codez | Content creator | AI researcher & builder | AI insights from 2030
@@ -522,13 +525,22 @@
 ### 0105. Techartist·技术美术师
 **[Techartist]{s}**
 * **[Techartist | Experiments in code, form, light and motion. Building interactive 3D worlds, experiences and games.](https://x.com/techartist_)**
+
+---
+**[Threejs-3D-Webpage]{s}**
+* **[Threejs-3D-Webpage](https://iamtechartist.github.io/Threejs-3D-Webpage/)**
   - [Techartist: interactive 3D worlds, games and lessons](https://iamtechartist.com/)
     * [demo](https://iamtechartist.com/demos/)
     * [dinosaurs-to-birds](https://iamtechartist.com/dinosaurs-to-birds/)
     * [how-an-airliner-works](https://iamtechartist.com/how-an-airliner-works/)
     * [light-and-optics](https://iamtechartist.com/light-and-optics/)
-  - [VoXelo](https://codepen.io/VoXelo)
-    * [Morphing Particles with Three.js](https://codepen.io/VoXelo/pen/qEBBqza)
+
+
+---
+**[codepen.io]{g}**
+* **[VoXelo](https://codepen.io/VoXelo)**
+    - [Morphing Particles with Three.js](https://codepen.io/VoXelo/pen/qEBBqza)
+    - [The Life of a Singularity 奇点的一生](https://codepen.io/VoXelo/full/VYKMNwE)
 
 ---
 **[Techartist]{s}**
@@ -843,6 +855,11 @@
     - [词光](https://0xlei.tech/words/)
 
 ---
+### 0136. Sakata
+**[Sakata]{s}**
+* **[Sakata | Testing AI models and tools | Replacing Ugc creators | Worked with 100+ Tech companies | 测试人工智能模型和工具 |取代 Ugc 创作者 |与100多家科技公司合作](https://x.com/sakatayasha)**
+
+---
 ### 0137. Fini.Yang·大神
 **[Fini.Yang]{s}**
 * **[Fini.Yang | 🛠️ 开源作者｜OpenPencil (7k+⭐ AI设计) ](https://x.com/FiniYang)**
@@ -858,6 +875,30 @@
 **[Rez]{s}**
 * **[Rez | Just getting started on X, I do model generations, speculations, and yap.](https://x.com/RezAIT00)**
   - [ONE SHOT](https://x.com/RezAIT00/status/2129582921811918914/video/1)
+
+---
+### 0138. AnotherGameDoge·Papermorph·大神
+**[AnotherGameDoge·Papermorph]{s}**
+* **[AnotherGameDoge · Papermorph | Building Papermorph, a Claude Skill that turns PDFs into animated, interactive books. Math, physics, fairy tales, jokes, 构建 Papermorph，这是 Claude 的一项技能，可将 PDF 转换为动画、交互式书籍。数学、物理、童话、笑话](https://x.com/DontStarve11)**
+
+  ---
+  **[Github]{g}**
+    - [404](https://github.com/DozenTwelve/Paper)
+    - [DozenTwelve,Papermorph](https://github.com/DozenTwelve/Papermorph)
+      * [Work with Papermorph](https://papermorph.diamonddoge.org/work/)
+
+---
+### 0138. Hal
+**[Hal]{s}**
+* **[设计和前端爱好者，制冷机。](https://x.com/hal__lee)**
+  - [Hal Lee — Design Engineer](https://hallee.me/)
+  - [Hal Li](https://github.com/hallee9000)
+
+---
+### 0138. MovinDesign
+**[MovinDesign]{s}**
+* **[MovinDesign | A curated gallery of the best motion design. 最佳动态设计精选画廊](https://x.com/movindesign_)**
+  - [MovinDesign](https://movin.design/)
 
 ---
 ### 0139. ihavenotv.com - Documentaries
@@ -912,6 +953,34 @@
 * **[Andrew McCarthy | Current Earth-based Moon photographer, future Moon-based Earth photographer. | 当前的地球月球摄影师，未来的月球地球摄影师。](https://x.com/AJamesMcCarthy)**
   - [Dream Bigger](https://cosmicbackground.io/pages/dream-bigger?utm_campaign=dream-bigger&utm_source=x-post-day-3&utm_medium=custom&utm_content=custom-x-post-day-3-4877)
 
+---
+### 1100. Genshin Impact
+**[Genshin Impact]{s}**
+* **[Genshin Impact | In the world of Teyvat — where all kinds of elemental powers constantly surge — epic adventures await, fearless Travelers, 在各种元素力量不断涌动的提瓦特世界中，史诗般的冒险等待着无畏的旅行者](https://x.com/GenshinImpact)**
+
+---
+### 1101. Ella Musk
+**[Ella Musk]{s}**
+* **[Ella Musk | Scholar of Hilichurlian Linguistics.希利丘利亚语言学学者。Ye ika gusha mosi 叶伊卡古沙莫斯 | location: Mondstadt Library, Teyvat](https://x.com/Paimon2theMoon)**
+
+---
+### 1102. Netflix Anime
+**[Netflix Anime]{s}**
+* **[Netflix Anime | See what's next.看看接下来会发生什么。](https://x.com/NetflixAnime)**
+
+---
+### 1103. Crunchyroll
+**[Crunchyroll]{s}**
+* **[Crunchyroll | Welcome to the official account for Crunchyroll  Bringing you all the latest & greatest anime, 欢迎来到Crunchyroll官方账号，为您带来所有最新最好看的动漫](https://x.com/Crunchyroll)**
+
+  ---
+  **[Crunchyroll]{s}**
+    - [The Anime Awards - Crunchyroll](https://www.crunchyroll.com/animeawards/)
+
+---
+### 1104. Hanah.nyaa
+**[Hanah.nyaa]{s}**
+* **[Hanah.nyaa | existindo e tentando dar certo na vida,生命中的存在和存在](https://x.com/hanah_nyaa)**
 
 ---
 ### 1200. Hailey
@@ -1064,7 +1133,7 @@
 * **[momoai | 🕹️ 04 央企裸辞｜一个爱玩 AI 的英语博主🌍 雅思7.5 · 日语 N2｜持续分享 AI +语言学习干货 | 💻 偶尔抽象｜所有内容纯小白友好、文科生友好](https://x.com/momoai_daily)**
 
   ---
-  **[list]{s}**
+  **[001.EnglishCourse]{s}**
     - [听力](http://elllo.org)
     - [口语](http://sesame.com)
     - [语法](http://engvid.com)
@@ -1074,6 +1143,11 @@
     - [播客](http://bbc.co.uk/learningenglish)
     - [剑桥](http://cambridgeenglish.org)
     - [模考](http://takeielts.britishcouncil.org)
+
+  ---
+  **[002.EnglishCourse]{s}**
+    - [幕境](https://mujingx.com/)
+    - [Echo-Loop](https://www.echo-loop.top/)
 
 ---
 ### 9982. Jarviss·AI日报·EnglishCourse
