@@ -4951,6 +4951,18 @@ f
   - [持械入宋 第一季](https://www.youtube.com/watch?v=nkDm3xpdjsQ)
 
 ---
+### 0500. 古风好剧
+**[古风好剧]{s}**
+* **[古风好剧 | 古风好剧！超级多人在看的精彩短剧！喜歡看的朋友可以點擊訂閱哦 | 648K subscribers | YTB](https://www.youtube.com/@GUgooddrama/videos)**
+  - [【高清合集】《摆摊丹医：我靠丹经定风云》第1~215集](https://www.youtube.com/watch?v=yvuVll3jYaM)
+
+---
+### 0501. 笑笑看劇
+**[笑笑看劇]{s}**
+* **[笑笑看劇 | 239K subscribers | YTB](https://www.youtube.com/@%E7%AC%91%E7%AC%91%E7%9C%8B%E5%8A%87)**
+  - [Broke courier finds his family’s Taiqing manual, brews lifesaving elixirs and becomes a famed healer](https://www.youtube.com/watch?v=WXhtQAbIvV8)
+
+---
 ### 1000. 旅行者 ZION·ZION VISION·映帧
 **[旅行者 ZION]{s}**
 * **[旅行者 ZION | 恭喜你发现了宝藏！ ZION VISION｜角色视觉重构·国漫二创·人物摄影·二创海报 | 伍仟章 | Douyin](https://v.douyin.com/XG2W-x0crFQ/)**
