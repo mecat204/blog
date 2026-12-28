@@ -1114,6 +1114,36 @@
       * [m.mubai.link](https://m.mubai.link/index)
 
 ---
+### 8500. Karl Xavier 卡尔 泽维尔 e/acc· Ai对应
+**[Karl Xavier 卡尔 泽维尔 e/acc]{s}**
+* **[Karl Xavier 卡尔 泽维尔 e/acc | Master of Maths / Leftist / Maths & Physics / CS & AI / History / Polyglot 数学硕士/左派/数学与物理/计算机科学与人工智能/历史/多语言](https://x.com/immortal_00994)**
+
+---
+### 8501. Guitar Cat + LLM
+**[Guitar Cat + LLM]{s}**
+* **[Guitar Cat + LLM | Interactive Intelligence Model @radixark | SGLang@lmsysorg | Prev: Tsinghua BS, CMU, UCLA PhD (Quit), Amazon AGI SF Lab, ByteDance Seed, 交互式智能模型@radixark | SGLang @lmsysorg |上一篇： 清华学士、CMU、UCLA博士（退出）、亚马逊AGI SF实验室、字节跳动种子](https://x.com/GenAI_is_real)**
+  - [Humans vs. AI Across 100 Tasks](https://x.com/GenAI_is_real/status/2137428417171857589/photo/1)
+  - [人类与AI的工作能力对比](https://x.com/GenAI_is_real/status/2137427847497371651/photo/1)
+
+---
+### 8502. isma.·大神
+**[isma.]{s}**
+* **[isma. | I used to sleep, now I have claude code](https://x.com/n0tisma)**
+
+  ---
+  **[Learn AI For Free]{s}**
+    - [Learn AI For Free](https://notisma.pages.dev/)
+
+---
+### 8503. Myttle·Book
+**[Myttle]{s}**
+* **[Myttle | 20 / AI engineer | coding tools / dm open](https://x.com/xmyttle)**
+
+  ---
+  **[OneShelf: 1,472,968 free books]{s}**
+    - [https://one-shelf.pages.dev/](https://one-shelf.pages.dev/)
+
+---
 ### 9979. Haziq·大神
 **[Haziq]{s}**
 * **[Haziq | Content creator | Cybersecurity Analyst | Ai & Tech](https://x.com/0xhaziq)**
