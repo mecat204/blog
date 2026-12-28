@@ -4533,6 +4533,25 @@ f
   - [岁月如梭，回头看才懂，平凡时光也格外珍贵 | Min: 00:54 | 001](https://v.douyin.com/b063NVXFKZE/)
 
 ---
+### 0255. 荒诞猫
+**[荒诞猫]{s}**
+* **[荒诞猫 | 目前自学AIGC | 佰章 | Douyin](https://v.douyin.com/9VPlz52lv54/)**
+
+  ---
+  **[001.小师妹下山·即梦ai]{g}**
+    - [小师妹下山｜师傅说想要闯荡江湖，就要剑法双休 | Min: 01:32 | 001](https://v.douyin.com/F-BKPsbalcU/)
+    - [小师妹下山｜第二集｜这丫头是开挂了吧 | Min: 01:52 | 002](https://v.douyin.com/VNmjyurvb9E/)
+
+---
+### 0256. 紫灵門主
+**[紫灵門主]{s}**
+* **[紫灵門主 | 乱星海第一美女 | 佰章 | Douyin](https://v.douyin.com/s5QcBzTF96w/)**
+  - [汪凝遇见了紫灵](https://v.douyin.com/vi3AN76K1K0)
+  - [你说你为什么每次生气都像撒娇](https://v.douyin.com/HGYNekWZs-o/)
+  - [在这温暖的房间，我们都笑的很甜~(HappyWan)](https://v.douyin.com/N95iL0Q_tu4/)
+  - [喜欢的人在你身边写给你的情书💌，到底是什么感觉](https://v.douyin.com/gw_ALgzVccE/)
+
+---
 ### 0300. YTB-Ai漫剧
 **[ShengshiDrama]{s}**
 * **[ShengshiDrama | 2.8M subscribers | YTB](https://www.youtube.com/@ShengshiDrama)**

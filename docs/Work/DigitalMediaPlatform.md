@@ -53,7 +53,16 @@
 * **[XiaoHu.Ai](https://xiaohu.ai/x/)**
 * **[什么火了·全网热榜、热点与快讯](https://whatshot.top/)**
 * **[Latent Space](https://latent.space)**
+
+---
 * **[Trending across the web — Weibo, Zhihu, Bilibili, Douyin &amp; more, refreshed live (2026) | UApiPro](https://uapis.cn/en/hotboard)**
+  - [Earthquake Alerts trending](https://uapis.cn/en/hotboard/earthquake)
+
+---
+**[Atlas]{g}**
+* **[Atlas — GitHub 上值得收藏的项目](https://liveliho.github.io/atlas/)**
+
+---
 * **[Github中文社区](https://gitcn.org/)**
 
 ---
