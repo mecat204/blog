@@ -1144,6 +1144,24 @@
     - [https://one-shelf.pages.dev/](https://one-shelf.pages.dev/)
 
 ---
+### 8504. trailorxbt·Tools
+**[trailorxbt]{s}**
+* **[19 / shipping AI tools daily / dms open turning prompts into products breaking new models before they trend, 19 / 每日出货人工智能工具 / DMS 开放，将提示转化为突破新模式的产品](https://x.com/trailorxbt)**
+
+  ---
+  **[100Tools: 100+ free file tools, no watermarks]{s}**
+    - [100Tools: 100+ free file tools, no watermarks](https://100tools.live/)
+
+---
+### 8505. 100F·University
+**[100F]{s}**
+* **[100F | All things AI, finance, tech and the stories in between. Dig deeper.](https://x.com/100F_exe)**
+
+  ---
+  **[free.uni]{s}**
+    - [free.uni](https://www.freeuni.tech/)
+
+---
 ### 9979. Haziq·大神
 **[Haziq]{s}**
 * **[Haziq | Content creator | Cybersecurity Analyst | Ai & Tech](https://x.com/0xhaziq)**
