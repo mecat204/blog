@@ -70,7 +70,7 @@
 * **[AI 散修·碳六 | 一个用 AI 创造好玩东西的人 免费帮粉丝制作 AI 小工具或者解决需求 | 佰章 | Douyin](https://v.douyin.com/2B3PJ8be60Y/)**
 
   ---
-  **[001.AIGC视觉*苹果的 sharp]{g}**
+  **[001.AIGC视觉-苹果的 sharp]{g}**
     - [太美了 | 001](https://v.douyin.com/mpvi22X_e4k/)
     - [凡人女性角色建模可行性分析 单张 4K 平面图 → 神经网络前馈秒出百万级 3D 高斯点云 → 浏览器 WebGL2 实时立体微景深渲染 这个只是可行性阶段。| 002](https://v.douyin.com/Opc1JctD7BI/)
 

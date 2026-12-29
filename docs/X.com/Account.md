@@ -321,6 +321,25 @@
     - [灵录 Capwise · 免费开源的跨平台录屏与视频剪辑工具](https://capwise.qiaomu.ai/)
 
 ---
+### 0015. kevinzhow
+**[kevinzhow]{s}**
+* **[kevinzhow | 💻 Maker | Making Japanese Learning App | KanaOrigin | Oyomi｜Miraa 👀, 创客|制作日语学习应用程序 |假名起源 |大读｜米拉](https://x.com/kevinzhow)**
+
+  ---
+  **[list]{s}**
+    - [向大家介绍我语言学习系列的新产品 — Miraa, 这是一款为影子跟读优化的产品，能够将你喜欢的音视频，播客，转换成双语字幕，支持跟读与 AI 讲解。除了日语之外，也为英语提供了支持！请看视频介绍]{lb}
+    - [mili-tts](https://kevinzhow.github.io/mili-tts/)
+
+---
+### 0015. Miraa App
+**[Miraa App]{s}**
+* **[Miraa App | Transcribe  Shadowing  Bilingual language AI learning assistant For English Japanese German Italian French and Chinese | Transcribe Shadowing 双语人工智能学习助手 英语 日语 德语 意大利语 法语和中文](https://x.com/miraa_app)**
+
+  ---
+  **[Miraa]{s}**
+    - [Miraa - AI Bilingual Subtitles &amp; Learning](https://miraa.app/)
+
+---
 ### 0015. 汗青 HQ·尤里
 **[汗青 HQ]{s}**
 * **[汗青 HQ | AIGC | Arts | AI-IP creation | Virtual Idols | AI Interactive Storytelling](https://x.com/hq4ai)**
