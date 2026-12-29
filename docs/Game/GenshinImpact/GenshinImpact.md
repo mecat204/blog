@@ -1262,6 +1262,12 @@
     - [大佬等了六年的萍姥姥真的来了 | 356](https://v.douyin.com/M5yEFAzws4k/)
 
 ---
+### 1007. 可可爱爱
+**[可可爱爱]{e}**
+* **[可可爱爱 | 爱玩游戏，矜矜业业老农民 分享原神游戏资讯，游戏日常](https://v.douyin.com/4-yESXPwsSc/)**
+  - [原神请叶卡捷琳娜饰演女皇真人版 | 2026.12.30](https://v.douyin.com/X-RXzceu_Z0/)
+
+---
 ### 9999. Download
 **[dlpanda]{s}**
 * **[dlpanda | TikTok Video & Photo Downloader](https://www.dlpanda.com)**

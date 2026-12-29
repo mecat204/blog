@@ -193,7 +193,8 @@
 ---
 ### 0017. 农夫
 **[农夫]{s}**
-* **[Claude Opus 5.5](https://v.douyin.com/Q99qqWMdCaI/)**
+* **[农夫 | 佰章| Douyin](https://v.douyin.com/4vTm1l7n-ak/)**
+  - [Claude Opus 5.5](https://v.douyin.com/Q99qqWMdCaI/)
   - [Claude Opus 5.5 + Blender + 3D AI + Unity 6 独自制作一款治愈系钓鱼游戏…… 诀窍在于让每个工具只负责一项任务，但搭建的方式其实有巧思： - 步骤1：使用Tripo Smart Mesh P2生成所有3D模型：手掌、岩石、码头、小船、小屋、角色 - 步骤2：通过MCP将Claude Code连接至Blender - 步骤3：Opus 5.5在Blender中完成各模型的设置：包括缩放、枢轴点、材质处理及干净导出 - 步骤4：Opus也可在Blender中制作动画：角色的行走、演员阵容、操纵杆、水面上的船 - 步骤 5：将所有内容导入 Unity 6 并搭建场景：森林、河流、瀑布、海滩、码头 - 步骤6：逐个添加各系统：行走、钓鱼、诱饵选择、时段 - 步骤7：每完成一个步骤后就运行测试，每次只修复一个问题 分工说明： > Tripo：3D 模型平台 > Opus 5.5 搭配 Blender：设置与动画制作 > Unity 6：开放世界与游戏体验 一人、一套卡组、一款你真正想玩的游戏]{lb}
 
 ---
@@ -208,6 +209,12 @@
 * **[蓝色大肥鱼wuhu～ | 我是一只大肥鱼，爱吃白米饭！ 感谢大家的热情，大家的弹幕太火 | 直播 | Douyin](https://v.douyin.com/0sy25yhJLts/)**
   - [蓝色大肥鱼wuhu～ | 我是一只大肥鱼，爱吃白米饭！ 感谢大家的热情，大家的弹幕太火](https://v.douyin.com/LSDBGZ7RjbQ/)
 
+---
+### 0020. 灰块猫·Game
+**[灰块猫]{s}**
+* **[独立游戏《梦游便利店》开发中 支持多人联机 欢迎在 Steam 加入愿望单 | 佰章 | Douyin](https://v.douyin.com/xyuSGxYDNGQ/)**
+  - [我在巨构上面加了个滑梯【独立游戏】 Steam 搜索“梦游便利店”加入愿望单](https://v.douyin.com/FvqRKmg52TU/)
+-
 ---
 ### 0100. 油管推广广告
 **[Foundation: Galactic Frontier]{s}**

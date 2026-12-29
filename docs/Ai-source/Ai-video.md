@@ -1324,13 +1324,16 @@ f
     - [小魔女卡齐娜就位 | 040](https://v.douyin.com/nym8hIMePCc/)
 
 ---
-### 0050. HandsMini
+### 0050. HandsMini·libtv
 **[HandsMini]{s}**
-* **[HandsMini | AIGC创作者，视频及原图为本人制作 | 佰章 | Douyin](https://v.douyin.com/sOSTbYQwRG0/)**
-  - [并非零胜率·桑多涅·原神·木偶](https://v.douyin.com/m7gsKyvL2dc/)
-  - [冰之女皇vs死之执政。](https://v.douyin.com/fLpPGhMv9cY/)
-  - [八重神子](https://v.douyin.com/NcBsaoyx_1o/)
-  - [奥术之贼03集](https://v.douyin.com/xM3yvAGEkK8/)
+* **[HandsMini | AIGC创作者，LibTV认证作者 | 佰章 | Douyin](https://v.douyin.com/Ghpo-CzU73o/)**
+  - [荒野求偶｜浮冰上的寡妇——塞壬篇](https://v.douyin.com/GGqaFxDxxYs/)
+
+  ---
+  **[奥术之贼]{g}**
+    - [奥术之贼｜01 原创西幻cg动画 | Min: 04:45 | 001](https://v.douyin.com/w0mCoWMFXNg/)
+    - [奥术之贼｜02 原创自制西幻cg动画 | Min: 04:11 | 002](https://v.douyin.com/L8gEAZpdntQ/)
+    - [奥术之贼｜03 原创西幻影片 | Min: 05:07 | 003](https://v.douyin.com/s1FCVLQ86UY/)
 
 ---
 ### 0051. 中央美院刘沐心
@@ -4071,7 +4074,18 @@ f
 ### 0213. 莫甘娜
 **[莫甘娜]{e}**
 * **[莫甘娜 | 欢迎来到我的世界！ 我会好好更新的 | 佰章 | Douyin](https://v.douyin.com/20hyP6_JETk/)**
-  - [骑马与砍杀之标枪继承制，你们真是害苦了朕](https://v.douyin.com/SOMjcuFVxRw/)
+
+  ---
+  **[骑马与砍杀2]{g}**
+    - [骑马与砍杀之标枪继承制，你们真是害苦了朕 | 001](https://v.douyin.com/SOMjcuFVxRw/)
+    - [至今思项羽，不肯过江东..| Min: 01:04 | 002](https://v.douyin.com/8HYiWkxZ9MQ/)
+    - [打瓦吗？瓦兰迪亚的瓦 | Min: 01:03 | 003](https://v.douyin.com/tiO6bawRhY0/)
+    - [骑马与砍杀之鲜为人知的流派.| Min: 01:03 | 004](https://v.douyin.com/v8otSLY_k1M/)
+    - [骑马与砍杀2幻想vs现实 | Min: 01:03 | 005](https://v.douyin.com/iyEqcM_05hQ/)
+    - [骑砍玩三年，母猪赛貂蝉 |  Min: 01:04 | 006](https://v.douyin.com/G45BfNiZ_GE/)
+    - [骑马与砍杀之守城小妙招，是谁还不知道守城可以扔火罐呢 | Min: 01:05 | 007](https://v.douyin.com/FHjl1l1zzPE/)
+    - [当新国王的候选名单没有你怎么办  | Min: 01:05| 008](https://v.douyin.com/0ckP4yzufNM/)
+    - [骑马与砍杀2想象vs现实 | Min: 01:04 | 009](https://v.douyin.com/3W3tljsReSA/)
 
 ---
 ### 0214. 一个人的历史
@@ -4133,6 +4147,7 @@ f
 **[启光-AI]{s}**
 * **[启光-AI | 新片场 Shotlab 签约创作人 AI 新手村玩家 | 佰章](https://v.douyin.com/Gfwr3oFY5ZI/)**
   - [陶渊明给每个中国人注入了隐居的念头](https://v.douyin.com/n6nq7Mftr0A/)
+  - [醉里挑灯看剑 梦回吹角连营](https://v.douyin.com/6uYM80TlujI/)
 
 ---
 ### 0221. Dropping·GenshinImpact
@@ -4228,6 +4243,7 @@ f
   - [柳玉《脱口秀》，提到这柳玉，东门是一言难尽](https://v.douyin.com/tJgd4dw2XdA/)
   - [脱口秀 落云宗吕洛开放麦](https://v.douyin.com/rCmPjEgSNf0/)
   - [凡人二创 玄阴岛“瞎叫夜”盛典](https://v.douyin.com/NhUI854tgSk/)
+  - [凡人二创 关于与韩立“交换”秘书这件事，南陇侯是过不去啦。](https://v.douyin.com/KMNwHKQzYmk/)
 
 ---
 ### 0231. 一路发2026·金庸
@@ -4407,10 +4423,15 @@ f
 ---
 ### 0242. 梦境旅行社
 **[梦境旅行社]{e}**
-* **[梦境旅行社 | 小云雀优创作者 Lib认证作者 即梦优质创作者](https://v.douyin.com/04fm8EX19K0/)**
+* **[梦境旅行社 | 小云雀优创作者 Lib认证作者 即梦优质创作者 | 贰佰章 | Douyin](https://v.douyin.com/04fm8EX19K0/)**
 
   ---
-  - [《讨封讨来了两天差事》 小黄鼠狼黄小六，在望仙桥上讨封，谁知竟讨来了两天差事。它借了扎灯姑娘林小满的模样，替她点睛引灯，闹出一连串笑话。上元夜，万盏灯鱼游过夜空，小满终于坐上了心心念念的船，而小六也在满城灯火中，拥有了属于自己的模样。 | Min: 05:43 | 001](https://v.douyin.com/BNun3HMrXd8/)
+  **[讨封讨来了两天差事]{g}**
+    - [《讨封讨来了两天差事》 小黄鼠狼黄小六，在望仙桥上讨封，谁知竟讨来了两天差事。它借了扎灯姑娘林小满的模样，替她点睛引灯，闹出一连串笑话。上元夜，万盏灯鱼游过夜空，小满终于坐上了心心念念的船，而小六也在满城灯火中，拥有了属于自己的模样。 | Min: 05:43 | 001](https://v.douyin.com/BNun3HMrXd8/)
+
+  ---
+  **[照夜万妖行]{g}**
+    - [照夜万妖行 | Min: 07:46 | 001](https://v.douyin.com/jgOzBIBefjw/)
 
 ---
 ### 0243. 山海经奇谈
@@ -4450,8 +4471,8 @@ f
 
 ---
 ### 0245. 夜渊梦·大肥鱼
-* **[夜渊梦]{s}**
-**[夜渊梦 | 全平台同名 记录和大肥鱼、Claude、GPT、Gemini、 Grok五小只日常 | 佰章 | Douyin](https://v.douyin.com/ZBC8vHucIYM/)**
+**[夜渊梦]{s}**
+* **[夜渊梦 | 全平台同名 记录和大肥鱼、Claude、GPT、Gemini、 Grok五小只日常 | 佰章 | Douyin](https://v.douyin.com/ZBC8vHucIYM/)**
   - [中美AI巅峰对决！DeepSeek VS Claude](https://v.douyin.com/h1q0dC9vdKw/)
 
   ---
@@ -4463,6 +4484,7 @@ f
     - [带三小只去牧场玩啦 | 077](https://v.douyin.com/VP1m-Os9Dj0/)
     - [大肥鱼的记忆要被清空了，她怎么还这么开心 | 080](https://v.douyin.com/HK28oK4LOjE/)
     - [因为养了四只AI，我被房东赶出家门了 | 081](https://v.douyin.com/tIVK5WYzjy0/)
+    - [文心在背着妹妹们偷偷干什么？ 看似在安静养病的文心，其实正在偷偷努力变强 | Min: 01:05 | 2026.12.29](https://v.douyin.com/wgHqbyQwQjo/)
 
 ---
 ### 0246. AIGC月明星希
@@ -4550,6 +4572,88 @@ f
   - [你说你为什么每次生气都像撒娇](https://v.douyin.com/HGYNekWZs-o/)
   - [在这温暖的房间，我们都笑的很甜~(HappyWan)](https://v.douyin.com/N95iL0Q_tu4/)
   - [喜欢的人在你身边写给你的情书💌，到底是什么感觉](https://v.douyin.com/gw_ALgzVccE/)
+
+---
+### 0257. YoYo呱蛙
+**[YoYo呱蛙]{s}**
+* **[YoYo呱蛙 | 一个热爱学习的工作者 呱娃 | 佰章 | Douyin](https://v.douyin.com/6Dq0kQAWJb4/)**
+
+  ---
+  **[即梦]{g}**
+    - [你怎么还没走啊 | 呱球刚才还拼命躲蛛丝，怎么一转身就把后背送过去了 | Min: 03:02 | 001](https://v.douyin.com/tLZ_aQbduAU/)
+
+---
+### 0258. ncjig
+**[ncjig]{s}**
+* **[ncjng | 坚持日更 |  佰章 | Douyin](https://v.douyin.com/Ad_vVhiT_eo/)**
+
+  ---
+  **[Model是 midjourney v9+kling 4.5 preview]{g}**
+    - [牛来 3](https://v.douyin.com/EpFcMjZplyw/)
+    - [大鱼海棠 2](https://v.douyin.com/9HA0E0UZd_0/)
+    - [哪吒闹海](https://v.douyin.com/GpFzBZu78mw/)
+    - [fable 5.2](https://v.douyin.com/5Kf1emoot9c/)
+
+---
+### 0259. 小希读书·沈砚柔
+**[小希读书]{s}**
+* **[小希读书 | 我是数字人沈砚柔。 牵我的手，去旧时光里走走。 一件旧物, 我慢慢将给你听。用Ai,带你沉浸式体验宋韵之美 | 佰章 | Douyin](https://v.douyin.com/p9LG-VNxGpY/)**
+  - [古琴悠悠，诉说当年](https://v.douyin.com/ymxvYB-fUoQ/)
+
+---
+### 0260. 长山见
+**[长山见]{s}**
+* **[长山见 | 我有一壶酒，可以慰风尘 | 贰佰章 | Douyin](https://v.douyin.com/rbbdfYHpb-M/)**
+  - [我有一碗酒，可以慰风尘](https://v.douyin.com/aBrynOBS9ps/)
+  - [吾以吾名引忘川](https://v.douyin.com/yq4F8ttt5Ng/)
+  - [逃不开，就杀他个尽兴](https://v.douyin.com/NRzY5N8XIv8/)
+  - [我一身旧雪赴宴，一生只求圆满](https://v.douyin.com/82OAZIW-pKE/)
+  - [明月高悬为何独不照我](https://v.douyin.com/elJKKIkHgxo/)
+  - [四海八荒皆敌，又何妨](https://v.douyin.com/dc63g7ncJZU/)
+
+---
+### 0261. 暴力机甲小夫
+**[暴力机甲小夫]{s}**
+* **[暴力机甲小夫 | 伍佰章 | Douyin](https://v.douyin.com/7ElRu47EmbY/)**
+
+  ---
+  **[001.8090童年趣事]{g}**
+    - [手搓一颗CPU是什么水平 | 018](https://v.douyin.com/XSOl0cHyOqg/)
+    - [数码宝贝在哪个电视台几点开播，8090后们还记得吗 | 019](https://v.douyin.com/CvqFsawD5tk/)
+
+---
+### 0262. 沐思小师妹
+**[沐思小师妹]{s}**
+* **[沐思小师妹 | 我是沐思，一个夜里醒着的小师妹｜每晚讲一个治愈故事｜可以给我诉说你的故事 | 佰章 | Douyin](https://v.douyin.com/ZKPizTzLwtc/)**
+  - [今晚，我陪你 今晚，我陪你。小王子一天看了四十四次日落，他说一个人难过的时候，就喜欢看日落](https://v.douyin.com/1N9x170ilcg/)
+  - [怎么样？大人不好当吧 今晚的故事讲给白天太懂事的你。](https://v.douyin.com/CH3ig9bTVKg/)
+
+---
+### 0263. 柒戈Story
+**[柒戈Story]{s}**
+* **[柒戈Story | 原创Ai剧持续连载中，带来新颖视角的视频创作 | 佰章 | Douyin](https://v.douyin.com/Z9HqmSiBkK8/)**
+
+  ---
+  **[001.诛仙录]{g}**
+    - [封神人物名录——阐教十二金仙 | Min: 00:43 | 001](https://v.douyin.com/WeseE-SyRFM/)
+    - [封神人物名录——阐教十二金仙 | Min: 00:46 | 002](https://v.douyin.com/vHVg1PoGcpU/)
+    - [封神番外-小纸人请孔宣 | Min:02:34 | 004](https://v.douyin.com/_NfuXu7Jj34/)
+    - [封神——十绝阵 | Min: 02:22 | 006](https://v.douyin.com/Ls-Mz8z5yxk/)
+    - [天官赐福之关圣帝君 愿护每一个独行负重的正道行路人：门庭清净、宵小不近，行商坦荡、自得安稳。| Min: 00:42 | 007](https://v.douyin.com/wDnKRnwyTFw/)
+    - [天官赐福之-武财神赵公明 | Min: 00:46 | 008](https://v.douyin.com/1V3r-AwX48U/)
+    - [封神—九曲黄河阵 Min: 02:58 | 009](https://v.douyin.com/GCufbNDXAl0/)
+
+  ---
+  **[002.封神劫起]{g}**
+    - [昆仑雪-灵山灯 | 天道轮回，以佛道气运之争演绎无间道。| Min: 09:01 | 001](https://v.douyin.com/QrEEeRlBBFU/)
+    - [第六集-绝龙陨命 | Min: 04:14 | 006](https://v.douyin.com/9-_QKDroxcs/)
+    - [第十集—— 孔宣阻路金鸡岭 | Min: 03:19 | 011](https://v.douyin.com/TC5-l5a6ljc/)
+
+---
+### 0264. คุ钱管
+**[คุ钱管]{e}**
+* **[คุ钱管 | 所有的最好，都不如刚好 | 伍佰章 | Douyin](https://v.douyin.com/8hE3cxvXhBo/)**
+  - [胜败乃兵家常事](https://v.douyin.com/CCpDleROSRk/)
 
 ---
 ### 0300. YTB-Ai漫剧
@@ -5066,12 +5170,18 @@ f
   - [二创剧情｜白凝与韩立的羁绊 白凝实力超强！大庚精奉上](https://v.douyin.com/pgQFL3vcX_8/)
 
 ---
-### 4005. ai老韩
+### 4005. ai老韩·凡人二创
 **[ai老韩]{s}**
 * **[ai老韩 | aigc创作者，有凡人官方授权 | 佰章 | Douyin](https://v.douyin.com/2Y3LdWQthZM/)**
-  - [仓坤上人副本 | 凡人修仙传 | AI创作浪潮计划 | 海艺AI | 韩立 | 南陇侯](https://v.douyin.com/zhIuD4WxtiY/)
-  - [韩立结婴 炼虚大妖你见过吗 | 凡人修仙传 | 海艺AI](https://v.douyin.com/1reQ9vr_yyM/)
-  - [天南无间道](https://v.douyin.com/n6zwakoES88/)
+
+  ---
+  **[凡人二创·视频创作支持updream]{g}**
+    - [仓坤上人副本 | 凡人修仙传 | AI创作浪潮计划 | 海艺AI | 韩立 | 南陇侯](https://v.douyin.com/zhIuD4WxtiY/)
+    - [紫灵:坠魔谷心语 | Min: 04:05 | 020](https://v.douyin.com/Z270l_IBaJI/)
+    - [韩立VS云露 | Min: 03:20 | 021](https://v.douyin.com/bc2eyve7-GQ/)
+    - [韩立结婴 炼虚大妖你见过吗 | 秘塔AI制作 秘塔 秘塔AI搜索 metaso | Min: 03:10 | 024](https://v.douyin.com/1homfbiZPco/)
+    - [天南无间道 | Min：03:36 | 025](https://v.douyin.com/n6zwakoES88/)
+    - [我师弟也是你能动的？ | Min: 05:12 | 026](https://v.douyin.com/xu-4x0KQJyw/)
 
 ---
 ### 4006. 动漫人物壁纸丶KK

@@ -58,6 +58,8 @@
   - [Ai-designer](Ai-source/Ai-designer)
   - [Ai-glass](Ai-source/Ai-glass)
   - [Ai-video](Ai-source/Ai-video)
+  - [Ai-model](Ai-source/Ai-model)
+  - [Ai-nature](Ai-source/Ai-nature)
   - [Ai-wallpaper](Ai-source/Ai-wallpaper)
   - [Ai-website](Ai-source/Ai-website)
   - [Ai-coding](Ai-source/Ai-coding)
