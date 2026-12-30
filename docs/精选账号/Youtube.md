@@ -361,6 +361,654 @@
   - [OIO App · 记录生活，无痛用英文](https://yueyantech.com/app.html)
 
 ---
+**[Max Amini]{s}**
+* **[Max Amini | 了解即将举行的活动和演出 | 高阶 | 4.68M subscribers | YTB](https://www.youtube.com/@MaxAmini)**
+  - [𝐓𝐈𝐂𝐊𝐄𝐓𝐒 𝐎𝐍 𝐒𝐀𝐋𝐄 𝐍𝐎𝐖!]{s}
+  - [门票现已开售！]{g}
+
+  ---
+  - [for upcoming events and shows! Please visit MAXAMINI.COM]{s}
+  - [关于即将到来的活动和演出！ 请访问 MAXAMINI.COM]{g}
+
+---
+**[Blondie in China]{s}**
+* **[Blondie in China | 嗨！我是来自澳大利亚的艾米！过去十年间，我断断续续地在中国旅行。今天来这里和大家分享我的奇遇，品尝美食，传递正能量  | 中阶 | 607K subscribers | YTB](https://www.youtube.com/@BlondieinChina)**
+  - [Hey! I'm Amy from Australia!]{s}
+  - [嘿！我是来自澳大利亚的艾米！]{g}
+
+  ---
+  - [I've been travelling around China on and off for the last 10 years now.]{s}
+  - [过去十年里，我断断续续地在中国各地旅行。]{g}
+
+  ---
+  - [I'm here to share some of my crazy adventures, eat some yummy food, and spread positive vibes :) xx]{s}
+  - [我在这里分享一些疯狂的冒险，吃点美味的食物，传播正能量:)xx]{g}
+
+---
+**[emma chamberlain]{s}**
+* **[emma chamberlain | 中阶 | 12M subscribers | YTB](https://www.youtube.com/@emmachamberlain)**
+
+  - [other stuff i do, listen to me talk on my podcast "Anything Goes," available for free anywhere you stream podcasts.]{s}
+  - [我还做的其他事情，比如 在我的播客《Anything Goes》上听我讲话，这个播客在你听播客的地方免费收听。]{g}
+
+  ---
+  - [watch video episodes on spotify and youtube.]{s}
+  - [在Spotify和YouTube上观看视频集。]{g}
+
+  ---
+  - [new episodes every thursday and sunday. find my coffee company online at www.chamberlaincoffee.com, on social media @chamberlaincoffee, and possibly at a grocery store near you...]{s}
+  - [每周四和周日更新新剧集。 在 www.chamberlaincoffee.com、社交媒体@chamberlaincoffee，甚至你附近的超市找到我的咖啡公司......]{g}
+
+---
+**[Girls Gone Bible]{e}**
+* **[Girls Gone Bible | 874K subscribers | YTB](https://www.youtube.com/@GirlsGoneBible/videos)**
+
+  - [Podcast hosted by Angela Halili and Arielle Reitsma.]{s}
+  - [播客由安吉拉·哈利利和阿丽尔·雷茨玛主持。]{g}
+
+  ---
+  - [All things Jesus, all things life.]{s}
+  - [一切关于耶稣，一切关于生命。]{g}
+
+  ---
+  - [A couple of imperfect girls serving an absolutely perfect God.]{s}
+  - [两个不完美的女孩侍奉着一个绝对完美的上帝。]{g}
+
+  ---
+  - [We love you!]{s}
+  - [-Ang & Ari]{g}
+
+  ---
+  - [我们爱你！]{s}
+  - [——安和阿里]{g}
+
+---
+**[Daniel Simmons]{s}**
+* **[Daniel Simmons | 更新时尚、生活方式、室内设计和糕点 | 中阶 | 801K subscribers | YTB](https://www.youtube.com/@imdanielsimmons)**
+  - [Digital Diary 🤎 Weekly videos around fashion, lifestyle, interior design & pastries Daniel Simmons New York City, United States Contact: contact@danielsimmonsmedia.com]{s}
+  - [数字日记 🤎 每周视频，内容涵盖时尚、生活方式、室内设计和糕点 丹尼尔·西蒙斯 纽约市，美国 联系方式：contact@danielsimmonsmedia.com]{g}
+
+---
+**[Speak English with Bo's Slow English]{s}**
+* **[Speak English with Bo's Slow English | 初级 | 127K subscribers | YTB](https://www.youtube.com/@BoSlowEnglish)**
+  - [Welcome to Bo’s Slow English!]{s}
+  - [欢迎来到Bo的慢英语！]{g}
+
+  ---
+  - [Improve your English speaking, listening, and vocabulary with real-life vlogs, grammar tips, and pronunciation practice — all spoken in slow, clear English. 📘 Want to sound more like a native speaker?]{s}
+  - [通过真实视频日志、语法技巧和发音练习，提升你的英语口语、听力和词汇量——全部用缓慢清晰的英语进行。 📘 想听起来更像母语者吗？]{g}
+
+  ---
+  - [Check out my e-books and video course to practice real English conversations — link to my shop is below!]{s}
+  - [看看我的电子书和视频课程，练习真实的英语会话——我的商店链接在下面！]{g}
+
+  ---
+  - [💛 Want to support my channel?]{s}
+  - [💛 想支持我的频道吗？]{g}
+
+  ---
+  - [You can buy me a coffee — link in bio!]{s}
+  - [你可以请我喝咖啡——链接在简介里！]{g}
+
+  ---
+  - [📱Follow me on Instagram and TikTok for daily tips: IG: @boslowenglish_ TikTok: @boslowenglish New videos every week!]{s}
+  - [📱关注我的Instagram和TikTok，获取每日技巧： IG：@boslowenglish_ TikTok：@boslowenglish 每周都有新视频！]{g}
+
+  ---
+  - [Thank you for learning with me ❤️]{s}
+  - [谢谢你和我❤️一起学习]{g}
+
+---
+**[Luke's English Podcast]{s}**
+* **[Luke's English Podcast | 初中级衔接 | 1.85M subscribers | YTB](https://www.youtube.com/@LukesEnglishPodcast)**
+
+  - [An award-winning podcast for learners of English, since 2009.]{s}
+  - 自2009年以来，这是一个获奖的英语学习者播客。]{g}
+
+  ---
+  - [👉 More information about Luke's English Podcast https://teacherluke.co.uk/ 👉 More information about Luke https://teacherluke.co.uk/luke/]{s}
+  - 👉 关于卢克英语播客的更多信息 https://teacherluke.co.uk/ 👉 关于卢克·https://teacherluke.co.uk/luke/ 的更多信息]{g}
+
+  - **[teacherluke | Luke’s ENGLISH Podcast | Learn British English with Luke Thompson](https://teacherluke.co.uk/)**
+
+---
+**[Miss Honey]{e}**
+* **[Miss Honey | 初级 | 1.33M subscribers | YTB](https://www.youtube.com/@Slow_English_Podcast)**
+  - [Learn COMPREHENSIBLE English New Posts EVERY Wednesday☀️]{s}
+  - [学习可理解的英语 🗣️ 每周三☀️ 新文章]{g}
+
+---
+**[Jalin Siu]{e}**
+* **[Jalin Siu | 中级 |  亚裔女生，写实记录Vlog，类似ur mom ashley 的频道。 有个特色是时常出现多人场景，非常适合扩充社交英文、锻炼多人语境的听力能力。| 1.96M subscribers | YTB](https://www.youtube.com/@jalinsiu)**
+
+---
+**[KerryDowdle in China]{e}**
+* **[KerryDowdle in China | 中级 | 一个在大陆的美国博主，拍一些旅游、文化相关的Vlogs， 写实风格。 除了拍大陆内容，也有美国以及其他国家的旅行内容。 | 9.97K subscribers | YTB](https://www.youtube.com/@KerryDowdleinChina)**
+
+  - [Hi! I'm Kerry Dowdle from Florida! I've been traveling all over China. I'm here to share some of my amazing adventures, enjoy some great food, and spread some positive energy :) xx]{s}
+  - [大家好！我是来自佛罗里达的Kerry Dowdle！我一直在中国各地旅行，分享我的奇妙冒险，品尝美食，并传递满满的正能量 :) xx{g}
+
+  ---
+  - [⚡ If you enjoy my videos, don’t forget to hit the like button 👍, subscribe 🔔, and share with your friends so more people can experience the beauty of China!]{s}
+  - [⚡如果你喜欢我的视频，请点个赞👍，订阅我的频道🔔，并把视频分享给你的朋友们，让更多人一起感受中国的美好！{g}
+
+  - [你试过在夏天穿着汉服在西湖边读诗吗？](https://www.youtube.com/watch?v=_T5KzJgUxLQ)
+
+---
+**[Doobydobap·美食博主]{e}**
+* **[Doobydobap | 中级 | 非常幽默搞笑、旅行、食物内容 | 4.49M subscribers | YTB](https://www.youtube.com/@Doobydobap)**
+
+  - **[Home - Doobydobad](https://doobydobap.com)**
+
+  ---
+  - [100 种做方便面的方法](https://www.youtube.com/watch?v=UlafoXGyx6g)
+
+---
+**[Tiny Home Tours·小户型设计]{s}**
+* **[Tiny Home Tours | 小户型设计 | 1.9M subscribers | YTB](https://www.youtube.com/@TinyHomeTours/videos)**
+
+  - [Tiny Home Tours | 小家旅游](https://tinyhometours.buzzsprout.com/)
+
+  ---
+  - [Welcome.]{s}
+  - [欢迎]{g}
+
+  ---
+  - [Here at Tiny Home Tours, we are passionate about all things tiny living.]{s}
+  - [在微型住宅旅游，我们热衷于所有关于"微型住宅"生活的事物。]{g}
+
+  ---
+  - [You’ll find tiny homes, school bus conversions, camper vans, ambulance and box truck conversions, RVs, shipping containers, and more.]{s}
+  - [你会发现微型住宅、校车改装、露营车、救护车和箱式卡车改装、房车、集装箱等多种车型。]{g}
+
+  ---
+  - [We’re excited about showcasing how people make this life work, whether that’s through multiple streams of income, remote work, seasonal work, or plain old ingenuity and creativity.]{s}
+  - [我们很期待展示人们如何让这种生活运转起来，无论是通过多元收入来源、远程工作、季节性工作，还是单纯的创造力和创造力。]{g}
+
+  ---
+  - [Living life outside of the four walls of a traditional home takes courage.]{s}
+  - [生活在传统家庭的四面墙之外需要勇气。]{g}
+
+  ---
+  - [We’re eager to tour with anyone who has taken the plunge to minimize and live more intentionally.]{s}
+  - [我们渴望与任何敢于减少和更有意识生活的人一起巡演。]{g}
+
+  ---
+  - [It doesn’t matter if your build costs $5K or $100K!]{s}
+  - [无论你的建造成本是5000美元还是10万美元！]{g}
+
+  ---
+  - [Below you’ll find links to our social channels, courses we’ve created on everything from turning a school bus into a tiny home on wheels to how to make money on the road, our podcast, and our newsletter subscription.]{s}
+  - [下面你会看到我们的社交频道链接，我们创建的课程涵盖从将校车改造成移动微型住宅，到如何在路上赚钱，我们的播客，以及订阅通讯。]{g}
+
+  ---
+  - [Our Podcast - tinyhometours.buzzsprout.com]{s}
+  - [Our Website - tinyhometours.com]{s}
+  - [我们的播客 - tinyhometours.buzzsprout.com]{g}
+  - [我们的网站 - tinyhometours.com]{g}
+
+  ---
+  - [Her Tiny Home Will Change How You Think About Interior Design](https://www.youtube.com/watch?v=HSWOZdMA1n8)
+
+---
+**[Living Big In A Tiny House]{s}**
+* **[Living Big In A Tiny House | 4.78M subscribers | YTB](https://www.youtube.com/@livingbig/videos)**
+  - [This Stunning Tiny Home Gave Them a Huge Head Start in Life](https://www.youtube.com/watch?v=UaQqgl78JNE)
+
+---
+**[Bus Off with Josie · 2026.07.08]{e}**
+* **[Bus Off with Josie | 388K | YTB](http://youtube.com/@BusOffwithJosie/videos)**
+  - [I Cant Afford a House... so I Live in a Cottage-Core Bus by the Sea instead](https://www.youtube.com/watch?v=nS-O2cMaupo)
+
+---
+**[Mind the Game]{s}**
+* **[Mind the Game | 高阶 |  勒布朗·詹姆斯的播客频道 | 体育 | 911K | YTB](https://www.youtube.com/@MindTheGamePodcast)**
+
+  - [Mind The Game is an entry into the heralded basketball minds of LeBron James and Steve Nash.]{s}
+  - [《Mind The Game》是勒布朗·詹姆斯和史蒂夫·纳什备受赞誉的篮球心灵之作。]{g}
+
+  ---
+  - [The two sit down every other Tuesday to discuss the state of the game, dissect X’s and O’s, and wax poetic about the game they love.]{s}
+  - [两人每隔一个星期二坐下来讨论游戏现状，剖析各种细节，并对他们热爱的这项运动充满诗意。]{g}
+
+  ---
+  - [Presented by UNINTERRUPTED and Wondery.]{s}
+  - [由UNINTERRUPTED和Wondery呈现。]{g}
+
+---
+**[The Diary Of A CEO]{s}**
+* **[The Diary Of A CEO | 高阶 | 嘉宾行业大牛，内容知识含金量超高。主持人英国人 | 19M subscribers |   YTB](https://www.youtube.com/@TheDiaryOfACEO)**
+
+  - [64% of our viewers don't realise they don't subscribe, please double check, thank you!!]{s}
+  - [64%的观众不知道自己没订阅，请再确认一下，谢谢！！]{g}
+
+  ---
+  - [An AI Expert Warning_ 6 People Are (Quietly) Deciding Humanity’s Future! We Must Act Now! | 人工智能专家：（警告）2030年可能是无法回头的关键点！我们被告知的有关人工智能的信息是假的！](https://www.youtube.com/watch?v=P7Y-fynYsgE)
+  - [Dopamine Expert_ Short Form Videos Are Frying Your Brain! This Is A Dopamine Disaster! | 多巴胺专家：酒精会重塑你的大脑！这是一次多巴胺灾难](https://www.youtube.com/watch?v=2ZKLaUbB33o)
+  - [WW3 Threat Assessment_ World War III Has Quietly Started! | 第三次世界大战威胁评估：第三次世界大战已悄然开始！](https://www.youtube.com/watch?v=8qObdS-bhRM)
+
+---
+**[The Diary Of A CEO Clips]{s}**
+* **[The Diary Of A CEO Clips | 精品节选 | 2.58M subscribers |  YTB](https://www.youtube.com/@TheDiaryOfACEOClips/videos)**
+
+  ---
+  - [This Channel is where we showcase the best clips from The Diary Of A CEO, hosted by Steven Bartlett, this show is an invitation to rethink what’s possible.]{s}
+  - [这个频道是我们展示《CEO日记》中最精彩片段的地方，由史蒂文·巴特利特主持，这个节目邀请大家重新思考可能性。]{g}
+
+  ---
+  - [Through honest conversations with global experts, visionaries, and game-changers, we explore refreshing ideas and mindsets that shape our lives.]{s}
+  - [通过与全球专家、远见者和改变游戏规则者的坦诚对话，我们探索塑造我们生活的新鲜思想和思维方式。]{g}
+
+  ---
+  - [Whether you’re chasing a dream, navigating change, or simply looking for a new perspective, this is the space for curious, open minds and big ambitions.]{s}
+  - [无论你是在追逐梦想、应对变化，还是仅仅在寻找新的视角，这里都是好奇、开放心态和宏大抱负的空间。]{g}
+
+  ---
+  - [Nuclear Expert WARNS: "You Have No Idea What's Coming" | 核专家警告："你根本不知道接下来发生的事"](https://www.youtube.com/watch?v=fnGw_mT1278)
+  - [AI Expert WARNS: "You're Not Ready For 2027"](https://www.youtube.com/watch?v=m94OMx1eBy0)
+
+---
+**[SMii7Y]{s}**
+* **[SMii7Y | 高阶 | 多人聊天、高效、调侃 | 8.93M subscribers |  YTB](https://www.youtube.com/@SMii7Y/videos)**
+
+  - [Pronounced "Smitty" -  Gameplay, Funny Moments, Hilarity & More!]{s}
+  - [发音为"Smitty"——游戏玩法、搞笑时刻、搞笑元素等！]{g}
+
+  ---
+  - [Use code S7 on Gamer Supps for 10% OFF your order!]{s}
+  - [在Gamer Supps使用代码S7，订单享九折优惠！]{g}
+
+---
+**[SeanDoesMagic]{s}**
+* **[SeanDoesMagic | 高阶 | 搞笑、调侃 | 13.3M subscribers |  YTB](https://www.youtube.com/@SeanDoesMagic/videos)**
+
+  - [Just a lil magician ❤️📧]{s}
+  - [只是个小魔术师 ❤️ 📧]{g}
+
+  ---
+  - [For business inquiries please contact my manager Ronit Cohn at ronit@cohntalent.com]{s}
+  - [如需商业咨询，请联系我的经理Ronit Cohn，ronit@cohntalent.com]{g}
+
+---
+**[The Late Late Show with James Corden]{s}**
+* **[The Late Late Show with James Corden | 高阶 | 主持人英音 | 28.2M subscribers |  YTB](https://www.youtube.com/@TheLateLateShow)**
+
+  - [This is the official YouTube channel for The Late Late Show with James Corden on CBS.]{s}
+  - [这是CBS《詹姆斯·科登深夜秀》的官方YouTube频道。]{g}
+
+---
+**[Jimmy Kimmel Live]{s}**
+* **[Jimmy Kimmel Live | 高阶 | 脱裤秀访谈 | 22.1M subscribers |  YTB](https://www.youtube.com/@JimmyKimmelLive)**
+
+  - [The official Jimmy Kimmel Live!]{s}
+  - [官方吉米·金梅尔现场！]{g}
+
+  ---
+  - [YouTube Channel.]{s}
+  - [YouTube频道。]{g}
+
+  ---
+  - [Home of Celebrities Read Mean Tweets, YouTube Challenges and the rest of your favorite viral late night videos.]{s}
+  - [名人阅读"恶意推文"、"YouTube挑战"以及你最喜欢的深夜病毒视频的家园。]{g}
+
+---
+**[The Tonight Show Starring Jimmy Fallon]{s}**
+* **[The Tonight Show Starring Jimmy Fallon | 中阶 | 脱裤秀访谈 | 34.1M subscribers |  YTB](https://www.youtube.com/@fallontonight)**
+
+  - [The official home of The Tonight Show Starring Jimmy Fallon!]{s}
+  - [吉米·法伦主持的《今夜秀》官方主台！]{g}
+
+  ---
+  - [The Tonight Show is the longest-running talk show on television and the #1 late-night program on digital.]{s}
+  - [《今夜秀》是电视上播出时间最长的脱口秀节目，也是数字频道的#1深夜节目。]{g}
+
+  ---
+  - [Watch extended celebrity guest interviews, comedy sketches, parodies, games, and, of course, Jimmy’s Monologue and Thank You Notes!]{s}
+  - [观看加长版名人嘉宾访谈、喜剧小品、恶搞、游戏，当然还有吉米的独白和感谢信！]{g}
+
+  ---
+  - [You’ll also find exclusive original content including digital shorts, behind the scenes series, and more.]{s}
+  - [你还会发现独家原创内容，包括数字短片、幕后花絮等。]{g}
+
+  ---
+  - [Taped in front of a live studio audience from Studio 6B at 30 Rockefeller Center in New York City, "The Tonight Show Starring Jimmy Fallon" airs weeknights at 11:35/10:35c on NBC and is available on demand on Peacock.]{s}
+  - [《今夜秀主演吉米·法伦》在纽约市洛克菲勒中心30号6B演播室现场录制，NBC每周一至周五晚11：35/10：35c播出，并可在Peacock点播。]{g}
+
+  ---
+  - [Stream now: https://bit.ly/2AYGd0x]{s}
+  - [立即观看：https://bit.ly/2AYGd0x]{g}
+
+  ---
+  - **[Alysa Liu Reacts to Historic U.S. Figure Skating Win, Quizzes Jimmy on His Figure Skating Knowledge | 刘艾丽莎对美国花样滑冰历史性胜利的回应，向吉米提问他的花样滑冰知识](https://www.youtube.com/watch?v=qYTYDm1IOQw)**
+
+---
+**[Fred Liu]{s}**
+* **[Fred Liu | 中阶 | 男、生活记录、常有朋友出境多人聊天场景 | 815K | YTB](https://www.youtube.com/@Freddielooo/videos)**
+
+  - [Hi friends, My name is Fred and I make skits and vlogs]{s}
+  - [大家好， 我叫弗雷德，我制作小品和视频日志]{g}
+
+  ---
+  - [Maybe one day I can inspire you to do something great (but give me 50% equity) Instagram: @asxpliu contact: fred@lifeisajob.com]{s}
+  - [也许有一天我能激励你做些伟大的事（但给我50%的股权） Instagram：@asxpliu 联系方式：fred@lifeisajob.com]{g}
+
+  ---
+  - [I'm going to be a (foster) dad.](https://www.youtube.com/watch?v=8l7WbFn31jk)
+
+---
+**[ur mom ashley]{e}**
+* **[ur mom ashley | 中阶 | 女、生活写实记录 | 2.12M subscribers |  YTB](https://www.youtube.com/@urmomashley)**
+
+---
+**[Beautiful Twin Sisters]{s}**
+* **[Beautiful Twin Sisters | 85.5K | YTB](https://www.youtube.com/@BeautifulTwinSistersPod/videos)**
+
+---
+**[Echo Browne]{s}**
+* **[Echo Browne | 中阶 | 女、美高中 | 269K | YTB](https://www.youtube.com/@echobrownevlogs/videos)**
+
+  - [new uploads every week 👀 Welcome to the channel!]{s}
+  - [每周都有新上传👀 内容，欢迎来到频道！]{g}
+
+  ---
+  - [💋 student life 📚| lifestyle ☀️| filmmaking 🎬| confidence & advice 💕 Subscribe and let's grow together!]{s}
+  - [💋 学生生活 📚 | 生活方式 ☀️ | 电影制作 🎬 | 自信与建议 💕 订阅 吧，让我们一起成长！]{g}
+
+  ---
+  - [🌷business inquires: contact@seralunestudios.com]{s}
+  - [🌷 商业咨询：contact@seralunestudios.com]{g}
+
+---
+**[Max Reisinger]{s}**
+* **[Max Reisinger | 中阶 | 男、美高已毕业、拍摄剪辑很棒。 | 782K | YTB](https://www.youtube.com/@MaxReisinger/featured)**
+
+  - [This channel was an optimistic experiment aimed at encapsulating what it means to grow up and find your place in this modern-day, fast-moving, and ever-changing world.]{s}
+  - [这个频道是一个乐观的实验，旨在概括成长和在这个现代、快速变化、不断变化的世界中找到归属感。]{g}
+
+  ---
+  - [⊶ (Consider it a coming-of-age movie, but broken up into mini episodes and behind-the-scenes looks into the story) ꐕ 🛋 Follow me on Instagram for everything that happens in between these videos - https://instagram.com/maxbrsee 🪴Connect on Linkedin - https://www.linkedin.com/in/maxreisinger 🏕 Learn more about Creator Camp - https://creatorcamp.co .Thanks for stopping by!]{s}
+  - [⊶ （把它当作成长电影，但分为小集和幕后故事） ꐕ 🛋 关注我的Instagram，了解这些视频之间的所有动态——https://instagram.com/maxbrsee 🪴在LinkedIn上联系——https://www.linkedin.com/in/maxreisinger 🏕 了解更多关于创作者营的信息 - https://creatorcamp.co 感谢你的到来！]{g}
+
+---
+**[Elliot Choy]{s}**
+* **[Elliot Choy | 中阶 | 男、已毕业要往前翻大学生活Vlog。| 1.33M subscribers |  YTB](https://www.youtube.com/@ELLIOTCHOY/videos)**
+
+  - [Hi ~ I’m Elliot, based in NYC, making videos, living life.]{g}
+  - [嗨~我是Elliot，常驻纽约市，制作视频，过生活。]{g}
+
+---
+**[Nayomique]{s}**
+* **[Nayomique | 初中阶 | 在大陆创业的美国人 | 11.6K | YTB](https://www.youtube.com/@NayomiqueOfficial)**
+
+---
+**[Katherine's Journey to the East 阳离子东游记]{e}**
+* **[Katherine's Journey to the East 阳离子东游记 | 初中阶 | 一位同新疆人结婚生活在大陆沿海地区的美国人 | 157K | YTB](https://www.youtube.com/@kats_journey_east)**
+
+  - [CHINA OFF THE BEATEN PATH 🚲🌻 Sharing my life in rural China 🐓🌾]{s}
+  - [中国 偏离人🚲🌻迹 分享我的生活 在中国🐓🌾 农村]{g}
+
+  ---
+  - [Hi everyone, I'm Katherine from the United States 🇺🇸 currently living in a mountain village in northern Zhejiang Province.]{s}
+  - [大家好，我是来自美国🇺🇸的凯瑟琳，目前住在浙江省北部的一个山村。]{g}
+
+  ---
+  - [I got my masters in Environmental Engineering at Nanjing University and I am now working at an environmental organization called Green Zhejiang while also running this YouTube channel.]{s}
+  - [我在南京大学获得环境工程硕士学位，现在在一个名为"绿色浙江"的环保组织工作，同时运营这个YouTube频道。]{g}
+
+  ---
+  - [Come with me on a journey of discovering the endless stories of China's people and its beautiful scenery from oceans to mountains to villages to everything in between - and a few interesting snippets of working at a Chinese NGO 🏞]{s}
+  - [跟随我踏上一段旅程，探索中国人民和其美丽风景的无尽故事，从海洋到山脉再到村庄，再到介于两者之间的一切——还有一些在中国非政府组织🏞工作的有趣片段]{g}
+
+---
+**[This Is How We Bingham]{s}**
+* **[This Is How We Bingham | 中阶 | 小孩家庭 | 1.33M subscribers |  YTB](https://www.youtube.com/@thisishowwebingham)**
+
+  - [Life is for living and we LOVE living life!]{s}
+  - [生活就是为了活着，而我们热爱生活！]{g}
+
+  ---
+  - [Focused on finding the positive in every situation.]{s}
+  - [专注于在每种情况下寻找积极的一面。]{g}
+
+  ---
+  - [We are a dynamic and energetic family of seven! 🤪]{s}
+  - [我们是一个充满活力、充满活力的七口之家！🤪]{g}
+
+  ---
+  - [We are the HAPPIEST family on YouTube!!]{s}
+  - [我们是YouTube上最幸福的家庭！！]{g}
+
+  ---
+  - [(maybe even the world)]{s}
+  - [（甚至可能是全世界）]{g}
+
+  ---
+  - [We love SHARING our happiness with all of you!]{s}
+  - [我们喜欢与大家分享我们的快乐！]{g}
+
+  ---
+  - [This Is How We Bingham!]{s}
+  - [这就是我们宾厄姆的做法！]{g}
+
+  ---
+  - [Join us on this adventure and let's take life's everyday joy to the extreme!]{s}
+  - [加入我们的冒险，让我们将生活中的日常乐趣发挥到极致！]{g}
+
+---
+**[Us The Duo]{s}**
+* **[Us The Duo | 中阶 | 小孩家庭 | 音乐 | Music | 2.06M subscribers |  YTB](https://www.youtube.com/@ustheduo/featured)**
+  - [Top Hits of 2023 - Us The Duo](https://www.youtube.com/watch?v=sMChO6ex5lw)
+
+---
+**[J House Vlogs]{s}**
+* **[J House Vlogs | 中阶 | 爸妈带着一群小孩世界各地旅居 | 3.55M subscribers |  YTB](https://www.youtube.com/@jhousevlogs/featured)**
+
+  - [Welcome to J House Vlogs.]{s}
+  - [欢迎来到J House Vlogs。]{g}
+
+  ---
+  - [We love sharing our life, adventures, and travels around the world.]{s}
+  - [我们喜欢分享我们的生活、冒险和环游世界。]{g}
+
+  ---
+  - [We are Kendra and Jeremy with our kids Isaac, Elise, Caleb, Laura, and Janae.]{s}
+  - [我们是肯德拉和杰里米，还有我们的孩子艾萨克、伊莉丝、凯勒布、劳拉和贾奈。]{g}
+
+  ---
+  - [We believe in learning, laughing, and growing together as a family.]{s}
+  - [我们相信作为一个家庭一起学习、欢笑和成长。]{g}
+
+  ---
+  - [Come join us for family moments, travel experiences, and everyday life.]{s}
+  - [欢迎加入我们，共度家庭时光、旅行体验和日常生活。]{g}
+
+---
+**[The LaBrant Fam]{s}**
+* **[The LaBrant Fam | 中阶 | God and family | 12.7M subscribers |  YTB](https://www.youtube.com/@ColeAndSav/featured)**
+  - [OUR WEDDING VIDEO. Vows to 4 year old daughter](https://www.youtube.com/watch?v=MK5zVLYXzyg)
+
+---
+**[The Crosbys]{s}**
+* **[The Crosbys | 初中阶段衔接 | 有一个很有意思的小孩口播列表 | Music | 4.68M subscribers |  YTB](https://www.youtube.com/@TheCrosbys/videos)**
+  - [Ocean Eyes - Billie Eilish (12-year-old Claire Crosby Live Cover)](https://www.youtube.com/watch?v=4cUuxGNY9D4)
+
+---
+**[English with Brittany]{s}**
+* **[English with Brittany | 初中阶段衔接 | 小孩的日常生活记录 | 421K | YTB](https://www.youtube.com/@EnglishwithBrittany)**
+  - [Teach English to Your Baby or Child! ✨ 30-Minute MASTERCLASS for Parents](https://www.youtube.com/watch?v=seKOJ2hhHL0)
+
+---
+**[Ariannita la Gringa]{e}**
+* **[Ariannita la Gringa | 初阶 | 生活实用英文 | English Teacher | 2.11M subscribers |  YTB](https://www.youtube.com/@ariannitalagringa/videos)**
+  - **Hey! I'm Ariannita, an English teacher. Let's boost your real-world English skills. Subscribe and learn!**
+
+---
+**[Learn English with Bob the Canadian]{s}**
+* **[Learn English with Bob the Canadian | 0基础 | 内容量巨大，风格偏写实记录 | 2.56M subscribers |  YTB](https://www.youtube.com/@LearnEnglishwithBobtheCanadian/videos)**
+
+  - [Do you want to learn English?]{s}
+  - [你想学英语吗？]{g}
+
+  ---
+  - [Then you have come to the right place.]{s}
+  - [那么你来对地方了。]{g}
+
+  ---
+  - [Each week I upload 2 to 3 videos to help you learn and improve your English.]{s}
+  - [我每周上传2到3个视频，帮助你学习和提升英语水平。]{g}
+
+  ---
+  - [I upload videos that will help you improve your basic English vocabulary, videos that will help you understand and pronounce com]{s}
+  - [我上传的视频可以帮助你提升基础英语词汇，帮助你理解和发音常用英语短语的视频，以及一些旨在鼓励你学习英语的视频。
+
+  ---
+  - [Please enjoy these videos as you continue to work on your English]{s}
+  - [请在继续学习英语的过程中欣赏这些视频]{g}
+
+---
+**[English by Jay - Sprout]{s}**
+* **[English by Jay - Sprout | 0基础 | 剪辑很棒，比一般英文频道要更有意思 | 601K | YTB](https://www.youtube.com/@englishbyjay.official)**
+
+  - [Watch more of my videos and learn English the natural way with Sprout 🌱 https://sproutlanguage.com/]{s}
+  - [多看我的视频，用Sprout 🌱自然学习英语 sproutlanguage.com]{g}
+
+---
+**[Volka English]{s}**
+* **[Volka English | 0基础 | 初阶 | 内容风格非常一致，画质很好 | 1.37M subscribers |  YTB](https://www.youtube.com/@VolkaEnglish)**
+
+---
+**[Miki Rai]{e}**
+* **[Miki Rai | 1.42M subscribers | YTB](https://www.youtube.com/@mikirai/videos)**
+
+  ---
+  - [Welcome to life, unfiltered ft. my cat Lily, dog Lucky and husband Kevin.]{s}
+  - [欢迎来到生活，毫无过滤地与我的猫莉莉、狗拉基以及丈夫凯文一起。]{g}
+
+  ---
+  - [Follow us through our everyday adventures, surgical residency and the highs and lows of life in Seattle.]{s}
+  - [跟随我们一起经历日常冒险、外科住院医师培训以及西雅图生活的起伏。]{g}
+
+---
+**[martine skaret | norwegian 挪威]{e}**
+* **[martine skaret | 26.3K subscribers | YTB](https://www.youtube.com/@martinejskaret/videos)**
+
+  ---
+  - [hi, I'm martine, a norwegian in england on a mission to make the most of my 20s.]{s}
+  - [你好，我是Martine，一个在英国的挪威人，正致力于充分利用我的二十多岁。]{g}
+
+  ---
+  - [on this channel we're trying to juggle working in london, exploring the world, and also slow, cosy days at home in the english countryside, all with a touch of scandi fashion, of course x]{s}
+  - [在这个频道上，我们试图平衡在伦敦工作、探索世界，以及在英国乡村家中悠闲舒适的时光，当然还带有一点斯堪的纳维亚时尚元素 x]{g}
+
+  - [idyllic days in stockholm & the archipelago](https://www.youtube.com/watch?v=c8yYEzg17YU)
+
+---
+**[Nischa]{e}**
+* **[Nischa | 投资 | 2.25M subscribers |  YTB](https://www.youtube.com/@nischa)**
+  - [I’m a former Investment Banker (with an accountancy qualification) and on this channel we explore all things personal finance, self development and business.]{s}
+  - [我曾是一名投资银行家（拥有会计学资格），在这个频道中我们探讨所有关于个人理财、自我发展和商业的话题。]{g}
+
+  ---
+  - Get my free spending tracker: https://nischa.me/ist/
+  - 获取我的免费支出追踪器：https://nischa.me/ist/
+
+  ---
+  - [8 TINY Habits to Become Financially Literate In 2026](https://www.youtube.com/watch?v=uXTREehuNFU)
+
+---
+**[Bg2 Pod]{s}**
+* **[Bg2 Pod | 103K subscribers | YTB](https://www.youtube.com/@Bg2Pod)**
+
+  - [Open Source bi-weekly convo w @altcap & @bgurley on all things tech, markets, investing & capitalism]{s}
+  - [开源双周一次的对话，内容涵盖科技、市场、投资与资本主义@altcap与@bgurley]{g}
+
+  ---
+  - [All things AI w @altcap @sama & @satyanadella. A Halloween Special.](https://www.youtube.com/watch?v=Gnl833wXRz0)
+    - [Brad Gerstner sits down with Satya Nadella (Microsoft) and Sam Altman (OpenAI) to unpack the $3 trillion AI buildout transforming technology, business, and the global economy.]{s}
+    - [Brad Gerstner 与 Satya Nadella（Microsoft）和 Sam Altman（OpenAI）坐下来，剖析这场价值 3 万亿美元的人工智能建设，正在改变科技、商业和全球经济。]{g}
+
+    ---
+    - [They dive deep into the OpenAI–Microsoft partnership, how it unlocked massive scale in the cloud, and what it reveals about the future of intelligence and capital.]{s}
+    - [他们深入探讨了OpenAI与Microsoft的合作，如何实现云端的大规模发展，以及它揭示了智能和资本的未来。]{g}
+
+    ---
+    - [Nadella breaks down how Microsoft is expanding Azure and Copilot to meet explosive demand.]{s}
+    - [Nadella 解析了 Microsoft 如何扩展 Azure 和 Copilot 以满足爆炸式增长的需求。]{g}
+
+    ---
+    - [Altman shares his view on progress, power, and the human drive to push boundaries.]{s}
+    - [奥特曼分享了他对进步、权力以及人类突破界限驱动力的看法。]{g}
+
+    ---
+    - [A candid, energizing conversation about building the future at scale.]{s}
+    - [一场坦率、充满活力的对话，讨论如何大规模建设未来。]{g}
+
+    ---
+    - [Enjoy another episode of BG2!]{s}
+    - [祝大家继续享受《博德之门2》的精彩内容！]{g}
+
+---
+**[All-In Podcast]{s}**
+* **[All-In Podcast | 1.11M subscribers | YTB](https://www.youtube.com/@allin)**
+
+  - [Chamath Palihapitiya, Jason Calacanis, David Sacks & David Friedberg cover all things economic, tech, political, social & poker.]{s}
+  - [Chamath Palihapitiya、Jason Calacanis、David Sacks 和 David Friedberg 涵盖经济、科技、政治、社会和扑克等所有相关内容。]{g}
+
+  ---
+  - Follow the besties:
+    * https://x.com/chamath
+    * https://x.com/Jason
+    * https://x.com/DavidSacks
+    * https://x.com/friedberg
+  - Follow the pod:
+    * https://x.com/theallinpod
+    * https://www.instagram.com/theallinpod
+    * https://www.tiktok.com/@theallinpod
+    * https://www.linkedin.com/company/allinpod
+  - 关注闺蜜们:
+    * https://x.com/chamath
+    * https://x.com/Jason
+    * https://x.com/DavidSacks
+    * https://x.com/friedberg
+  - 关注 播客:
+    * https://x.com/theallinpod
+    * https://www.instagram.com/theallinpod
+    * https://www.tiktok.com/@theallinpod
+    * https://www.linkedin.com/company/allinpod
+
+  ---
+  - [Massive Somali Fraud in Minnesota with Nick Shirley, California Asset Seizure, $20B Groq-Nvidia Deal | 明尼苏达州与尼克·雪莉的大规模索马里诈骗案，加州资产没收，200亿美元Groq-Nvidia交易](https://www.youtube.com/watch?v=bhpd4NeTbCI)
+
+---
+**[Lex-Friedman·Math]{s}**
+* **[Lex-Friedman | Math | 5.04M subscribers | YTB](https://www.youtube.com/@lexfridman/videos)**
+
+  - [Lex Fridman Podcast and other videos.]{s}
+  - [莱克斯·弗里德曼播客及其他视频。]{g}
+
+  ---
+  - [Infinity, Paradoxes, Gödel Incompleteness & the Mathematical Multiverse | Lex Fridman Podcast | 无限、悖论、哥德尔不完备性与数学多元宇宙 | 莱克斯·弗里德曼播客](https://www.youtube.com/watch?v=14OPT6CcsH4)
+
+---
+**[Latent 潜在 Space]{s}**
+* **[Latent Space | 116K subscribers | AI | YTB](https://www.youtube.com/@LatentSpacePod/videos)**
+
+  ---
+  - [The first place where 90,000+ AI Engineers gather to talk models, tools and ideas.]{g}
+  - 这是9万名AI工程师聚集讨论模型、工具和想法的第一个场所。]{g}
+
+  ---
+  - [Breaking news today you will use at work tomorrow!]{g}
+  - [今天的突发新闻，明天你将在工作中使用]{g}
+
+  ---
+  - [Full show notes and newsletter at https://latent.space]{g}
+  - [完整节目笔记和通讯请见 https://latent.space]{g}
+
+  ---
+  - [State of Research Funding Beyond NSF, Slingshots, Open Frontiers — Andy Konwinski, Laude Institute](https://www.youtube.com/watch?v=ZagdY6UJYL4)
+
+---
 ### 0004. h的重启日记
 **[h的重启日记]{e}**
 * **[h的重启日记 | 2.71K subscribers | YTB](https://www.youtube.com/channel/UCOZF855ZM9fhDgztFUArvNg)**
@@ -901,9 +1549,9 @@
   - **[How to Speak English Fluently | 如何流利 地说英语](https://www.youtube.com/watch?v=dWmUsWorYh0)**
 
 ---
-### 0011. Learn English Vlog
+### 0011. Leah's English 莉雅老师
 **[Leah's English 莉雅老师]{e}**
-* **[Leah's English 莉雅老师 | 230K subscribers | YTB](https://www.youtube.com/@Leah%E7%9A%84%E5%B0%8F%E6%97%A5%E8%AE%B0/videos)**
+* **[Leah's English 莉雅老师 | 242K subscribers | YTB](https://www.youtube.com/@Leah%E7%9A%84%E5%B0%8F%E6%97%A5%E8%AE%B0/videos)**
 
   - [Welcome! Let's learn some authentic English!]{s}
   - [欢迎大家跟我一起学习英语口语～]{g}
@@ -919,676 +1567,6 @@
   ---
   - [My experience as an American traveling in China！| 一个美国人在中国旅行的真实感受！](https://www.youtube.com/watch?v=yagAdzdxmvI)
   - [How to become fluent in any language | 英语母语者也要背单词吗](https://www.youtube.com/watch?v=Qfnly99n1bY)
-
----
-**[Biubiu仔仔]{s}**
-* **[Biubiu仔仔 | 沉浸式练习英语口语 | 佰章 | Douyin](https://v.douyin.com/MUMd0LtI8WE/)**
-  - [How to Speak English Fluently？](https://v.douyin.com/2bueQ6v6XVo/)
-  - [How to Speak English Fluently？ Do you want to speak English fluently? Do you feel nervous when you try to speak? In this video, we will help you! We will teach you step by step, in very easy English. You will learn how to speak clearly, how to practice every day, and how to stop being afraid.]{g}
-
----
-**[Michelle Khare]{s}**
-* **[Michelle Khare | YouTube 的冒险家 | 5.49M subscribers | 中阶 | YTB](https://www.youtube.com/@MichelleKhare)**
-
-  - [YouTube's Daredevil 😈 For business Inquiries: michellekhare+business@gmail.com Challenge Accepted follows Michelle Khare as she attempts the world's most difficult lifestyles, stunts, and professions.]{s}
-  - [YouTube的《商业咨询夜魔😈侠 ： michellekhare+business@gmail.com 挑战接受》跟随米歇尔·卡尔尝试世界上最艰难的生活方式、特技和职业。]{g}
-
-  ---
-  - [AWARDS: 2023 Streamy WINNER - Show of the Year - Challenge Accepted 2022]{s}
-  - [奖项： 2023年Streamy获奖者 - 年度节目 - 挑战接受 2022年]{g}
-
-  ---
-  - [Streamy WINNER - Best Unscripted Series - Challenge Accepted  2022 Streamy Nominee - Show of The Year  2019 Shorty Nominee - Creator of The Year REPRESENTATION: Gersh - Keith Bielory PUBLICITY:  imPRint - Emily Rennert, Lauren Denker  SPEAKING ENGAGEMENTS:  Lavin - Charles Yao]{s}
-  - [Streamy获奖者 - 最佳无剧本剧集 - 挑战 接受 2022年 Streamy提名 - 年度节目 2019 短片提名 - 年度创作者 代表： Gersh - Keith Bielory 宣传： imPRint - Emily Rennert， Lauren Denker 演讲 嘉宾： Lavin - Charles Yao]{g}
-
----
-**[Max Amini]{s}**
-* **[Max Amini | 了解即将举行的活动和演出 | 高阶 | 4.68M subscribers | YTB](https://www.youtube.com/@MaxAmini)**
-  - [𝐓𝐈𝐂𝐊𝐄𝐓𝐒 𝐎𝐍 𝐒𝐀𝐋𝐄 𝐍𝐎𝐖!]{s}
-  - [门票现已开售！]{g}
-
-  ---
-  - [for upcoming events and shows! Please visit MAXAMINI.COM]{s}
-  - [关于即将到来的活动和演出！ 请访问 MAXAMINI.COM]{g}
-
----
-**[Blondie in China]{s}**
-* **[Blondie in China | 嗨！我是来自澳大利亚的艾米！过去十年间，我断断续续地在中国旅行。今天来这里和大家分享我的奇遇，品尝美食，传递正能量  | 中阶 | 607K subscribers | YTB](https://www.youtube.com/@BlondieinChina)**
-  - [Hey! I'm Amy from Australia!]{s}
-  - [嘿！我是来自澳大利亚的艾米！]{g}
-
-  ---
-  - [I've been travelling around China on and off for the last 10 years now.]{s}
-  - [过去十年里，我断断续续地在中国各地旅行。]{g}
-
-  ---
-  - [I'm here to share some of my crazy adventures, eat some yummy food, and spread positive vibes :) xx]{s}
-  - [我在这里分享一些疯狂的冒险，吃点美味的食物，传播正能量:)xx]{g}
-
----
-**[emma chamberlain]{s}**
-* **[emma chamberlain | 中阶 | 12M subscribers | YTB](https://www.youtube.com/@emmachamberlain)**
-
-  - [other stuff i do, listen to me talk on my podcast "Anything Goes," available for free anywhere you stream podcasts.]{s}
-  - [我还做的其他事情，比如 在我的播客《Anything Goes》上听我讲话，这个播客在你听播客的地方免费收听。]{g}
-
-  ---
-  - [watch video episodes on spotify and youtube.]{s}
-  - [在Spotify和YouTube上观看视频集。]{g}
-
-  ---
-  - [new episodes every thursday and sunday. find my coffee company online at www.chamberlaincoffee.com, on social media @chamberlaincoffee, and possibly at a grocery store near you...]{s}
-  - [每周四和周日更新新剧集。 在 www.chamberlaincoffee.com、社交媒体@chamberlaincoffee，甚至你附近的超市找到我的咖啡公司......]{g}
-
----
-**[Girls Gone Bible]{e}**
-* **[Girls Gone Bible | 874K subscribers | YTB](https://www.youtube.com/@GirlsGoneBible/videos)**
-
-  - [Podcast hosted by Angela Halili and Arielle Reitsma.]{s}
-  - [播客由安吉拉·哈利利和阿丽尔·雷茨玛主持。]{g}
-
-  ---
-  - [All things Jesus, all things life.]{s}
-  - [一切关于耶稣，一切关于生命。]{g}
-
-  ---
-  - [A couple of imperfect girls serving an absolutely perfect God.]{s}
-  - [两个不完美的女孩侍奉着一个绝对完美的上帝。]{g}
-
-  ---
-  - [We love you!]{s}
-  - [-Ang & Ari]{g}
-
-  ---
-  - [我们爱你！]{s}
-  - [——安和阿里]{g}
-
----
-**[Daniel Simmons]{s}**
-* **[Daniel Simmons | 更新时尚、生活方式、室内设计和糕点 | 中阶 | 801K subscribers | YTB](https://www.youtube.com/@imdanielsimmons)**
-  - [Digital Diary 🤎 Weekly videos around fashion, lifestyle, interior design & pastries Daniel Simmons New York City, United States Contact: contact@danielsimmonsmedia.com]{s}
-  - [数字日记 🤎 每周视频，内容涵盖时尚、生活方式、室内设计和糕点 丹尼尔·西蒙斯 纽约市，美国 联系方式：contact@danielsimmonsmedia.com]{g}
-
----
-**[Speak English with Bo's Slow English]{s}**
-* **[Speak English with Bo's Slow English | 初级 | 127K subscribers | YTB](https://www.youtube.com/@BoSlowEnglish)**
-  - [Welcome to Bo’s Slow English!]{s}
-  - [欢迎来到Bo的慢英语！]{g}
-
-  ---
-  - [Improve your English speaking, listening, and vocabulary with real-life vlogs, grammar tips, and pronunciation practice — all spoken in slow, clear English. 📘 Want to sound more like a native speaker?]{s}
-  - [通过真实视频日志、语法技巧和发音练习，提升你的英语口语、听力和词汇量——全部用缓慢清晰的英语进行。 📘 想听起来更像母语者吗？]{g}
-
-  ---
-  - [Check out my e-books and video course to practice real English conversations — link to my shop is below!]{s}
-  - [看看我的电子书和视频课程，练习真实的英语会话——我的商店链接在下面！]{g}
-
-  ---
-  - [💛 Want to support my channel?]{s}
-  - [💛 想支持我的频道吗？]{g}
-
-  ---
-  - [You can buy me a coffee — link in bio!]{s}
-  - [你可以请我喝咖啡——链接在简介里！]{g}
-
-  ---
-  - [📱Follow me on Instagram and TikTok for daily tips: IG: @boslowenglish_ TikTok: @boslowenglish New videos every week!]{s}
-  - [📱关注我的Instagram和TikTok，获取每日技巧： IG：@boslowenglish_ TikTok：@boslowenglish 每周都有新视频！]{g}
-
-  ---
-  - [Thank you for learning with me ❤️]{s}
-  - [谢谢你和我❤️一起学习]{g}
-
----
-**[Luke's English Podcast]{s}**
-* **[Luke's English Podcast | 初中级衔接 | 1.85M subscribers | YTB](https://www.youtube.com/@LukesEnglishPodcast)**
-
-  - [An award-winning podcast for learners of English, since 2009.]{s}
-  - 自2009年以来，这是一个获奖的英语学习者播客。]{g}
-
-  ---
-  - [👉 More information about Luke's English Podcast https://teacherluke.co.uk/ 👉 More information about Luke https://teacherluke.co.uk/luke/]{s}
-  - 👉 关于卢克英语播客的更多信息 https://teacherluke.co.uk/ 👉 关于卢克·https://teacherluke.co.uk/luke/ 的更多信息]{g}
-
-  - **[teacherluke | Luke’s ENGLISH Podcast | Learn British English with Luke Thompson](https://teacherluke.co.uk/)**
-
----
-**[Miss Honey]{e}**
-* **[Miss Honey | 初级 | 1.33M subscribers | YTB](https://www.youtube.com/@Slow_English_Podcast)**
-  - [Learn COMPREHENSIBLE English New Posts EVERY Wednesday☀️]{s}
-  - [学习可理解的英语 🗣️ 每周三☀️ 新文章]{g}
-
----
-**[Jalin Siu]{e}**
-* **[Jalin Siu | 中级 |  亚裔女生，写实记录Vlog，类似ur mom ashley 的频道。 有个特色是时常出现多人场景，非常适合扩充社交英文、锻炼多人语境的听力能力。| 1.96M subscribers | YTB](https://www.youtube.com/@jalinsiu)**
-
----
-**[KerryDowdle in China]{e}**
-* **[KerryDowdle in China | 中级 | 一个在大陆的美国博主，拍一些旅游、文化相关的Vlogs， 写实风格。 除了拍大陆内容，也有美国以及其他国家的旅行内容。 | 9.97K subscribers | YTB](https://www.youtube.com/@KerryDowdleinChina)**
-
-  - [Hi! I'm Kerry Dowdle from Florida! I've been traveling all over China. I'm here to share some of my amazing adventures, enjoy some great food, and spread some positive energy :) xx]{s}
-  - [大家好！我是来自佛罗里达的Kerry Dowdle！我一直在中国各地旅行，分享我的奇妙冒险，品尝美食，并传递满满的正能量 :) xx{g}
-
-  ---
-  - [⚡ If you enjoy my videos, don’t forget to hit the like button 👍, subscribe 🔔, and share with your friends so more people can experience the beauty of China!]{s}
-  - [⚡如果你喜欢我的视频，请点个赞👍，订阅我的频道🔔，并把视频分享给你的朋友们，让更多人一起感受中国的美好！{g}
-
-  - [你试过在夏天穿着汉服在西湖边读诗吗？](https://www.youtube.com/watch?v=_T5KzJgUxLQ)
-
----
-**[Doobydobap·美食博主]{e}**
-* **[Doobydobap | 中级 | 非常幽默搞笑、旅行、食物内容 | 4.49M subscribers | YTB](https://www.youtube.com/@Doobydobap)**
-
-  - **[美食博主 | url](https://doobydobap.com)**
-
-  ---
-  - [100 种做方便面的方法](https://www.youtube.com/watch?v=UlafoXGyx6g)
-
----
-**[Tiny Home Tours · 小户型设计]{s}**
-* **[Tiny Home Tours | 小户型设计 | 1.9M subscribers | YTB](https://www.youtube.com/@TinyHomeTours/videos)**
-
-  - **[Tiny Home Tours | 小家旅游](https://tinyhometours.buzzsprout.com/)**
-  - **[Home | Tiny Home Tours](https://www.tinyhometours.com/)**
-
-  ---
-  - [Welcome.]{s}
-  - [欢迎]{g}
-
-  ---
-  - [Here at Tiny Home Tours, we are passionate about all things tiny living.]{s}
-  - [在微型住宅旅游，我们热衷于所有关于"微型住宅"生活的事物。]{g}
-
-  ---
-  - [You’ll find tiny homes, school bus conversions, camper vans, ambulance and box truck conversions, RVs, shipping containers, and more.]{s}
-  - [你会发现微型住宅、校车改装、露营车、救护车和箱式卡车改装、房车、集装箱等多种车型。]{g}
-
-  ---
-  - [We’re excited about showcasing how people make this life work, whether that’s through multiple streams of income, remote work, seasonal work, or plain old ingenuity and creativity.]{s}
-  - [我们很期待展示人们如何让这种生活运转起来，无论是通过多元收入来源、远程工作、季节性工作，还是单纯的创造力和创造力。]{g}
-
-  ---
-  - [Living life outside of the four walls of a traditional home takes courage.]{s}
-  - [生活在传统家庭的四面墙之外需要勇气。]{g}
-
-  ---
-  - [We’re eager to tour with anyone who has taken the plunge to minimize and live more intentionally.]{s}
-  - [我们渴望与任何敢于减少和更有意识生活的人一起巡演。]{g}
-
-  ---
-  - [It doesn’t matter if your build costs $5K or $100K!]{s}
-  - [无论你的建造成本是5000美元还是10万美元！]{g}
-
-  ---
-  - [Below you’ll find links to our social channels, courses we’ve created on everything from turning a school bus into a tiny home on wheels to how to make money on the road, our podcast, and our newsletter subscription.]{s}
-  - [下面你会看到我们的社交频道链接，我们创建的课程涵盖从将校车改造成移动微型住宅，到如何在路上赚钱，我们的播客，以及订阅通讯。]{g}
-
-  ---
-  - [Our Podcast - tinyhometours.buzzsprout.com]{s}
-  - [Our Website - tinyhometours.com]{s}
-  - [我们的播客 - tinyhometours.buzzsprout.com]{g}
-  - [我们的网站 - tinyhometours.com]{g}
-
-  ---
-  - [Her Tiny Home Will Change How You Think About Interior Design](https://www.youtube.com/watch?v=HSWOZdMA1n8)
-
----
-**[Living Big In A Tiny House]{s}**
-* **[Living Big In A Tiny House | 4.78M subscribers | YTB](https://www.youtube.com/@livingbig/videos)**
-  - [This Stunning Tiny Home Gave Them a Huge Head Start in Life](https://www.youtube.com/watch?v=UaQqgl78JNE)
-
----
-**[Bus Off with Josie · 2026.07.08]{e}**
-* **[Bus Off with Josie | 388K | YTB](http://youtube.com/@BusOffwithJosie/videos)**
-  - [I Cant Afford a House... so I Live in a Cottage-Core Bus by the Sea instead](https://www.youtube.com/watch?v=nS-O2cMaupo)
-
----
-**[Mind the Game]{s}**
-* **[Mind the Game | 高阶 |  勒布朗·詹姆斯的播客频道 | 体育 | 911K | YTB](https://www.youtube.com/@MindTheGamePodcast)**
-
-  - [Mind The Game is an entry into the heralded basketball minds of LeBron James and Steve Nash.]{s}
-  - [《Mind The Game》是勒布朗·詹姆斯和史蒂夫·纳什备受赞誉的篮球心灵之作。]{g}
-
-  ---
-  - [The two sit down every other Tuesday to discuss the state of the game, dissect X’s and O’s, and wax poetic about the game they love.]{s}
-  - [两人每隔一个星期二坐下来讨论游戏现状，剖析各种细节，并对他们热爱的这项运动充满诗意。]{g}
-
-  ---
-  - [Presented by UNINTERRUPTED and Wondery.]{s}
-  - [由UNINTERRUPTED和Wondery呈现。]{g}
-
----
-**[The Diary Of A CEO]{s}**
-* **[The Diary Of A CEO | 高阶 | 嘉宾行业大牛，内容知识含金量超高。主持人英国人 | 19M subscribers |   YTB](https://www.youtube.com/@TheDiaryOfACEO)**
-
-  - [64% of our viewers don't realise they don't subscribe, please double check, thank you!!]{s}
-  - [64%的观众不知道自己没订阅，请再确认一下，谢谢！！]{g}
-
-  ---
-  - [An AI Expert Warning_ 6 People Are (Quietly) Deciding Humanity’s Future! We Must Act Now! | 人工智能专家：（警告）2030年可能是无法回头的关键点！我们被告知的有关人工智能的信息是假的！](https://www.youtube.com/watch?v=P7Y-fynYsgE)
-  - [Dopamine Expert_ Short Form Videos Are Frying Your Brain! This Is A Dopamine Disaster! | 多巴胺专家：酒精会重塑你的大脑！这是一次多巴胺灾难](https://www.youtube.com/watch?v=2ZKLaUbB33o)
-  - [WW3 Threat Assessment_ World War III Has Quietly Started! | 第三次世界大战威胁评估：第三次世界大战已悄然开始！](https://www.youtube.com/watch?v=8qObdS-bhRM)
-
----
-**[The Diary Of A CEO Clips]{s}**
-* **[The Diary Of A CEO Clips | 精品节选 | 2.58M subscribers |  YTB](https://www.youtube.com/@TheDiaryOfACEOClips/videos)**
-
-  ---
-  - [This Channel is where we showcase the best clips from The Diary Of A CEO, hosted by Steven Bartlett, this show is an invitation to rethink what’s possible.]{s}
-  - [这个频道是我们展示《CEO日记》中最精彩片段的地方，由史蒂文·巴特利特主持，这个节目邀请大家重新思考可能性。]{g}
-
-  ---
-  - [Through honest conversations with global experts, visionaries, and game-changers, we explore refreshing ideas and mindsets that shape our lives.]{s}
-  - [通过与全球专家、远见者和改变游戏规则者的坦诚对话，我们探索塑造我们生活的新鲜思想和思维方式。]{g}
-
-  ---
-  - [Whether you’re chasing a dream, navigating change, or simply looking for a new perspective, this is the space for curious, open minds and big ambitions.]{s}
-  - [无论你是在追逐梦想、应对变化，还是仅仅在寻找新的视角，这里都是好奇、开放心态和宏大抱负的空间。]{g}
-
-  ---
-  - [Nuclear Expert WARNS: "You Have No Idea What's Coming" | 核专家警告："你根本不知道接下来发生的事"](https://www.youtube.com/watch?v=fnGw_mT1278)
-  - [AI Expert WARNS: "You're Not Ready For 2027"](https://www.youtube.com/watch?v=m94OMx1eBy0)
-
----
-**[SMii7Y]{s}**
-* **[SMii7Y | 高阶 | 多人聊天、高效、调侃 | 8.93M subscribers |  YTB](https://www.youtube.com/@SMii7Y/videos)**
-
-  - [Pronounced "Smitty" -  Gameplay, Funny Moments, Hilarity & More!]{s}
-  - [发音为"Smitty"——游戏玩法、搞笑时刻、搞笑元素等！]{g}
-
-  ---
-  - [Use code S7 on Gamer Supps for 10% OFF your order!]{s}
-  - [在Gamer Supps使用代码S7，订单享九折优惠！]{g}
-
----
-**[SeanDoesMagic]{s}**
-* **[SeanDoesMagic | 高阶 | 搞笑、调侃 | 13.3M subscribers |  YTB](https://www.youtube.com/@SeanDoesMagic/videos)**
-
-  - [Just a lil magician ❤️📧]{s}
-  - [只是个小魔术师 ❤️ 📧]{g}
-
-  ---
-  - [For business inquiries please contact my manager Ronit Cohn at ronit@cohntalent.com]{s}
-  - [如需商业咨询，请联系我的经理Ronit Cohn，ronit@cohntalent.com]{g}
-
----
-**[The Late Late Show with James Corden]{s}**
-* **[The Late Late Show with James Corden | 高阶 | 主持人英音 | 28.2M subscribers |  YTB](https://www.youtube.com/@TheLateLateShow)**
-
-  - [This is the official YouTube channel for The Late Late Show with James Corden on CBS.]{s}
-  - [这是CBS《詹姆斯·科登深夜秀》的官方YouTube频道。]{g}
-
----
-**[Jimmy Kimmel Live]{s}**
-* **[Jimmy Kimmel Live | 高阶 | 脱裤秀访谈 | 22.1M subscribers |  YTB](https://www.youtube.com/@JimmyKimmelLive)**
-
-  - [The official Jimmy Kimmel Live!]{s}
-  - [官方吉米·金梅尔现场！]{g}
-
-  ---
-  - [YouTube Channel.]{s}
-  - [YouTube频道。]{g}
-
-  ---
-  - [Home of Celebrities Read Mean Tweets, YouTube Challenges and the rest of your favorite viral late night videos.]{s}
-  - [名人阅读"恶意推文"、"YouTube挑战"以及你最喜欢的深夜病毒视频的家园。]{g}
-
----
-**[The Tonight Show Starring Jimmy Fallon]{s}**
-* **[The Tonight Show Starring Jimmy Fallon | 中阶 | 脱裤秀访谈 | 34.1M subscribers |  YTB](https://www.youtube.com/@fallontonight)**
-
-  - [The official home of The Tonight Show Starring Jimmy Fallon!]{s}
-  - [吉米·法伦主持的《今夜秀》官方主台！]{g}
-
-  ---
-  - [The Tonight Show is the longest-running talk show on television and the #1 late-night program on digital.]{s}
-  - [《今夜秀》是电视上播出时间最长的脱口秀节目，也是数字频道的#1深夜节目。]{g}
-
-  ---
-  - [Watch extended celebrity guest interviews, comedy sketches, parodies, games, and, of course, Jimmy’s Monologue and Thank You Notes!]{s}
-  - [观看加长版名人嘉宾访谈、喜剧小品、恶搞、游戏，当然还有吉米的独白和感谢信！]{g}
-
-  ---
-  - [You’ll also find exclusive original content including digital shorts, behind the scenes series, and more.]{s}
-  - [你还会发现独家原创内容，包括数字短片、幕后花絮等。]{g}
-
-  ---
-  - [Taped in front of a live studio audience from Studio 6B at 30 Rockefeller Center in New York City, "The Tonight Show Starring Jimmy Fallon" airs weeknights at 11:35/10:35c on NBC and is available on demand on Peacock.]{s}
-  - [《今夜秀主演吉米·法伦》在纽约市洛克菲勒中心30号6B演播室现场录制，NBC每周一至周五晚11：35/10：35c播出，并可在Peacock点播。]{g}
-
-  ---
-  - [Stream now: https://bit.ly/2AYGd0x]{s}
-  - [立即观看：https://bit.ly/2AYGd0x]{g}
-
-  ---
-  - **[Alysa Liu Reacts to Historic U.S. Figure Skating Win, Quizzes Jimmy on His Figure Skating Knowledge | 刘艾丽莎对美国花样滑冰历史性胜利的回应，向吉米提问他的花样滑冰知识](https://www.youtube.com/watch?v=qYTYDm1IOQw)**
-
----
-**[Fred Liu]{s}**
-* **[Fred Liu | 中阶 | 男、生活记录、常有朋友出境多人聊天场景 | 815K | YTB](https://www.youtube.com/@Freddielooo/videos)**
-
-  - [Hi friends, My name is Fred and I make skits and vlogs]{s}
-  - [大家好， 我叫弗雷德，我制作小品和视频日志]{g}
-
-  ---
-  - [Maybe one day I can inspire you to do something great (but give me 50% equity) Instagram: @asxpliu contact: fred@lifeisajob.com]{s}
-  - [也许有一天我能激励你做些伟大的事（但给我50%的股权） Instagram：@asxpliu 联系方式：fred@lifeisajob.com]{g}
-
-  ---
-  - [I'm going to be a (foster) dad.](https://www.youtube.com/watch?v=8l7WbFn31jk)
-
----
-**[ur mom ashley]{e}**
-* **[ur mom ashley | 中阶 | 女、生活写实记录 | 2.12M subscribers |  YTB](https://www.youtube.com/@urmomashley)**
-
----
-**[Beautiful Twin Sisters]{s}**
-* **[Beautiful Twin Sisters | 85.5K | YTB](https://www.youtube.com/@BeautifulTwinSistersPod/videos)**
-
----
-**[Echo Browne]{s}**
-* **[Echo Browne | 中阶 | 女、美高中 | 269K | YTB](https://www.youtube.com/@echobrownevlogs/videos)**
-
-  - [new uploads every week 👀 Welcome to the channel!]{s}
-  - [每周都有新上传👀 内容，欢迎来到频道！]{g}
-
-  ---
-  - [💋 student life 📚| lifestyle ☀️| filmmaking 🎬| confidence & advice 💕 Subscribe and let's grow together!]{s}
-  - [💋 学生生活 📚 | 生活方式 ☀️ | 电影制作 🎬 | 自信与建议 💕 订阅 吧，让我们一起成长！]{g}
-
-  ---
-  - [🌷business inquires: contact@seralunestudios.com]{s}
-  - [🌷 商业咨询：contact@seralunestudios.com]{g}
-
----
-**[Max Reisinger]{s}**
-* **[Max Reisinger | 中阶 | 男、美高已毕业、拍摄剪辑很棒。 | 782K | YTB](https://www.youtube.com/@MaxReisinger/featured)**
-
-  - [This channel was an optimistic experiment aimed at encapsulating what it means to grow up and find your place in this modern-day, fast-moving, and ever-changing world.]{s}
-  - [这个频道是一个乐观的实验，旨在概括成长和在这个现代、快速变化、不断变化的世界中找到归属感。]{g}
-
-  ---
-  - [⊶ (Consider it a coming-of-age movie, but broken up into mini episodes and behind-the-scenes looks into the story) ꐕ 🛋 Follow me on Instagram for everything that happens in between these videos - https://instagram.com/maxbrsee 🪴Connect on Linkedin - https://www.linkedin.com/in/maxreisinger 🏕 Learn more about Creator Camp - https://creatorcamp.co .Thanks for stopping by!]{s}
-  - [⊶ （把它当作成长电影，但分为小集和幕后故事） ꐕ 🛋 关注我的Instagram，了解这些视频之间的所有动态——https://instagram.com/maxbrsee 🪴在LinkedIn上联系——https://www.linkedin.com/in/maxreisinger 🏕 了解更多关于创作者营的信息 - https://creatorcamp.co 感谢你的到来！]{g}
-
----
-**[Elliot Choy]{s}**
-* **[Elliot Choy | 中阶 | 男、已毕业要往前翻大学生活Vlog。| 1.33M subscribers |  YTB](https://www.youtube.com/@ELLIOTCHOY/videos)**
-
-  - [Hi ~ I’m Elliot, based in NYC, making videos, living life.]{g}
-  - [嗨~我是Elliot，常驻纽约市，制作视频，过生活。]{g}
-
----
-**[Nayomique]{s}**
-* **[Nayomique | 初中阶 | 在大陆创业的美国人 | 11.6K | YTB](https://www.youtube.com/@NayomiqueOfficial)**
-
----
-**[Katherine's Journey to the East 阳离子东游记]{e}**
-* **[Katherine's Journey to the East 阳离子东游记 | 初中阶 | 一位同新疆人结婚生活在大陆沿海地区的美国人 | 157K | YTB](https://www.youtube.com/@kats_journey_east)**
-
-  - [CHINA OFF THE BEATEN PATH 🚲🌻 Sharing my life in rural China 🐓🌾]{s}
-  - [中国 偏离人🚲🌻迹 分享我的生活 在中国🐓🌾 农村]{g}
-
-  ---
-  - [Hi everyone, I'm Katherine from the United States 🇺🇸 currently living in a mountain village in northern Zhejiang Province.]{s}
-  - [大家好，我是来自美国🇺🇸的凯瑟琳，目前住在浙江省北部的一个山村。]{g}
-
-  ---
-  - [I got my masters in Environmental Engineering at Nanjing University and I am now working at an environmental organization called Green Zhejiang while also running this YouTube channel.]{s}
-  - [我在南京大学获得环境工程硕士学位，现在在一个名为"绿色浙江"的环保组织工作，同时运营这个YouTube频道。]{g}
-
-  ---
-  - [Come with me on a journey of discovering the endless stories of China's people and its beautiful scenery from oceans to mountains to villages to everything in between - and a few interesting snippets of working at a Chinese NGO 🏞]{s}
-  - [跟随我踏上一段旅程，探索中国人民和其美丽风景的无尽故事，从海洋到山脉再到村庄，再到介于两者之间的一切——还有一些在中国非政府组织🏞工作的有趣片段]{g}
-
----
-**[This Is How We Bingham]{s}**
-* **[This Is How We Bingham | 中阶 | 小孩家庭 | 1.33M subscribers |  YTB](https://www.youtube.com/@thisishowwebingham)**
-
-  - [Life is for living and we LOVE living life!]{s}
-  - [生活就是为了活着，而我们热爱生活！]{g}
-
-  ---
-  - [Focused on finding the positive in every situation.]{s}
-  - [专注于在每种情况下寻找积极的一面。]{g}
-
-  ---
-  - [We are a dynamic and energetic family of seven! 🤪]{s}
-  - [我们是一个充满活力、充满活力的七口之家！🤪]{g}
-
-  ---
-  - [We are the HAPPIEST family on YouTube!!]{s}
-  - [我们是YouTube上最幸福的家庭！！]{g}
-
-  ---
-  - [(maybe even the world)]{s}
-  - [（甚至可能是全世界）]{g}
-
-  ---
-  - [We love SHARING our happiness with all of you!]{s}
-  - [我们喜欢与大家分享我们的快乐！]{g}
-
-  ---
-  - [This Is How We Bingham!]{s}
-  - [这就是我们宾厄姆的做法！]{g}
-
-  ---
-  - [Join us on this adventure and let's take life's everyday joy to the extreme!]{s}
-  - [加入我们的冒险，让我们将生活中的日常乐趣发挥到极致！]{g}
-
----
-**[Us The Duo]{s}**
-* **[Us The Duo | 中阶 | 小孩家庭 | 音乐 | Music | 2.06M subscribers |  YTB](https://www.youtube.com/@ustheduo/featured)**
-  - [Top Hits of 2023 - Us The Duo](https://www.youtube.com/watch?v=sMChO6ex5lw)
-
----
-**[J House Vlogs]{s}**
-* **[J House Vlogs | 中阶 | 爸妈带着一群小孩世界各地旅居 | 3.55M subscribers |  YTB](https://www.youtube.com/@jhousevlogs/featured)**
-
-  - [Welcome to J House Vlogs.]{s}
-  - [欢迎来到J House Vlogs。]{g}
-
-  ---
-  - [We love sharing our life, adventures, and travels around the world.]{s}
-  - [我们喜欢分享我们的生活、冒险和环游世界。]{g}
-
-  ---
-  - [We are Kendra and Jeremy with our kids Isaac, Elise, Caleb, Laura, and Janae.]{s}
-  - [我们是肯德拉和杰里米，还有我们的孩子艾萨克、伊莉丝、凯勒布、劳拉和贾奈。]{g}
-
-  ---
-  - [We believe in learning, laughing, and growing together as a family.]{s}
-  - [我们相信作为一个家庭一起学习、欢笑和成长。]{g}
-
-  ---
-  - [Come join us for family moments, travel experiences, and everyday life.]{s}
-  - [欢迎加入我们，共度家庭时光、旅行体验和日常生活。]{g}
-
----
-**[The LaBrant Fam]{s}**
-* **[The LaBrant Fam | 中阶 | God and family | 12.7M subscribers |  YTB](https://www.youtube.com/@ColeAndSav/featured)**
-  - [OUR WEDDING VIDEO. Vows to 4 year old daughter](https://www.youtube.com/watch?v=MK5zVLYXzyg)
-
----
-**[The Crosbys]{s}**
-* **[The Crosbys | 初中阶段衔接 | 有一个很有意思的小孩口播列表 | Music | 4.68M subscribers |  YTB](https://www.youtube.com/@TheCrosbys/videos)**
-  - [Ocean Eyes - Billie Eilish (12-year-old Claire Crosby Live Cover)](https://www.youtube.com/watch?v=4cUuxGNY9D4)
-
----
-**[English with Brittany]{s}**
-* **[English with Brittany | 初中阶段衔接 | 小孩的日常生活记录 | 421K | YTB](https://www.youtube.com/@EnglishwithBrittany)**
-  - [Teach English to Your Baby or Child! ✨ 30-Minute MASTERCLASS for Parents](https://www.youtube.com/watch?v=seKOJ2hhHL0)
-
----
-**[Ariannita la Gringa]{e}**
-* **[Ariannita la Gringa | 初阶 | 生活实用英文 | English Teacher | 2.11M subscribers |  YTB](https://www.youtube.com/@ariannitalagringa/videos)**
-  - **Hey! I'm Ariannita, an English teacher. Let's boost your real-world English skills. Subscribe and learn!**
-
----
-**[Learn English with Bob the Canadian]{s}**
-* **[Learn English with Bob the Canadian | 0基础 | 内容量巨大，风格偏写实记录 | 2.56M subscribers |  YTB](https://www.youtube.com/@LearnEnglishwithBobtheCanadian/videos)**
-
-  - [Do you want to learn English?]{s}
-  - [你想学英语吗？]{g}
-
-  ---
-  - [Then you have come to the right place.]{s}
-  - [那么你来对地方了。]{g}
-
-  ---
-  - [Each week I upload 2 to 3 videos to help you learn and improve your English.]{s}
-  - [我每周上传2到3个视频，帮助你学习和提升英语水平。]{g}
-
-  ---
-  - [I upload videos that will help you improve your basic English vocabulary, videos that will help you understand and pronounce com]{s}
-  - [我上传的视频可以帮助你提升基础英语词汇，帮助你理解和发音常用英语短语的视频，以及一些旨在鼓励你学习英语的视频。
-
-  ---
-  - [Please enjoy these videos as you continue to work on your English]{s}
-  - [请在继续学习英语的过程中欣赏这些视频]{g}
-
----
-**[English by Jay - Sprout]{s}**
-* **[English by Jay - Sprout | 0基础 | 剪辑很棒，比一般英文频道要更有意思 | 601K | YTB](https://www.youtube.com/@englishbyjay.official)**
-
-  - [Watch more of my videos and learn English the natural way with Sprout 🌱 https://sproutlanguage.com/]{s}
-  - [多看我的视频，用Sprout 🌱自然学习英语 sproutlanguage.com]{g}
-
----
-**[Volka English]{s}**
-* **[Volka English | 0基础 | 初阶 | 内容风格非常一致，画质很好 | 1.37M subscribers |  YTB](https://www.youtube.com/@VolkaEnglish)**
-
----
-**[Miki Rai]{e}**
-* **[Miki Rai | 1.42M subscribers | YTB](https://www.youtube.com/@mikirai/videos)**
-
-  ---
-  - [Welcome to life, unfiltered ft. my cat Lily, dog Lucky and husband Kevin.]{s}
-  - [欢迎来到生活，毫无过滤地与我的猫莉莉、狗拉基以及丈夫凯文一起。]{g}
-
-  ---
-  - [Follow us through our everyday adventures, surgical residency and the highs and lows of life in Seattle.]{s}
-  - [跟随我们一起经历日常冒险、外科住院医师培训以及西雅图生活的起伏。]{g}
-
----
-**[martine skaret | norwegian 挪威]{e}**
-* **[martine skaret | 26.3K subscribers | YTB](https://www.youtube.com/@martinejskaret/videos)**
-
-  ---
-  - [hi, I'm martine, a norwegian in england on a mission to make the most of my 20s.]{s}
-  - [你好，我是Martine，一个在英国的挪威人，正致力于充分利用我的二十多岁。]{g}
-
-  ---
-  - [on this channel we're trying to juggle working in london, exploring the world, and also slow, cosy days at home in the english countryside, all with a touch of scandi fashion, of course x]{s}
-  - [在这个频道上，我们试图平衡在伦敦工作、探索世界，以及在英国乡村家中悠闲舒适的时光，当然还带有一点斯堪的纳维亚时尚元素 x]{g}
-
-  - [idyllic days in stockholm & the archipelago](https://www.youtube.com/watch?v=c8yYEzg17YU)
-
----
-**[Nischa]{e}**
-* **[Nischa | 投资 | 2.25M subscribers |  YTB](https://www.youtube.com/@nischa)**
-  - [I’m a former Investment Banker (with an accountancy qualification) and on this channel we explore all things personal finance, self development and business.]{s}
-  - [我曾是一名投资银行家（拥有会计学资格），在这个频道中我们探讨所有关于个人理财、自我发展和商业的话题。]{g}
-
-  ---
-  - Get my free spending tracker: https://nischa.me/ist/
-  - 获取我的免费支出追踪器：https://nischa.me/ist/
-
-  ---
-  - [8 TINY Habits to Become Financially Literate In 2026](https://www.youtube.com/watch?v=uXTREehuNFU)
-
----
-**[Bg2 Pod]{s}**
-* **[Bg2 Pod | 103K subscribers | YTB](https://www.youtube.com/@Bg2Pod)**
-
-  - [Open Source bi-weekly convo w @altcap & @bgurley on all things tech, markets, investing & capitalism]{s}
-  - [开源双周一次的对话，内容涵盖科技、市场、投资与资本主义@altcap与@bgurley]{g}
-
-  ---
-  - [All things AI w @altcap @sama & @satyanadella. A Halloween Special.](https://www.youtube.com/watch?v=Gnl833wXRz0)
-    - [Brad Gerstner sits down with Satya Nadella (Microsoft) and Sam Altman (OpenAI) to unpack the $3 trillion AI buildout transforming technology, business, and the global economy.]{s}
-    - [Brad Gerstner 与 Satya Nadella（Microsoft）和 Sam Altman（OpenAI）坐下来，剖析这场价值 3 万亿美元的人工智能建设，正在改变科技、商业和全球经济。]{g}
-
-    ---
-    - [They dive deep into the OpenAI–Microsoft partnership, how it unlocked massive scale in the cloud, and what it reveals about the future of intelligence and capital.]{s}
-    - [他们深入探讨了OpenAI与Microsoft的合作，如何实现云端的大规模发展，以及它揭示了智能和资本的未来。]{g}
-
-    ---
-    - [Nadella breaks down how Microsoft is expanding Azure and Copilot to meet explosive demand.]{s}
-    - [Nadella 解析了 Microsoft 如何扩展 Azure 和 Copilot 以满足爆炸式增长的需求。]{g}
-
-    ---
-    - [Altman shares his view on progress, power, and the human drive to push boundaries.]{s}
-    - [奥特曼分享了他对进步、权力以及人类突破界限驱动力的看法。]{g}
-
-    ---
-    - [A candid, energizing conversation about building the future at scale.]{s}
-    - [一场坦率、充满活力的对话，讨论如何大规模建设未来。]{g}
-
-    ---
-    - [Enjoy another episode of BG2!]{s}
-    - [祝大家继续享受《博德之门2》的精彩内容！]{g}
-
----
-**[All-In Podcast]{s}**
-* **[All-In Podcast | 1.11M subscribers | YTB](https://www.youtube.com/@allin)**
-
-  - [Chamath Palihapitiya, Jason Calacanis, David Sacks & David Friedberg cover all things economic, tech, political, social & poker.]{s}
-  - [Chamath Palihapitiya、Jason Calacanis、David Sacks 和 David Friedberg 涵盖经济、科技、政治、社会和扑克等所有相关内容。]{g}
-
-  ---
-  - Follow the besties:
-    * https://x.com/chamath
-    * https://x.com/Jason
-    * https://x.com/DavidSacks
-    * https://x.com/friedberg
-  - Follow the pod:
-    * https://x.com/theallinpod
-    * https://www.instagram.com/theallinpod
-    * https://www.tiktok.com/@theallinpod
-    * https://www.linkedin.com/company/allinpod
-  - 关注闺蜜们:
-    * https://x.com/chamath
-    * https://x.com/Jason
-    * https://x.com/DavidSacks
-    * https://x.com/friedberg
-  - 关注 播客:
-    * https://x.com/theallinpod
-    * https://www.instagram.com/theallinpod
-    * https://www.tiktok.com/@theallinpod
-    * https://www.linkedin.com/company/allinpod
-
-  ---
-  - [Massive Somali Fraud in Minnesota with Nick Shirley, California Asset Seizure, $20B Groq-Nvidia Deal | 明尼苏达州与尼克·雪莉的大规模索马里诈骗案，加州资产没收，200亿美元Groq-Nvidia交易](https://www.youtube.com/watch?v=bhpd4NeTbCI)
-
----
-**[Lex-Friedman·Math]{s}**
-* **[Lex-Friedman | Math | 5.04M subscribers | YTB](https://www.youtube.com/@lexfridman/videos)**
-
-  - [Lex Fridman Podcast and other videos.]{s}
-  - [莱克斯·弗里德曼播客及其他视频。]{g}
-
-  ---
-  - [Infinity, Paradoxes, Gödel Incompleteness & the Mathematical Multiverse | Lex Fridman Podcast | 无限、悖论、哥德尔不完备性与数学多元宇宙 | 莱克斯·弗里德曼播客](https://www.youtube.com/watch?v=14OPT6CcsH4)
-
----
-**[Latent 潜在 Space]{s}**
-* **[Latent Space | 116K subscribers | AI | YTB](https://www.youtube.com/@LatentSpacePod/videos)**
-
-  ---
-  - [The first place where 90,000+ AI Engineers gather to talk models, tools and ideas.]{g}
-  - 这是9万名AI工程师聚集讨论模型、工具和想法的第一个场所。]{g}
-
-  ---
-  - [Breaking news today you will use at work tomorrow!]{g}
-  - [今天的突发新闻，明天你将在工作中使用]{g}
-
-  ---
-  - [Full show notes and newsletter at https://latent.space]{g}
-  - [完整节目笔记和通讯请见 https://latent.space]{g}
-
-  ---
-  - [State of Research Funding Beyond NSF, Slingshots, Open Frontiers — Andy Konwinski, Laude Institute](https://www.youtube.com/watch?v=ZagdY6UJYL4)
 
 ---
 ### 0012. 雅思 IELTS
