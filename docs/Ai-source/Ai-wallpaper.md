@@ -55,12 +55,12 @@
   - [这些场景，是否曾在你的梦境中出现](https://v.douyin.com/fVJFcrNcPgw/)
 
   ---
-  **[001. 凡人修仙传静态图文壁纸]{g}**
+  **[001.凡人修仙传静态图文壁纸]{g}**
     - [即梦5.0极致画质下的凡人中登们 | 001](https://v.douyin.com/TyRAX6NpNXM/)
     - [当色彩划过屏幕图文版 | 022](https://v.douyin.com/vLlUs6sIi6E/)
 
   ---
-  **[005.凡人修仙传Ai-wallpaper]{g}**
+  **[002.凡人修仙传Ai-wallpaper]{g}**
     - [凡人女修4k壁纸合集 | 001](https://v.douyin.com/Ipq2Ds6UTPE/)
     - [她的心魔里，全都是他 | 068](https://v.douyin.com/0u-ZF6NxaHg/)
     - [钟师姐｜云巅临风 | 070](https://v.douyin.com/xN_tCh50xCc/)
@@ -216,7 +216,43 @@
     - [Golden | 010](https://v.douyin.com/VdebZsjfvYg/)
 
 ---
-### 0009. Spica | 凡人修仙传
+### 0009. 像素诗人公子慕辰
+**[像素诗人公子慕辰]{s}**
+* **[像素诗人公子慕辰 | AI数字艺术 "像素诗人联盟" | 叁佰章 | Douyin](https://v.douyin.com/5kXd-wc3tCA/)**
+
+  ---
+  **[001.治愈系插画]{g}**
+    - [如今早已告别农耕，但为何总是怀念过去 | 001](https://v.douyin.com/mOcHsMSHVmQ/)
+    - [我在山里边，你在哪 | 002](https://v.douyin.com/6wXRdal4xrQ/)
+    - [也许童话世界是真实的呢。| 003](https://v.douyin.com/7fUaaT8bIUo/)
+    - [其实吧，大人更想活在童话世界里 | 004](https://v.douyin.com/D5T2l05FEEA/)
+    - [生活需要治愈…… | 005](https://v.douyin.com/WXR25whpqUE/)
+    - [一人，一树，一动物…… | 006](https://v.douyin.com/wTvaOOr_szM/)
+    - [这无垠的天地令我心无比宁静…… | 007](https://v.douyin.com/R9qn_wBAkRs/)
+    - [陪伴才是最长情的告白…… | 008](https://v.douyin.com/LosuTLzlfHQ/)
+    - [如果把猫咪放大…… | 009](https://v.douyin.com/ny7Y9e0CGcY/)
+    - [又是被治愈的一天 | 010](https://v.douyin.com/66O-Y3htzwM/)
+    - [梦里的奇幻童话。 | 011](https://v.douyin.com/D50COLhXmtg/)
+    - [被需要也是一种幸福 | 012](https://v.douyin.com/WEf4-gkiX0o/)
+    - [我们的童年也是这么干净。| 013](https://v.douyin.com/og_3QZ8MD3Y/)
+    - [童年的田园一角。| Music: 我们-暗红 | 014](https://v.douyin.com/CfZvjqz2GTw/)
+    - [对另一个世界的向往是对这个世界的不满 | 015](https://v.douyin.com/M83Li8cR3jY/)
+    - [瞧，这岁月静好 | 016](https://v.douyin.com/r-ppn4Mhmf8/)
+    - [无关风雅。| 017 ](https://v.douyin.com/Po0z3NkY974/)
+    - [极致的东方美学 | 018](https://v.douyin.com/kNbaPLcxkN4/)
+
+  ---
+  **[002.场景]{g}**
+    - [浮光 | 293](https://v.douyin.com/HGKjFs6noco/)
+    - [观云，听风，枕山，待月 | 294](https://v.douyin.com/Mxgi_TMfess/)
+    - [揽一川暮色，拾半盏清宁，赴一场山约。| 295](https://v.douyin.com/w97iBXamrmk/)
+    - [秋风兮萧瑟 | 296](https://v.douyin.com/fhDIDWBzxow/)
+    - [云门开处，万境归墟。| 297](https://v.douyin.com/bGDcJ45XLJo/)
+    - [无题。| 299](https://v.douyin.com/JfHc8DJhme4/)
+    - [举目见星河。| 300](https://v.douyin.com/BFejKNatd6U/)
+
+---
+### 0009. Spica·凡人修仙传
 **[Spica]{s}**
 * **[Spica | 4k 壁纸分享](https://v.douyin.com/ZES3Qt5RYlg/)**
   - [凡人女团黑色系壁纸来啦](https://v.douyin.com/n30NkNO3wcQ/)
@@ -227,7 +263,6 @@
     - [凡人女团 | 001](https://v.douyin.com/tIeODvt_FLo/)
     - [南宫婉新建模壁纸来啦 | 009](https://v.douyin.com/NWAEp8jyXqU/)
 
----
 ---
 ### 0009. Genshin Impact
 **[AI造梦师_橙子 | Genshin Impact]{s}**
@@ -277,88 +312,27 @@
 * **[鲸昀数创 | AI绘画内容创作 | 佰章 | Douyin](https://v.douyin.com/_R5g7ydROtE/)**
 
 ---
-### 0010. 4K壁纸
+### 0010. 灵境墨语
 **[灵境墨语]{s}**
-* **[灵境墨语 | 4k视频 | 百章 | Douyin](https://v.douyin.com/SloA0Wrqmf8/)**
+* **[灵境墨语 | 4k视频 | 佰章 | Douyin](https://v.douyin.com/SloA0Wrqmf8/)**
   - [今日我仙殿下雪了！ 今日仙殿下雪了，不知人间是否有雪!](https://v.douyin.com/3Zz_ZJNYNkg/)
-  - [今日我仙殿下雪了！ 今日仙殿下雪了，不知人间是否有雪！快加入我仙殿，一起修仙吧！]{g}
+  - [今日我仙殿下雪了！ 今日仙殿下雪了，不知人间是否有雪！快加入我仙殿，一起修仙吧！]{lb}
 
 ---
+### 0011. 底色 REAL
 **[底色 REAL]{s}**
 * **[底色 REAL | 浮华终将散尽，底色自有声音 | 佰章 | Douyin](https://v.douyin.com/aphcnkdEM_M/)**
 
   ---
   - [隐世之光](https://v.douyin.com/4K_FV6Aza-A/)
-  - [岩壁挡住了冷冽的山风，却挡不住洞外如金似火的暮色 正如梭罗在《瓦尔登湖》中所写：“我步入丛林，因为我希望活得深刻。” 在最接近自然的地方，剥离掉所有不必要的繁杂与喧嚣 借着微弱的烛光熬煮生活，在柴米油盐中找回生命的本真 世界很大，而属于自己的静谧，不过眼前这一方小小天地]{g}
+  - [岩壁挡住了冷冽的山风，却挡不住洞外如金似火的暮色 正如梭罗在《瓦尔登湖》中所写：“我步入丛林，因为我希望活得深刻。” 在最接近自然的地方，剥离掉所有不必要的繁杂与喧嚣 借着微弱的烛光熬煮生活，在柴米油盐中找回生命的本真 世界很大，而属于自己的静谧，不过眼前这一方小小天地]{lb}
 
   ---
   - [长夜](https://v.douyin.com/003DEYDfEJ0/)
-  - [月光落在潮湿的石板路上 风吹过空荡的村庄 只有一盏旧灯 陪她慢慢走过深夜 人总会有一段路 要独自穿过黑暗 当你熬过去这段黑暗 也未必等来的是光亮 只是学会沉默独行 不再期待谁的回响]{g}
+  - [月光落在潮湿的石板路上 风吹过空荡的村庄 只有一盏旧灯 陪她慢慢走过深夜 人总会有一段路 要独自穿过黑暗 当你熬过去这段黑暗 也未必等来的是光亮 只是学会沉默独行 不再期待谁的回响]{lb}
 
 ---
-**[落雨无声]{s}**
-* **[落雨无声 | 4K | 凡人 |日常分享自己的AI绘画壁纸和动画 | 二百章 | Douyin](https://v.douyin.com/ZZ4DOVwC8Kg/)**
-  - [水墨思君-慕沛灵 凡人修仙传动态壁纸 | 凡人修仙传 | 慕沛灵 | 水墨 | 4k60帧 | 动态壁纸](https://v.douyin.com/Y-rmbEfBChs/)
-  - [雪夜孤巷另一个音乐版本 其实我更喜欢这个BGM多一点 | 国风古韵 | 凡人修仙传 | 汉服雪景 | 超清壁纸 壁纸 | 慕沛灵](https://v.douyin.com/xlcVPZmGvTk/)
-  - [沧海飞尘-凡人修仙传女角色AI图集第二期 全网最全凡人修仙传女角色AI图集，认不全没关系，答案在最后 | 凡人修仙传 | 沧海飞尘 | 紫灵 | 手机壁纸 | 即梦AI](https://v.douyin.com/CcKNv7UzJpU/ )
-  - [看看这版极阴仙子飒不飒 | 凡人修仙传 | **柳玉** | 极阴岛 | 动态壁纸 | **四代目**](https://v.douyin.com/DoIF9trZsLk/)
-  - [双剑侍女-凡人修仙传动态壁纸 估计很多人都不知道她叫啥名字 | 凡人修仙传  | **双剑侍女**  | 绿袍  | 动态壁纸  | 温天仁侍女](https://v.douyin.com/HPwQSdTudkY/)
-  - [忘忧仙子-陈巧倩动态壁纸 | 凡人修仙传 | 陈巧倩 | 韩立 | 陈师姐 | 动态壁纸](https://v.douyin.com/-H7cyc8_Mgg/)
-  - [凡人小剧场-蛐蛐仙子柳玉 蛐蛐完就跑，真刺激](https://v.douyin.com/-6kabApA0r4/)
-  - [凡人修仙传-元瑶动态](https://v.douyin.com/KR9YntjSBVo/)
-  - [青裙倚白马，曦光漫林梢 梅凝水墨风动态壁纸](https://v.douyin.com/M7MvzzX3824/)
-  - [这些场景，是否曾在你的梦境中出现](https://v.douyin.com/fVJFcrNcPgw/)
-
-  **[LUOYU AI | Seedance2.0 Painting]{g}**
-
-  ---
-  **[001. 凡人修仙传静态图文壁纸]{g}**
-    - [即梦5.0极致画质下的凡人中登们 | 001](https://v.douyin.com/TyRAX6NpNXM/)
-    - [当色彩划过屏幕图文版 | 022](https://v.douyin.com/vLlUs6sIi6E/)
-
-  ---
-  **[002. 凡人舞蹈系列]{g}**
-    - [妙音门女团 - 探故知 出镜选手: 紫灵 文思月 范静梅 卓如婷 周媛 | 002](https://v.douyin.com/a7xo7a3U4Cw/)
-    - [落云宗四美一起跳伯虎说 出场选手: 南宫婉 慕沛灵 宋玉 柳玉](https://v.douyin.com/6B0csMg78qI/)
-    - [依赖摇银月版，啼魂的拍摄技巧得提升下了 | 008](https://v.douyin.com/ECw4tSljuYg/)
-
-  ---
-  **[003. 凡人Ai小剧场]{g}**
-    - [凡人小剧场-梅凝加入落云宗 | 001](https://v.douyin.com/rcntUvLjBXo/)
-    - [手搓颜料转场 | 021](https://v.douyin.com/GvhRkA3smP4/)
-
-  ---
-  **[004. 凡人修仙传音乐Ai系列图合集]{g}**
-    - [落英-凡人修仙传 | Music: 落英](https://v.douyin.com/wHibjJzJ-S8/)
-    - [归期-凡人修仙传 | Music: 归期](https://v.douyin.com/5ToJ2xy6M-o/)
-    - [归潮-凡人女角色 | Music: 归潮](https://v.douyin.com/sxWLKsS9RUY/)
-    - [沧海飞尘-凡人修仙传 | Music: 沧海飞尘](https://v.douyin.com/LT9XrcZqEOo/)
-    - [少年不凡-韩立AI情侣图鉴 | Music: 少年不凡](https://v.douyin.com/FKg2BvQpl-E/)
-    - [旅人-韩立服饰套装合集AI写实版 | Music: 旅人-王铮亮](https://v.douyin.com/8kz8YZo39xo/)
-    - [Music: 旅人-王铮亮](https://v.douyin.com/SP0wBxyuPZQ/)
-    - [Music: 不凡-王铮亮](https://v.douyin.com/asOJqYUq5r4/)
-
-  ---
-  **[005. 凡人修仙传高清AI动态壁纸合集]{g}**
-    - [凡人女修4k壁纸合集 | 001](https://v.douyin.com/Ipq2Ds6UTPE/)
-    - [将凡人世界重启色彩 | 079](https://v.douyin.com/MJnlKusnYx8/)
-    - [将凡人世界重启色彩第二期 | 080](https://v.douyin.com/8wiMqFq0Rww/)
-    - **[梅凝4K横版循环动态壁纸 | 086](https://v.douyin.com/Hs6HvlFZMAU/)**
-    - **[紫灵竖屏壁纸](https://v.douyin.com/Hs6HvlFZMAU/)**
-
-  ---
-  **[006. 凡人修仙传Ai手办合集]{g}**
-    - [韩立头号小迷妹宋玉手办 | 001](https://v.douyin.com/xOYHQkwGJfg/)
-    - [慕沛灵终究没能过了韩立这个心魔 | 038](https://v.douyin.com/boGRqOLjzN8/)
-
----
-**[春夏秋冬都很想你]{s}**
-* **[春夏秋冬都很想你 | AI创作｜4k超清壁纸 百章 | Douyin](https://v.douyin.com/aG2XqDV_QTc/)**
-  - [奇幻美学](https://v.douyin.com/eUQYwDh2FBc/)
-  - [视觉震撼 | 梦中的世界 | 心灵奇旅 | 异世界探秘 | ios26壁纸](https://v.douyin.com/mTeNNY2E8RY/)
-  - [科幻美学](https://v.douyin.com/fw7g9-k8nAQ/)
-
----
+### 0012. Enzo
 **[Enzo]{s}**
 * **[Enzo | 喜欢摄影 喜欢调色 记录旅途和生活中的美景 4 K | 贰佰章 | Douyin](https://v.douyin.com/k5uJHqMcVbs/)**
   - [人生不过三万次落日](https://v.douyin.com/BPaplZ6nOys/)
@@ -366,6 +340,7 @@
   - [我拍过的治愈风景色](https://v.douyin.com/ajVn5V--pM0/)
 
 ---
+### 0013. Nature99
 **[Nature99]{s}**
 * **[Nature99 | 让我们一起遇见最好的自己。| 伍拾章 | Douyin](https://v.douyin.com/6jp49D1dRPk/)**
   - [牵手。大海、帆船、村庄、小路、牵手](https://v.douyin.com/0kY4fzCjGjc/)
@@ -377,9 +352,9 @@
   - [深山幽谷，参天古松与老柏，溪水蜿蜒流淌。简陋的茅草小屋前，一人弹琴，数人围桌旁听。云雾缭绕的远山, 瀑布从高处跌落，传达出古典的隐逸情怀。]{g}
 
 ---
-### 0011. 大大葡萄
+### 0014. 大大葡萄
 **[大大葡萄]{s}**
-* **[大大葡萄 | AI绘画探索者 | 千章 | Douyin](https://v.douyin.com/gIiMl7kHwLE/)**
+* **[大大葡萄 | AI绘画探索者 | 仟章 | Douyin](https://v.douyin.com/gIiMl7kHwLE/)**
 
   ---
   **[001. 彼岸]{g}**
@@ -404,7 +379,7 @@
     - [空降到庇护所 | 147](https://v.douyin.com/YaJE12A5xSI/)
 
 ---
-### 0012. MokeLMa | Aigc
+### 0015. MokeLMa
 **[MokeLMa]{s}**
 * **[MokeLMa | Aigc赛博咒语师傅/视觉艺术 | 佰章 | Douyin](https://v.douyin.com/rINP0RAnKbc/)**
   - [万古长夜，我自为灯。且将这赤焰山河，当作一场大梦](https://v.douyin.com/eIioB5R3sUA/)
@@ -413,7 +388,7 @@
   - [孤影立星河，一光破苍穹。 仙宫悬绝壁，飞瀑落九重。 神明垂清泪，执念化长风。 天地为局，万物微尘](https://v.douyin.com/I4FNIj5RYAs/)
 
 ---
-### 0013. 凡事皆可-AIGC
+### 0016. 凡事皆可-AIGC
 **[凡事皆可-AIGC]{s}**
 * **[凡事皆可-AIGC | AIGCER✖️抖音首发签约内容创作者 全平台账号同名 | Douyin | 佰章](https://v.douyin.com/Oo1nJNMLwiI/)**
 
@@ -428,27 +403,27 @@
     - [是日一练丨国色 神凝秋水，韵染韶光 | 021](https://v.douyin.com/_ybWfdR1ItY/)
 
 ---
-### 0014. 迎风起舞｜动漫杂志封面 · 凡人二创
+### 0017. 迎风起舞｜动漫杂志封面·凡人二创
 **[迎风起舞｜动漫杂志封面]{s}**
 * **[迎风起舞｜动漫杂志封面 | 把喜欢的动漫角色，做成杂志封面 AI视觉二创｜非官方角色海报 | 佰章 | Douyin](https://v.douyin.com/bdh3fQwKWsw/)**
   - [陈巧倩的美，不张扬，却很容易让人心软。](https://v.douyin.com/ovB1BQ7kmko/)
   - [元瑶这组封面，拍出了我心里最柔的一面。](https://v.douyin.com/h7ZTU1o9Rus/)
 
 ---
-### 0015. 夜忆游北 · 凡人二创
+### 0018. 夜忆游北·凡人二创
 **[夜忆游北]{s}**
 * **[夜忆游北 | 妙音门一介散修，主修音律功法 | 佰章 | Douyin](https://v.douyin.com/_grkXVUsM48/)**
   - [夜忆游北 · 各位道友，中秋节快乐](https://v.douyin.com/R-J0DVeCIm0/)
 
 ----
-### 0016. 曲曲曲奇
+### 0019. 曲曲曲奇
 **[曲曲曲奇]{s}**
 * **[曲曲曲奇 | 美学、梦幻、童话、概念场景设计 AIGC创作者 | 佰章 | Douyin](https://v.douyin.com/TbsURPMH51s/)**
   - [江湖 | Music: 雨下一整晚](https://v.douyin.com/QBS_d5gSY7g/)
   - [仗剑走天涯 | Music: 天地缓缓](https://v.douyin.com/DpON1XCyU9E/)
 
 ---
-### 0017. Ricky 刘锐奇
+### 0020. Ricky 刘锐奇
 **[Ricky 刘锐奇]{s}**
 * **[Ricky 刘锐奇 | 视觉中国签约摄影师 RAW.cn签约摄影师 风光Pixel摄影视 | 佰章 | Douyin](https://v.douyin.com/JVvO3UrgUec/)**
   - [这里是阿里，独一无二的阿里。是荒原凝冰之地，是落霞赴山之地，是纳木那尼峰静守圣湖之地。 因为孟加拉湾低压影响，阿里地区在9月出现了历史级的暴雪，但极端天气却也带来了极为罕见的风景。 当风雪褪去，粉霞落满冰封圣湖，神山在伫立于暮色，请静静享受。](https://v.douyin.com/56FwbJWuW4M/)
@@ -471,33 +446,20 @@
   - [两张照片分别由我在瑞士的采尔马特小镇与中国川西康定新都桥镇蓝调拍摄](https://v.douyin.com/Kz6GK0exfbo/)
 
 ---
-### 0018. 肥兔·Canada
+### 0021. 肥兔·Canada
 **[肥兔]{e}**
 * **[肥兔 | 叁佰章 | Douyin](https://v.douyin.com/qFpvJKsTZUk/)**
 
   ---
   **[001.古装风]{g}**
     - [古装清冷感](https://v.douyin.com/J7qRI_rsK4I/)
-
-    ---
     - [AI雪中古风写真](https://v.douyin.com/Y9NG7uwij8M/)
-
-    ---
     - [AI解锁古风瞬间](https://v.douyin.com/kRQHxDgiQCw/)
-
-    ---
     - [AI鎏金古风写真](https://v.douyin.com/UhIwuNxTJpQ/)
 
     ---
-    - [AI春日樱花古风写真](https://v.douyin.com/00-tGsTk2RY/)
-
-    ---
     - [AI清新光影人像组](https://v.douyin.com/zBubJkXHkrA/)
-
-    ---
     - [AI人像氛围写真组](https://v.douyin.com/JO1hTiUcrY8/)
-
-    ---
     - [AI高清写实人像组](https://v.douyin.com/yJledEjAk4U/)
 
 ---

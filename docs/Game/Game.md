@@ -214,11 +214,17 @@
 **[灰块猫]{s}**
 * **[独立游戏《梦游便利店》开发中 支持多人联机 欢迎在 Steam 加入愿望单 | 佰章 | Douyin](https://v.douyin.com/xyuSGxYDNGQ/)**
   - [我在巨构上面加了个滑梯【独立游戏】 Steam 搜索“梦游便利店”加入愿望单](https://v.douyin.com/FvqRKmg52TU/)
--
+
 ---
 ### 0100. 油管推广广告
 **[Foundation: Galactic Frontier]{s}**
 * **[Foundation: Galactic Frontier](https://www.foundation.game/en)**
+
+---
+### 1000. 小Q游戏社
+**[小Q游戏社]{e}**
+* **[小Q游戏社 | 出于爱好更新游戏视频的，希望大家喜欢哦 | 萬章](https://v.douyin.com/vH12zAf7iNE/)**
+  - [原神】什么叫老米让女皇来演女皇·俄剧叶卡捷琳娜](https://v.douyin.com/a6-oxDjf7IU/)
 
 ---
 ### 9999. Download

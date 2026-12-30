@@ -71,6 +71,11 @@
   - [每天都想找人畅聊一下《巴别塔》](https://v.douyin.com/2DdoJ57NTCI/)
 
 ---
+**[人间比格]{e}**
+* **[人间比格 | 当朋友圈发 近期沉迷看各种书 | 佰章 | Douyin](https://v.douyin.com/Dk5rPYA8m4U/)**
+  - [大数据你别把我推给男的了行吗我真服了](https://v.douyin.com/EMYX9YB88ig/)
+
+---
 ### 0001. 思维交锋
 **[思维交锋]{s}**
 * **[思维交锋 | 书籍是一盏灯 | 伍佰章](https://v.douyin.com/2veRImZBsVE/)**

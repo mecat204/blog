@@ -275,9 +275,9 @@
     - [聪明的大熊猫 | 295](https://v.douyin.com/s9qdaJDfc9w/)
 
 ---
-### 0007. 像素诗人·公子慕辰
-**[像素诗人·公子慕辰]{s}**
-* **[像素诗人·公子慕辰 | AI数字艺术 "像素诗人联盟" | 叁佰章 | Douyin](https://v.douyin.com/5kXd-wc3tCA/)**
+### 0007. 像素诗人公子慕辰
+**[像素诗人公子慕辰]{s}**
+* **[像素诗人公子慕辰 | AI数字艺术 "像素诗人联盟" | 叁佰章 | Douyin](https://v.douyin.com/5kXd-wc3tCA/)**
   - [化外之境](https://v.douyin.com/EIfvqNUdNgY/)
   - [这是我梦中的东方幻境](https://v.douyin.com/7aeVzub8OHk/)
   - [维度时空之门](https://v.douyin.com/wQ5T0XTDzjQ/)
@@ -288,7 +288,6 @@
   - [天上星河落人间，一城灯火照千年。 | 2025AI年终大赏 | AI创作浪潮计划 | 即梦AI创作者成长计划 | 唯美意境 | 风景](https://v.douyin.com/jV9hEMEJB9Q/)
   - [一镜到底，走进画里](https://v.douyin.com/Ahi2hnaDeJI/)
   - [唯美仙境环游记 | seedance 2.0](https://v.douyin.com/eeTDEV-bQzc/)
-  - [妖侠外传 · 诛妖令 | Min: 09:30 | 042](https://v.douyin.com/o2LnBaAZkG0/)
 
   ---
   **[001. 墨瞳]{g}**
@@ -299,61 +298,32 @@
   **[002. 妖侠外传·诛妖令]{g}**
     - [妖侠外传·诛妖令 | 001](https://v.douyin.com/pRm2qKELvM8/)
     - [妖侠外传·诛妖令 | 002](https://v.douyin.com/MXQCNIJwqR4/)
+    - [妖侠外传·诛妖令 | Min: 09:30 | 042](https://v.douyin.com/o2LnBaAZkG0/)
 
   ---
   **[003. 治愈系插画]{g}**
     - [如今早已告别农耕，但为何总是怀念过去 | 001](https://v.douyin.com/mOcHsMSHVmQ/)
-
-    ---
     - [我在山里边，你在哪 | 002](https://v.douyin.com/6wXRdal4xrQ/)
-
-    ---
     - [也许童话世界是真实的呢。| 003](https://v.douyin.com/7fUaaT8bIUo/)
-
-    ---
     - [其实吧，大人更想活在童话世界里 | 004](https://v.douyin.com/D5T2l05FEEA/)
-
-    ---
     - [生活需要治愈…… | 005](https://v.douyin.com/WXR25whpqUE/)
-
-    ---
     - [一人，一树，一动物…… | 006](https://v.douyin.com/wTvaOOr_szM/)
-
-    ---
     - [这无垠的天地令我心无比宁静…… | 007](https://v.douyin.com/R9qn_wBAkRs/)
-
-    ---
     - [陪伴才是最长情的告白…… | 008](https://v.douyin.com/LosuTLzlfHQ/)
-
-    ---
     - [如果把猫咪放大…… | 009](https://v.douyin.com/ny7Y9e0CGcY/)
-
-    ---
     - [又是被治愈的一天 | 010](https://v.douyin.com/66O-Y3htzwM/)
-
-    ---
     - [梦里的奇幻童话。 | 011](https://v.douyin.com/D50COLhXmtg/)
-
-    ---
     - [被需要也是一种幸福 | 012](https://v.douyin.com/WEf4-gkiX0o/)
-
-    ---
     - [我们的童年也是这么干净。| 013](https://v.douyin.com/og_3QZ8MD3Y/)
-f
-    ---
     - [童年的田园一角。| Music: 我们-暗红 | 014](https://v.douyin.com/CfZvjqz2GTw/)
-
-    ---
     - [对另一个世界的向往是对这个世界的不满 | 015](https://v.douyin.com/M83Li8cR3jY/)
-
-    ---
     - [瞧，这岁月静好 | 016](https://v.douyin.com/r-ppn4Mhmf8/)
-
-    ---
     - [无关风雅。| 017 ](https://v.douyin.com/Po0z3NkY974/)
-
-    ---
     - [极致的东方美学 | 018](https://v.douyin.com/kNbaPLcxkN4/)
+
+  ---
+  **[004.场景]{g}**
+    - [举目见星河。| 300](https://v.douyin.com/BFejKNatd6U/)
 
 ---
 ### 0008. Ai灵感主义 4K
@@ -1986,6 +1956,7 @@ f
 **[拾柒旧事]{s}**
 * **[拾柒旧事 | 🎬AI创作一切（创意类、小短剧） | 叁佰章 | Douyin](https://v.douyin.com/9gyaYnrfCJY/)**
   - [老魏拿鳞片 老魔留精元](https://v.douyin.com/1frBQZ55XQY/)
+  - [天兵是这样炼的吗 猴子还是太仁慈了 | 2026.12.30](https://v.douyin.com/EB5RzHKglvc/)
 
   ---
   **[001. 仙墟]{s}**
@@ -4175,6 +4146,7 @@ f
   - [韩兄，你到底喜欢谁](https://v.douyin.com/wQSxz0cK2q4/)
   - [我会找到逆转时间的公式然后救下你](https://v.douyin.com/kj-uyQXhUH0/)
   - [瑶妹，火锅好吃嘛？下次还带你吃](https://v.douyin.com/-0Wt-DNQQTk/)
+  - [我的师弟由我来守护，千浪魔君！开！](https://v.douyin.com/b-FYPkccgbg/)
 
 ---
 ### 0225. keshi&挑食猫🐱·Japan
@@ -4572,6 +4544,7 @@ f
   - [你说你为什么每次生气都像撒娇](https://v.douyin.com/HGYNekWZs-o/)
   - [在这温暖的房间，我们都笑的很甜~(HappyWan)](https://v.douyin.com/N95iL0Q_tu4/)
   - [喜欢的人在你身边写给你的情书💌，到底是什么感觉](https://v.douyin.com/gw_ALgzVccE/)
+  - [爱与被爱同时发生 爱才会有意义 | 2026.12.30](https://v.douyin.com/SgY7Qd0YysY/)
 
 ---
 ### 0257. YoYo呱蛙
@@ -4654,6 +4627,62 @@ f
 **[คุ钱管]{e}**
 * **[คุ钱管 | 所有的最好，都不如刚好 | 伍佰章 | Douyin](https://v.douyin.com/8hE3cxvXhBo/)**
   - [胜败乃兵家常事](https://v.douyin.com/CCpDleROSRk/)
+
+---
+### 0265. 林渺渺·Running Hb
+**[林渺渺]{s}**
+**[林渺渺 | 奇想Ai卓越创作者 | Running Hb 标杆|即梦认证作者 | 叁佰章 | Douyin](https://v.douyin.com/HLFKhIXvkM4/)**
+  - [离谱的招聘，你耍我嗦？给你都炸咯](https://v.douyin.com/O5L8PHAPpuo/)
+
+  ---
+  **[001.云霄往事]{s}**
+    - [云霄往事之魔性舞步 镇压全场 大师兄：舒服了。 | Min: 00:16 | 001](https://v.douyin.com/qXxL_qAmJhk/)
+    - [云霄往事丨梦境珠 二师兄的梦 | Min: 01:02 | 050](https://v.douyin.com/WO5TpgsQYjc/)
+    - [保命玉丨我和二师兄的双向奔赴 | Min: 01:29 | 080](https://v.douyin.com/PRWian6ffkU/)
+    - [离谱的招聘，你耍我嗦？给你都炸咯 | Min: 01:30 | 081](https://v.douyin.com/O5L8PHAPpuo/)
+    - [原来你才是分身！坏消息：被绑架了~好消息：发财了 | Min: 01:22 | 082](https://v.douyin.com/xsLJ_46qtGA/)
+
+---
+### 0266. 颤抖的肥猪·凡人二创
+**[颤抖的肥猪]{s}**
+* **[颤抖的肥猪 | ✦ AIGC 影像创作者 ✧ 仙侠剧情｜人物短片｜国风舞台 | 叁佰章 | Douyin](https://v.douyin.com/cedCHesId9A/)**
+
+  ---
+  **[001.人民的凡人]{g}**
+    - [今生不是玄骨，而是人民的建国 | Min: 02:17 | 001](https://v.douyin.com/b_ekfjkimew/)
+    - [山那边，路通了 | Min： 02:21 | 002](https://v.douyin.com/PmYzsvC3R7g/)
+
+---
+### 0267. 芙、·大鱼王朝
+**[芙、]{s}**
+* **[芙、| 佰章 | Douyin](https://v.douyin.com/_68Rek4LXzQ/)**
+
+  ---
+  **[001.大鱼王朝]{g}**
+  - [【大鱼王朝 | 第一集】肥鱼登基 | 001](https://v.douyin.com/DCF1VH_EtUc/)
+
+---
+### 0268. 银月的小画本
+**[银月的小画本]{s}**
+* **[银月的小画本 | 🦊 我是银月，修仙界的吃瓜小狐狸～  | 专画那些正片里没演的仙侠故事 |   AI仙侠同人短剧 | 脑洞改编 | 剧情反转 | 佰章 | Douyin](https://v.douyin.com/JWcEED4fR9I/)**
+
+  ---
+  **[银月的小画本]{g}**
+    - [把南宫婉相思化泪做成新海诚2D有多虐 当《凡人修仙传》最意难平名场面「南宫婉相思化泪」变成新海诚2D手绘剧场版💧 雨落花庭、孤灯垂泪，一滴相思泪穿越万里落上地底韩立的脸颊，这波纯2D宽银幕质感直接拉满 | Min: 02:14 | 001](https://v.douyin.com/S4V9S46vfFM/)
+
+    ---
+    - [把温韩大战做成新海诚2D剧场版有多燃 | Min: 02:14 | 002](https://v.douyin.com/tKXUrf3dDeI/)
+
+---
+### 0269. 江湖听曲人·金庸
+**[江湖听曲人]{s}**
+* **[江湖听曲人 | 江湖风云翻涌，我只记下那些遗憾和温柔 | 佰章 | Douyin](https://v.douyin.com/0efqTtMde8w/)**
+
+  ---
+  **[笑傲江湖]{g}**
+    - [师徒名分 终抵不过人心算计 | | Min: 00:37 | 001](https://v.douyin.com/uCOijPp-jEw/)
+    - [一生所托，一腔真心，错付伪君子 | Min: 00:50 | 002](https://v.douyin.com/84SGRd-CBGk/)
+    - [这何尝又不是另一种方式的归隐山林 | Min: 00:35 | 003](https://v.douyin.com/zEPQwet4uUc/)
 
 ---
 ### 0300. YTB-Ai漫剧
@@ -5206,6 +5235,16 @@ f
   **[凡人修仙传二创]{g}**
     - [青梅煮酒论正宫 | Min: 02:48 | 001](https://v.douyin.com/oCL8ug9Frn0/)
     - [柳玉：那我们这么多年的感情算什么 | Min: 01:44 | 006](https://v.douyin.com/y98AXVPYHCU/)
+
+---
+### 4009. 九霄凡人
+**[九霄凡人]{s}**
+* **[九霄凡人 | 万物皆Ai 国漫二创 | 叁佰章 | Douyin](https://v.douyin.com/9G-hy9o-wxE/)**
+
+  ---
+  **[凡人二创真人合集]{g}**
+    - [边境大战（泡妞），全军覆没 | Min: 01:52 | 081](https://v.douyin.com/Idkr2lExA6A/)
+    - [边境大战……韩立在里面吃火锅 | Min: 00:50 | 082](https://v.douyin.com/p-k-bHCDbZA/)
 
 ---
 ### 9999. Download
