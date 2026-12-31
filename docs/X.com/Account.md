@@ -320,6 +320,11 @@
     ---
     - [灵录 Capwise · 免费开源的跨平台录屏与视频剪辑工具](https://capwise.qiaomu.ai/)
 
+  ---
+  **[Content]{s}**
+    - [heartleo, zlib](https://github.com/heartleo/zlib)
+      * [终端里的 Z-Library](https://zlib.heartleo.dev/)
+
 ---
 ### 0015. kevinzhow
 **[kevinzhow]{s}**
@@ -711,13 +716,13 @@
 * **[GK 资深玩家](https://x.com/0xGky)**
 
   ---
-  **[list]{g}**
-    - [zwc456baby, my-tv-webview](https://github.com/zwc456baby/my-tv-webview)
-    - [视觉AID - AI漫剧工作流引导者](https://www.aidstudio.com.cn/)
-    - [WeduLab Teaching Toolkit](https://wedulab.com/)
-    - [heartleo, zlib](https://github.com/heartleo/zlib)
+  **[Content]{g}**
+    - [zwc456baby, my-tv-webview | 001](https://github.com/zwc456baby/my-tv-webview)
+    - [视觉AID - AI漫剧工作流引导者 | 002](https://www.aidstudio.com.cn/)
+    - [WeduLab Teaching Toolkit | 003](https://wedulab.com/)
+    - [heartleo, zlib | 004](https://github.com/heartleo/zlib)
       * [zlib: a Z-Library CLI for your terminal and AI agents](https://zlib.heartleo.dev/)
-    - [Ai](https://x.com/0xGky/status/2127342036508705183/photo/1)
+    - [Latent Space](https://x.com/0xGky/status/2127342036508705183/photo/1)
     - [AI Engineering from Scratch | Free AI Engineering Course](https://aiengineeringfromscratch.com/)
 
 ---
@@ -872,11 +877,21 @@
   **[list]{g}**
     - [视频之王·全球全谱系 AI 视频、开源动效库与工程工作台](https://video.alei.dev/)
     - [词光](https://0xlei.tech/words/)
+    - []()
 
 ---
 ### 0136. Sakata
 **[Sakata]{s}**
 * **[Sakata | Testing AI models and tools | Replacing Ugc creators | Worked with 100+ Tech companies | 测试人工智能模型和工具 |取代 Ugc 创作者 |与100多家科技公司合作](https://x.com/sakatayasha)**
+
+---
+### 0136. worthless
+**[worthless]{s}**
+* **[worthless | the expensive side of fame celebrity finance / big losses / bankruptcies, 名声昂贵的一面名人财务/巨额损失/破产](https://x.com/Qw0rthless)**
+
+  ---
+  **[001.AI Playbooks]{g}**
+    - [AI Playbooks · The 2027 Edition](https://aiplaybooks.pages.dev/)
 
 ---
 ### 0137. Fini.Yang·大神
@@ -1046,7 +1061,7 @@
 * **[virgilxbt | AI engineer in progress | agents, graphs, & the lectures worth your time](http://x.com/virgilxbt)**
 
   ---
-  **[list]{s}**
+  **[FreeFilms- Movies & TV Shows]{s}**
     - [FreeFilms- Movies & TV Shows](https://freefilms.app/)
 
 ---
@@ -1179,6 +1194,12 @@
   ---
   **[free.uni]{s}**
     - [free.uni](https://www.freeuni.tech/)
+
+---
+### 9978. xiyinli
+**[xiyinli]{s}**
+* **[xiyinli](https://x.com/xiyinli1)**
+  - [推Souju.ai](https://souju6.ai/)
 
 ---
 ### 9979. Haziq·大神
