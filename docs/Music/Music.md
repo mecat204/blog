@@ -1,4 +1,4 @@
-### 0000. MusicCourse
+### 0000. Music·Course
 **[AlgerMusicPlayer]{s}**
 * **[AlgerMusicPlayer | music | software](https://github.com/algerkong/AlgerMusicPlayer)**
   - [music.alger.fun](http://music.alger.fun/#/)
@@ -17,12 +17,12 @@
 
 ---
 **[dlpanda]{s}**
-* **[dlpanda](https://www.dlpanda.com)**
+* **[dlpanda | TikTok Video & Photo Downloader](https://www.dlpanda.com)**
 
 ---
-**[桃李醉春风个人制谱园地_中国曲谱网]{s}**
-* **[桃李醉春风个人制谱园地_中国曲谱网](https://www.qupu123.com/space/6)**
-  - [舍得](https://www.qupu123.com/jipu/p294759.html)
+**[桃李醉春风记谱_词曲网]{s}**
+* **[桃李醉春风记谱_词曲网](https://hy.ktvc8.com/More_10641_26.html)**
+  - [舍得](https://www.ktvc8.com/article/article_521511_1.html)
 
 ---
 **[音乐魔石]{s}**
